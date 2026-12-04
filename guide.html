@@ -3,62 +3,47 @@
 <head>
     <meta charset="utf-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7H6342FC7T"></script>
-
 <script>
 window.dataLayer = window.dataLayer || [];
-
-function gtag(){
-  dataLayer.push(arguments);
-}
-
+function gtag(){ dataLayer.push(arguments); }
 gtag('js', new Date());
-
-gtag('consent', 'default', {
-  'analytics_storage': 'denied'
-});
-
-gtag('config', 'G-7H6342FC7T', {
-  anonymize_ip: true
-});
+gtag('consent', 'default', { 'analytics_storage': 'denied' });
+gtag('config', 'G-7H6342FC7T', { anonymize_ip: true });
 </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>User Guide & Documentation | TamgamCAD 2D CAD Software</title>
-    <meta name="description" content="Detailed user guide for TamgamCAD 2D software. Learn about the interface, drawing tools, boolean operations, and layer management.">
+    <title>TamgamCAD Learning Center | Mobile &amp; Desktop CAD, DXF &amp; Drafting Guide</title>
+    <meta name="description" content="Learn 2D technical drafting, DXF editing, Command Line (CLI), Trim, Offset, Hatch, Layers, 3D Studio, and engineering calculators in TamgamCAD for Windows and Android.">
     <meta name="author" content="TamgamCAD">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tamgamcad.com/guide.html">
-    <meta property="og:title" content="User Guide & Documentation | TamgamCAD 2D CAD Software">
-    <meta property="og:description" content="Detailed user guide for TamgamCAD 2D software. Learn about the interface, drawing tools, boolean operations, and layer management.">
-    <meta property="og:image" content="https://tamgamcad.com/img/hero_img.png">
+    <meta property="og:title" content="User Guide &amp; Documentation | TamgamCAD 2D &amp; 3D CAD Software">
+    <meta property="og:description" content="Detailed English user guide covering TamgamCAD's interface, drafting tools, command line, boolean operations, layers, 3D Studio, and engineering tools.">
+    <meta property="og:image" content="https://tamgamcad.com/img/masaustumobil.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://tamgamcad.com/guide.html">
-    <meta name="twitter:title" content="User Guide & Documentation | TamgamCAD 2D CAD Software">
-    <meta name="twitter:description" content="Detailed user guide for TamgamCAD 2D software. Learn about the interface, drawing tools, boolean operations, and layer management.">
-    <meta name="twitter:image" content="https://tamgamcad.com/img/hero_img.png">
+    <meta name="twitter:title" content="User Guide &amp; Documentation | TamgamCAD">
+    <meta name="twitter:description" content="Detailed English user guide for TamgamCAD's 2D/3D CAD tools, CLI commands, and engineering calculators.">
+    <meta name="twitter:image" content="https://tamgamcad.com/img/masaustumobil.webp">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tamgamcad.com/guide.html">
     <link rel="alternate" hreflang="tr" href="https://tamgamcad.com/kilavuz.html">
     <link rel="alternate" hreflang="en" href="https://tamgamcad.com/guide.html">
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="css/main.css">
     <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="apple-touch-icon" href="img/favicon.png">
-     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "TamgamCAD User Guide",
-  "url": "https://tamgamcad.com/guide.html",
-  "image": "https://tamgamcad.com/img/logotransparan.png",
-  "description": "Detailed user guide for TamgamCAD 2D software. Learn about the interface, drawing tools, boolean operations, and layer management."
-}
-</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "TamgamCAD User Guide",
+      "url": "https://tamgamcad.com/guide.html",
+      "image": "https://tamgamcad.com/img/logotransparan.png",
+      "description": "Comprehensive user guide for TamgamCAD 2D/3D CAD software on Windows desktop and Android mobile."
+    }
+    </script>
 </head>
 
 <body>
@@ -67,885 +52,1057 @@ gtag('config', 'G-7H6342FC7T', {
         <a href="index-en.html" class="logo">
             <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img">
         </a>
-        
+
         <nav class="main-nav">
-                <ul>
-                    <li><a href="index-en.html">Home</a></li>
-                    <li><a href="features.html">Features</a></li>
-                    <li><a href="guide.html" class="active">User Guide</a></li>
-                    <li><a href="blog-en.html">Blog</a></li>
-                    <li><a href="index-en.html#iletisim">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="lang-switch">
-                 <a href="kilavuz.html" aria-label="Turkish">TR</a> <span aria-hidden="true">|</span> <a href="guide.html" class="active" aria-label="English">EN</a>
-            </div>
-            
-           <a href="index-en.html#platforms" class="btn-primary">TamgamCAD Versions</a>
+            <ul>
+                <li><a href="index-en.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="guide.html" class="active">User Guide</a></li>
+                <li><a href="blog-en.html">Blog</a></li>
+                <li><a href="index-en.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-switch">
+            <a href="kilavuz.html" aria-label="Turkish">TR</a> <span aria-hidden="true">|</span> <a href="guide.html" class="active" aria-label="English">EN</a>
         </div>
-    </header>
+
+        <a href="index-en.html#platforms" class="btn-primary">Explore Versions</a>
+    </div>
+</header>
+
 <main>
 <section class="docs-page bg-light">
     <div class="container docs-container">
         <aside class="docs-sidebar">
             <h3>Learning Center</h3>
             <ul class="docs-nav">
-                <li><a href="#baslangic" class="active" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path></svg> Quick Start Guide</a></li>
-                <li><a href="#dosya" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path></svg> DXF & File Management</a></li>
-                <li><a href="#cizim" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path></svg> How to Draw 2D?</a></li>
-                <li><a href="#duzenleme" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> Trim, Offset & Modification</a></li>
-                <li><a href="#boolean" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 5.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 5.5v0A4.5 4.5 0 0 1 9.5 1h5A4.5 4.5 0 0 1 19 5.5v0Z"></path><path d="M19 18.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 18.5v0A4.5 4.5 0 0 1 9.5 14h5a4.5 4.5 0 0 1 4.5 4.5v0Z"></path></svg> Shape Merging (Boolean)</a></li>
-                <li><a href="#olculendirme" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg> Dimension, Fill & Hatch</a></li>
-                <li><a href="#katmanlar" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg> Layers & Block System</a></li>
-                <li><a href="#problem-cozme" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg> CAD Troubleshooting</a></li>
-                <li><a href="#faq" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Frequently Asked Questions</a></li>
+                <li><a href="#getting-started" class="active">Quick Start</a></li>
+                <li><a href="#files">DXF, Cloud &amp; Files</a></li>
+                <li><a href="#drawing">How to Draw 2D?</a></li>
+                <li><a href="#modify">Trim, Offset &amp; Modify</a></li>
+                <li><a href="#boolean">Shape Merging (Boolean)</a></li>
+                <li><a href="#dimensioning">Dimension, Fill &amp; Hatch</a></li>
+                <li><a href="#layers">Layers, Blocks &amp; .tlib</a></li>
+                <li><a href="#cli">Command Line (CLI)</a></li>
+                <li><a href="#three-d">3D Studio &amp; Design</a></li>
+                <li><a href="#field-engineering">Field, BOQ &amp; Calculators</a></li>
+                <li><a href="#troubleshooting">CAD Troubleshooting</a></li>
+                <li><a href="#faq">FAQ</a></li>
             </ul>
         </aside>
 
         <div class="docs-content">
-            
-           <div class="docs-section" id="giris" data-aos="fade-up">
 
-    <h1>TamgamCAD 2D CAD Tools Learning Center</h1>
-
-    <p>
-        TamgamCAD is a modern <strong>2D CAD software</strong> and technical drawing application developed for mobile devices, tablets, and desktop systems. 
-        Optimized for architectural drawings, engineering projects, technical detail plans, and daily CAD needs, TamgamCAD makes the professional drafting experience more accessible with its user-friendly interface, precise drawing tools, and touch screen support.
-    </p>
-
-    <p>
-        The application features advanced <strong>2D technical drawing</strong> tools such as line, polyline, circle, arc, dimensioning, hatch, layer management, boolean operations, block system, and isometric drawing tools. 
-        Additionally, with <strong>DXF viewing</strong>, DXF import, and export support, you can seamlessly work with other CAD software.
-    </p>
-
-    <p>
-        TamgamCAD particularly stands out with its <strong>tablet-compatible CAD application</strong> structure. 
-        Thanks to support for Android tablets, touch screen devices, styluses, external keyboards, and mice, you can create precise technical drawings in a mobile environment. 
-        Whether you are in the field or the office; you can quickly work on architectural plans, engineering drawings, mechanical details, and technical projects.
-    </p>
-
-    <p>
-        In this learning center, you can find detailed user guides on using drawing tools, modification operations, dimensioning systems, hatch tools, layer management, DXF operations, boolean tools, and mobile CAD usage. 
-        Beginners can learn basic technical drawing tools, while professional users can utilize advanced CAD features more efficiently.
-    </p>
-
-   <img src="img/snap_en.webp" alt="TamgamCAD Mobile and Desktop Interface" class="docs-img" data-aos="zoom-in" data-aos-delay="100" onerror="this.style.display='none'">
-</div>
-
-            <div class="docs-section" id="baslangic" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path></svg>
-                    CAD Interface and Customization Tips
-                </h2>
-                <p>Increase your drafting speed by optimizing the TamgamCAD interface according to your workflow habits through customizable settings that accelerate technical drawing processes. 
-                    You can access these features from the settings menu. On mobile, the settings section is located in the left slide-out menu.</p>
-                    <div class="content-box-style interactive-card">
-                    <ul>
-                    <li>
-                        <strong>Theme Settings:</strong> Dark and light theme options provide a more comfortable experience during long drafting sessions.
-                    </li>
-
-                    <li>
-                        <strong>Grid System:</strong> You can enable or hide the grid in the workspace for alignment and dimension control in technical drawings.
-                    </li>
-                    <li><strong>Isometric Grid:</strong> Locks the workspace to 30° and 150° axes, allowing you to draw perfect isometric perspectives.</li>
-
-
-                    <li>
-                        <strong>Object Snap (Osnap):</strong> Create precise CAD drawings using endpoint, midpoint, intersection, and center snap features.
-                    </li>
-
-                    <li>
-                        <strong>Scale Setting:</strong> You can use the scale setting tool to edit your drawings in mm, cm, or meter scales. <br>
-                       <strong>How to use set scale?</strong>  <br>
-                      <p>  - Select the set scale tool and specify the first point on the screen. Once the point snaps to the grid, specify the second point. In the prompt that appears, enter the real-world equivalent of the length you specified.</p>
-                    </li>
-
-                    <li>
-                        <strong>Dimension Input:</strong> Enter precise values directly during drafting using the dimension input system optimized for mobile devices and tablets. 
-                        <div class="info-box" style="margin-top: 10px;">Tip: The dimension input tool appears at the bottom of the screen when drawing tools are active. If the tool panel is open, the dimension input area may not be visible; therefore, close the tool panel first.</div>
-                    </li>
-
-                    <li>
-                        <strong>Ortho Mode:</strong> Use the F8 shortcut or Ortho mode to restrict line drawing to purely horizontal and vertical axes.
-                    </li>
-
-                    <li>
-                        <strong>Magnifier Tool:</strong> Provides a zoomed-in technical drawing experience when working with small details. When the magnifier is active, you can get a detailed view by dragging your finger across the screen.
-                    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="dosya" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path></svg>
-                    Opening DXF on Mobile and Project Management
-                </h2>
-                <p>The tools located in the file operations section allow you to manage your projects and export them in various formats.</p>
-                <div class="content-box-style interactive-card">
-                    <ul>
-                        <li><strong>DXF Import/Export:</strong> Open DXF files compatible with other CAD software on your phone, or save your projects as DXF.</li>
-                        <li><strong>Exporting:</strong> Export your drawings in .SVG and .PDF formats for vector presentations and high-resolution prints, and in .PNG format for quick sharing.</li>
-                        <li><strong>Tracing over Image:</strong> Import technical drawing images in JPG or PNG formats as underlays and trace over them.</li>
-                        <li><strong>Save/Save As (JSON):</strong> Backup your projects in .json format along with all layer data.</li>
-                        <li><strong>Open File:</strong> Reopen previously saved TamgamCAD project files to continue editing.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="docs-section" id="cizim" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path></svg>
-                    How to Create 2D Technical Drawings?
-                </h2>
-                <p>TamgamCAD offers a professional drawing experience across different devices thanks to touch screen, stylus, mouse, and keyboard support. 
-                     Explore all drawing tools, from basic geometry to complex forms.</p>
-                
-                  <div class="info-box">You can access the drawing tools from the tool panel, the command line, and by typing a single letter key on the keyboard. Keyboard shortcuts can be found in the help menu within the application.
-                   You can use the drawing tools via drag-and-drop or start-end points without specific measurements, or you can use them by entering precise dimensions.</div>
-                  <br> <div class="content-box-style interactive-card">
-                  <ul>
-                    <img src="img/linecircle.webp" alt="2D Technical Drawing Tools" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-               
-                    <li><strong>Line and Polyline:</strong> Specify the start point, then specify the end point to complete the drawing. For dimensioned drawing, specify the first point, move the cursor in the desired direction to set the path, then enter the dimension; the drawing is generated at that length the moment you confirm.
-                         Double-click at the last point for continuous lines.</li>
-
-                    <li><strong>Circle:</strong> First specify the center point, move away from the center to achieve the desired size, and complete the drawing with the second point. For dimensioned drawing, specify the center point and then enter the radius value to create your circle.</li>
-
-                    <li><strong>Arc:</strong> First specify the start point, and without releasing your finger/mouse, drag to determine the chord length. The moment you release your finger/mouse, the chord is formed; then determine the bulge height with a second click. </li>
-
-                    <li><strong>Rectangle:</strong> First specify the initial point, then click a second point to determine the width and height, or create a freehand drawing via drag-and-drop. For precise input, enter the exact dimensions from the keyboard in Width X Height (or Width * Height) format, or use the dimension input.</li>
-
-                    <li><strong>Ellipse:</strong> Create freehand ellipses by defining the axis widths using the drag-and-drop method.</li>
-
-                    <li><strong>Polygon:</strong> First specify the number of sides, then set the center on the screen and finish the drawing when it reaches the desired size.</li>
-
-                    <li><strong>Donut:</strong> First specify the center point, then sequentially enter the radii of the inner circle and the outer circle to create a thick-walled ring.</li>
-                    
-                    <img src="img/ttr.webp" alt="2D Technical Drawing Tools" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-               
-                    <li><strong>Tan-Tan-Radius (TTR):</strong> Use this to draw a circle that is tangent to two different objects and has a specified radius value. For TTR, click on the first object, then the second object, and enter a radius value in the prompt window. The radius value you enter must be geometrically appropriate for the distance between the two objects. You can trim the circles generated by TTR later using the Trim command to achieve smooth corner transitions.</li>
-                    
-                    <li><strong>Tangent Line:</strong> Use this to draw straight lines perfectly tangent to the outer surfaces of two different circles.</li>
-
-                    <li><strong>Freehand:</strong> Create organic drawings with a stylus or touch screen using the vector-based freehand drawing tool. Due to its underlying mathematical structure, freehand lines can be used in conjunction with modification tools.</li>
-                </ul></div>
-
-            </div>
-
-            <div class="docs-section" id="duzenleme" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-                    Trim, Offset, and Project Modification Guide
-                </h2>
-                <p>Modify your existing drawings to add professional details.</p>
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Trim & Extend:</strong><br><br>
-        <img src="img/trimextend.webp" alt="2D Technical Drawing Tools" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-               
-        <strong>How to Use Trim?</strong><br>
-        1. Select the <strong>Trim</strong> tool from the tool menu.<br>
-        2. Tap on the area you want to trim.<br>
-        3. The system will automatically remove the excess part based on the intersection point.<br><br>
-
-        <em>Example:</em> Used to clean up overhanging parts of wall lines or modify intersecting lines.<br><br>
-
-        <strong>How to Use Extend?</strong><br>
-        1. Select the <strong>Extend</strong> tool from the tool panel.<br>
-        2. Tap the reference line you want the target line to reach.<br>
-        3. The line is automatically extended to the target object.<br><br>
-
-        <div class="info-box">
-        <strong>Tip:</strong> For Trim and Extend operations to work, objects must intersect or be aligned in the same path.
-        </div>
-        
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Offset:</strong><br><br>
-
-        1. Select the object you want to create a parallel copy of.<br>
-        2. Select the <strong>Offset</strong> tool from the tool panel.<br>
-        3. Enter the distance value in the prompt window.<br>
-        4. Use +/- values to determine the inward or outward direction.<br><br>
-
-        <em>Example:</em> Used to create wall thickness in architectural plans or produce parallel technical lines.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Rotate:</strong><br><br>
-
-        1. Select the object you want to rotate.<br>
-        2. Select the <strong>Rotate</strong> tool from the tool panel.<br>
-        3. Enter the rotation angle in the prompt window.<br>
-        4. The operation will be applied automatically.<br><br>
-
-        <em>Example:</em> Used to align technical parts at specific angles or rotate layout plans.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Mirror:</strong><br><br>
-
-        1. Select the objects you want to mirror.<br>
-        2. Select the <strong>Mirror</strong> tool from the tool panel.<br>
-        3. Specify the start point of the symmetry axis.<br>
-        4. Then select the end point.<br>
-        5. The system will create a symmetrical copy of the selected object.<br><br>
-        <em>Example:</em> Provides fast duplication for symmetrical furniture, mechanical parts, or plan drawings.
-        
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>Tip:</strong> Activate Ortho mode for precise symmetry.
-        </div>
-
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Array:</strong><br><br>
-
-        <strong>Rectangular Array:</strong><br>
-        1. Select the object to be arrayed.<br>
-        2. Open the <strong>Array</strong> tool from the tool panel.<br>
-        3. Choose the rectangular array option from the prompt window.<br>
-        3. Enter the number of rows and columns.<br>
-        4. Set the distance between objects.<br>
-        5. The system will perform the array automatically.<br><br>
-
-        <strong>Polar Array:</strong><br>
-        1. Select the object to be arrayed.<br>
-        2. Open the <strong>Array</strong> tool from the tool panel.<br>
-        3. Choose the polar array option from the prompt window.<br>
-        4. Specify the center point.<br>
-        5. Enter the number of copies.<br>
-        6. Set the angle of rotation.<br>
-        7. Objects will be placed in a circular pattern.<br><br>
-         <em>Example:</em> Used for column layouts, screw holes, or repeating technical details.
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>Tip:</strong> Make sure the "Rotate Items" option is unchecked if you want the items to maintain their original orientation during full rotation.
-        </div>
-          
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Chamfer & Fillet:</strong><br><br>
-        <img src="img/chamfer.webp" alt="2D Technical Drawing Tools" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-          
-        <strong>Chamfer:</strong><br>
-        1. First select the two straight lines to be chamfered.<br>
-        1. Select the <strong>Chamfer</strong> tool from the tool panel.<br>
-        3. Enter the chamfer distance.<br>
-        4. The corner will be modified as a flat cut.<br><br>
-
-        <strong>Fillet:</strong><br>
-        1. First select the two straight lines to be rounded.<br>
-        2. Select the <strong>Fillet</strong> tool from the tool panel.<br>
-        3. Enter the fillet radius.<br>
-        4. The system will automatically create an arc.<br><br>
-
-        <em>Example:</em> Used to soften sharp corners or create technical transitions.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Scale:</strong><br><br>
-
-        1. Select the object to be scaled.<br>
-        2. Select the <strong>Scale</strong> tool from the tool panel.<br>
-        3. Enter the scale factor in the prompt screen.<br>
-        4. The object will be proportionally enlarged or reduced.<br><br>
-
-        <em>Example:</em> Ideal for reusing technical details at a different scale.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Lengthen:</strong><br><br>
-        1. Select the line you want to extend or shorten.<br>
-        2. Select the <strong>Lengthen</strong> tool from the tool panel.<br>
-        3. Enter the new length value.<br>
-        4. The system will update the line automatically.<br><br>
-
-        <em>Example:</em> Provides quick modification when a dimension change is needed in a technical drawing.
-    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="boolean" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 5.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 5.5v0A4.5 4.5 0 0 1 9.5 1h5A4.5 4.5 0 0 1 19 5.5v0Z"></path><path d="M19 18.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 18.5v0A4.5 4.5 0 0 1 9.5 14h5a4.5 4.5 0 0 1 4.5 4.5v0Z"></path></svg>
-                    Grouping, Exploding, and Boolean Operations
-                </h2>
-                <p>Design complex parts by merging closed areas or subtracting them from each other.</p>
-              
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Group & Ungroup:</strong><br><br>
-
-        <strong>How to Use Group?</strong><br>
-        1. Select the objects you want to move together.<br>
-        2. Execute the <strong>Group</strong> command from the tool panel.<br>
-        3. All selected objects will now act as a single unit.<br><br>
-
-        <em>Example:</em> Can be used to move or duplicate door, window, and wall details together.<br><br>
-
-        <strong>How to Use Ungroup?</strong><br>
-        1. Select the previously created group.<br>
-        2. Execute the <strong>Ungroup</strong> command.<br>
-        3. All objects within the group become independent again.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> The group operation does not physically merge the objects. It only makes them easier to select and move together.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Explode & Join:</strong><br><br>
-
-        <strong>How to Use Explode?</strong><br>
-        1. Select the polyline, polygon, or unified object.<br>
-        2. Select the <strong>Explode</strong> tool from the operations section.<br>
-        3. The system will break down the object into independent lines or sub-components.<br><br>
-
-        <em>Example:</em> Used when you want to modify a single segment within a polyline.<br><br>
-
-        <strong>How to Use Join?</strong><br>
-        1. Select the lines you want to join.<br>
-        2. Ensure the endpoints of the lines touch each other.<br>
-        3. Select the <strong>Join</strong> tool from the operations section.<br>
-        4. The system will convert the lines into a single continuous object.<br><br>
-
-        <em>Example:</em> You can turn open lines into a closed polyline to make them suitable for hatch or boolean operations.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Wrap (Boundary):</strong><br><br>
-
-        1. Select overlapping or intricately nested objects.<br>
-        2. Select the <strong>Wrap</strong> tool from the operations section.<br>
-        3. The system will analyze internal details and generate only the outer contour.<br>
-        4. The resulting object is created as a closed perimeter geometry.<br><br>
-
-        <em>Example:</em> Used to quickly extract the outer boundary of complex plans composed of multiple shapes.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> Wrap operations are particularly useful for creating clean geometry for hatching, area calculation, and DXF exporting.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Boolean Operations:</strong><br><br>
-        <img src="img/boolean.webp" alt="2D Technical Drawing Tools" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-         <br>
-        Boolean tools only work on <strong>closed geometries</strong>. 
-        You can perform mathematical geometry operations between circles, closed polylines, and unified shapes.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Union:</strong><br><br>
-
-        1. Select the closed shapes to be merged.<br>
-        2. Select the Boolean Operations tool from the operations section and choose <strong>Union</strong> in the prompt window.<br>
-        3. Overlapping areas are fused into a single unified shape.<br><br>
-
-        <em>Example:</em> Can be used to turn architectural areas consisting of multiple rooms into a single closed plan.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Difference:</strong><br><br>
-
-        1. Select the main shape.<br>
-        2. Define the second shape to be subtracted.<br>
-        3. Select the Boolean Operations tool from the operations section and choose <strong>Difference</strong> in the prompt window.<br>
-        4. The area covered by the second shape is cut and subtracted from the main geometry.<br><br>
-
-        <em>Example:</em> Can be used to drill a hole in a plate or create a window opening.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Intersection:</strong><br><br>
-
-        1. Select intersecting closed objects.<br>
-        2. Select the Boolean Operations tool from the operations section and choose <strong>Intersection</strong> in the prompt window.<br>
-        3. The system will retain only the common intersecting area.<br><br>
-
-        <em>Example:</em> Can be used to calculate or analyze the common usage area of two different spaces.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Exclusion (XOR):</strong><br><br>
-
-        1. Select shapes that touch or overlap each other.<br>
-        2. Select the Boolean Operations tool from the operations section and choose <strong>XOR</strong> in the prompt window.<br>
-        3. The common intersecting area is deleted, and only the differing regions are retained.<br><br>
-
-        <em>Example:</em> Can be used to clean up overlapping technical areas or separate complex geometries.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> The XOR operation is frequently used in technical drawings to create clean and isolated geometry by removing overlapping areas.
-        </div>
-    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="olculendirme" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
-                    Technical Drawing Dimensioning and Hatching
-                </h2>
-                <p>Add technical depth and material information to your projects.</p>
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Dimensioning:</strong><br><br>
-
-        You can use linear, angular, diameter, and radius tools to annotate your technical drawings according to standards.<br><br>
-
-        <strong>How to Add Linear Dimensions?</strong><br>
-        1. Open the Dimension tool from the tool panel, then select the <strong>Linear</strong> dimension.<br>
-        2. Select the start point of the line or area to be dimensioned.<br>
-        3. Then define the end point.<br>
-        4. The system will automatically generate the dimension value.<br><br>
-
-        <strong>How to Add Angular Dimensions?</strong><br>
-        1. Select the Dimension tool from the tool panel, then choose the <strong>Angular</strong> dimension.<br>
-        2. To measure an angle, for example at point A of a triangle, select point B first and then point C.<br>
-        3. The system will automatically calculate the angle value.<br><br>
-
-        <strong>Diameter and Radius Dimensions:</strong><br>
-         1. Select the Dimension tool from the tool panel, then choose either <strong>Diameter</strong> or <strong>Radius</strong> dimension.<br>
-        2. Select the circle or arc object to be dimensioned.<br>
-        3. The diameter or radius value is generated automatically.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> You can later manually edit the contents via the Text Edit tool, and change architectural tick and arrowhead styles.
-        </div>
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>Tip:</strong> To add coordinates, you can use the <strong>Coordinate</strong> option from the dimensioning tool. The coordinate dimension is ideal for displaying the X and Y coordinates of a designated point on the technical drawing.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Automatic Area Calculation:</strong><br><br>
-
-        1. Select a closed geometry.<br>
-        2. Open the <strong>Area Calculation</strong> tool from the dimensioning tools.<br>
-        3. The system will automatically calculate the area of the selected geometry.<br><br>
-
-        <em>Example:</em> Can be used for room square footage, enclosed technical spaces, or surface calculations.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> For the area calculation to work correctly, the selected geometry must be completely closed.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Hatch Library:</strong><br><br>
-
-        Hatch tools allow you to fill the interiors of closed areas with patterns suitable for technical drawing standards.<br><br>
-
-        <strong>How to Use Hatch?</strong><br>
-        1. Open the <strong>Hatch</strong> tool.<br>
-        2. Choose the pattern you want to use.<br>
-        3. Select the closed area where the hatch will be applied.<br>
-        4. The hatch process will be applied automatically.<br><br>
-         <div class="info-box">
-            <strong>Tip:</strong> You can make your technical drawings more readable and professional by adjusting the fill color and hatch line colors separately.
-        </div>
-        
-        <br>
-        <strong>Supported Hatch Patterns:</strong><br>
-        • Solid Fill<br>
-        • Vertical Lines<br>
-        • Diagonal<br>
-        • Crosshatch<br>
-        • Dotted Pattern<br>
-        • Brick<br>
-        • Checker<br>
-        • Honeycomb<br>
-        • Concrete Pattern<br><br>
-
-        <em>Example:</em> Can be used for reinforced concrete areas, wall cross-sections, material representations, or technical section drawings.
-
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>Tip:</strong> When you remove the fill color, the line color becomes transparent; make sure to pick a new line color from the color palette before continuing to draw.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Text and Leader:</strong><br><br>
-
-        You can use text and leader (arrow-text) tools to add annotations, point out details, and label objects in technical drawings.<br><br>
-
-        <strong>Adding Plain Text:</strong><br>
-        1. Select the Text tool.<br>
-        2. Specify the point where the text will be placed.<br>
-        3. Enter the text content from the keyboard.<br>
-        4. Double-click on the text to edit its size, font, color, and content.<br><br>
-
-         <div class="info-box">
-            <strong>Tip:</strong> You can easily insert frequently used symbols in technical drawings (like Ø, ±, °, ⌀) from your keyboard in the text editing screen.
-        </div><br>
-
-        <strong>How to Use Leader (Guide Line)?</strong><br>
-        1. Open the Leader tool.<br>
-        2. Select the point to be indicated.<br>
-        3. Determine the arrow direction.<br>
-        4. Enter the annotation text.<br>
-        5. The system will create the arrowed annotation line.<br><br>
-
-        <em>Example:</em> Can be used to add technical detail notes, part names, or production remarks.
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>Tip:</strong> You can double-click on the leader text later to open the text editor and modify its content.
-        </div><br>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Table and Settings:</strong><br><br>
-
-        You can add technical tables, bill of materials, or properties tables to the workspace.<br><br>
-
-        <strong>Creating a Table:</strong><br>
-        1. Select the <strong>Table</strong> tool from the annotation section.<br>
-        2. Select the area where you want to place the table.<br>
-        3. Set the number of rows and columns.<br>
-        4. Once the table is added to the screen, double-click a cell to input data.<br>
-        5. Edit table properties via <strong>Table Settings</strong>.<br><br>
-
-
-        <em>Example:</em> Can be used to create door-window schedules, material tables, or technical specification sections.
-    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="katmanlar" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
-                    Professional Layer and Block Management
-                </h2>
-                <p>Manage complex projects by splitting them into layers and gain speed with blocks.</p>
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Layers Panel:</strong><br><br>
-
-        The layer system allows you to organize and manage objects neatly in large technical drawings. 
-        You can categorize drawings, control visibility, and prevent accidental modifications.<br><br>
-
-        <strong>Creating a New Layer:</strong><br>
-        1. Open the <strong>Layers</strong> panel from the top menu.<br>
-        2. Tap the <strong>+</strong> icon to create a new layer.<br>
-        3. Open layer properties via the three dots on the right.<br>
-        4. Define the layer name and color.<br><br>
-    
-
-        <strong>Layer Visibility:</strong><br>
-        • You can temporarily remove a layer from the workspace by hiding it.<br>
-        • You can make it visible again to resume working.<br><br>
-
-        <strong>Locking a Layer:</strong><br>
-        • Objects on a locked layer cannot be selected or modified.<br>
-        • Especially useful for protecting reference drawings.<br><br>
-
-        <em>Example:</em> In architectural projects, walls, dimensions, furniture, and electrical layouts can be kept on separate layers.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> Naming layers systematically significantly increases workflow speed in complex projects.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Object Properties:</strong><br><br>
-
-        You can quickly modify the visual attributes of selected objects from the properties panel.<br><br>
-
-        <strong>Modifiable Properties:</strong><br>
-        • Line Color<br>
-        • Linetype (Continuous, Dashed, Dotted, etc.)<br>
-        • Lineweight<br><br>
-
-        <strong>How to Use?</strong><br>
-        1. Select the object you want to edit.<br>
-        2. Open the <strong>Properties</strong> panel.<br>
-        3. Change the color, linetype, or lineweight values.<br>
-        4. The selected object will be updated instantly.<br><br>
-
-        <em>Example:</em> Can be used in technical drawing to convert solid lines into dashed lines or highlight important details with different colors.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Match Properties:</strong><br><br>
-
-        The Match Properties tool allows you to rapidly transfer the visual attributes of one object to others.<br><br>
-
-        <strong>How to Use?</strong><br>
-        1. Open the <strong>Match Properties</strong> tool.<br>
-        2. Select the source object whose properties will be copied.<br>
-        3. Then tap the target object to apply the properties.<br>
-        4. The system will automatically transfer the color, linetype, and lineweight.<br><br>
-
-        <em>Example:</em> Instead of manually changing all line styles in large projects, you can establish a standard visual appearance with a single click.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> The match properties tool accelerates the creation of visual standards in technical drawings.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Block Creation:</strong><br><br>
-
-        By converting frequently used drawings into blocks, you can reuse the same object without having to redraw it constantly.<br><br>
-
-        <strong>How to Create a Block?</strong><br>
-        1. Select the objects to be converted into a block.<br>
-        2. Select the <strong>Create Block</strong> tool from the operations panel.<br>
-        3. Specify a name for the block.<br>
-  
-        4. Choose the block destination.<br>
-              <em>* Project Library is used for the current drawing file you are working on, while Global Library is used for different drawing files.</em><br>
-        5. The system will convert the objects into a single block unit.<br><br>
-
-        <em>Example:</em> Ideal for doors, windows, furniture, or technical symbols.      
-<br><br>
-        <strong>Editing Blocks:</strong><br>
-        • You can double-click a block to edit it or select the relevant field from the library panel.<br>
-         - Use Default Properties for instant and custom edits, or Edit Content to modify all instances of the block across the entire project at once.<br>
-        
-    </li>
-
-    <li style="margin-bottom: 25px;">
-       
-        <strong>Using from Library:</strong><br><br>
-        1. Open the Library panel.<br>
-        2. Select the block to be used.<br>
-        3. The block will be placed in the workspace.<br><br>
-
-        <em>Example:</em> You can reuse standard technical symbols or frequently used architectural details across all projects.<br><br>
-
-        <div class="info-box">
-            <strong>Tip:</strong> Utilizing the Global Library saves a significant amount of time, especially in large projects.
-        </div>
-    </li>
-
-                </ul></div>
-            </div>
-
-           
-
-            <div class="docs-section" id="problem-cozme" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
-                    CAD Troubleshooting and Tips
-                </h2>
-                <div class="troubleshoot-grid interactive-card" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 20px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;">
-                    <div class="t-item">
-                        <h3 style="color: var(--dark-bg); margin-bottom: 10px; font-size: 18px;">Why Isn't Trim Working?</h3>
-                        <p style="font-size: 15px; color: var(--text-light);">Ensure that the lines physically intersect with each other. For non-intersecting objects, use the <strong>Extend</strong> tool.</p>
+            <!-- INTRO -->
+            <div class="docs-section" id="intro">
+                <h1>TamgamCAD 2D &amp; 3D CAD Learning Center</h1>
+
+                <!-- SEARCH & PLATFORM FILTER -->
+                <div class="guide-toolbar">
+                    <div class="guide-search-wrap">
+                        <input type="search" id="guide-search-input" class="guide-search-input" placeholder="Search tools or topics (e.g. Trim, 3D Cabinet, CLI, .tlib, Quick Room, Grid, Cloud...)" aria-label="Search user guide">
+                        <button type="button" id="guide-search-btn" class="guide-search-btn">Search</button>
                     </div>
-                    <div class="t-item">
-                        <h3 style="color: var(--dark-bg); margin-bottom: 10px; font-size: 18px;">Why Isn't Hatch Applying?</h3>
-                        <p style="font-size: 15px; color: var(--text-light);">The area must be completely closed to apply a hatch. If there is even a tiny gap, the system will throw an "Open Loop" error.</p>
+                    <div class="platform-filter-bar">
+                        <button type="button" class="filter-pill active" data-platform-filter="all">All</button>
+                        <button type="button" class="filter-pill" data-platform-filter="desktop-only">Desktop Only</button>
+                        <button type="button" class="filter-pill" data-platform-filter="mobile-only">Mobile Only</button>
+                        <button type="button" class="filter-pill" data-platform-filter="both-only">Shared Tools</button>
+                    </div>
+                </div>
+
+                <div id="guide-filter-status" class="guide-filter-status">
+                    <span id="guide-filter-status-text"></span>
+                    <button type="button" class="guide-reset-btn" data-reset-filters>Clear Filter</button>
+                </div>
+
+                <div id="guide-empty-state" class="guide-empty-state">
+                    <p>No tools matched your search criteria.</p>
+                    <button type="button" class="btn-primary" data-reset-filters>Show Full Guide</button>
+                </div>
+
+                <div class="info-box">
+                    <strong>Interactive Preview:</strong> Hover over (or tap on mobile) the canvas box next to any tool to watch a live demonstration of how it works.
+                </div>
+
+                </div>
+
+            <!-- 1. QUICK START -->
+            <div class="docs-section" id="getting-started" data-category-group>
+                <h2>CAD Interface &amp; Customization Tips</h2>
+                <p>Boost your drafting speed by tailoring the TamgamCAD workspace to your workflow habits. Access these options from the Settings menu (located inside the left slide-out menu on mobile).</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Theme &amp; Grid</span><canvas data-demo="theme_grid"></canvas></div>
+                    <div class="guide-tool-body">
+                        <p><strong>Theme Settings:</strong> Switch between Dark and Light themes for comfortable viewing during long drafting sessions.</p>
+                        <p><strong>Grid System:</strong> Show or hide the workspace grid for quick alignment and visual scale reference.</p>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Isometric Grid</span><canvas data-demo="iso_grid"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Isometric Grid:</strong> Locks the workspace to 30° and 150° axes so you can draft clean isometric perspectives in 2D.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Object Snap</span><canvas data-demo="snap"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Object Snap (Osnap):</strong> Create accurate CAD drawings with endpoint, midpoint, intersection, and center snapping.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Set Scale</span><canvas data-demo="scale_calibrate"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Scale Setting:</strong> Use the Set Scale tool to calibrate your drawings in mm, cm, or meters.<br>
+                        <strong>How to use Set Scale:</strong><br>
+                        <p>- Select Set Scale and pick the first point on screen. Once snapped, pick the second point and enter the real-world length in the prompt window.</p>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Dimension Input</span><canvas data-demo="dim_input"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Dimension Input:</strong> Enter exact values directly while drafting using the touch-friendly dimension input bar.
+                        <div class="info-box">Tip: The dimension input bar appears at the bottom of the screen whenever a drawing tool is active.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Ortho Mode</span><canvas data-demo="ortho"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Ortho Mode:</strong> Press F8 or toggle Ortho Mode to restrict lines strictly to horizontal (0°/180°) and vertical (90°/270°) axes.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Magnifier Tool</span><canvas data-demo="magnifier"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Magnifier Tool:</strong> Provides a zoomed-in loupe view when working on fine details. Drag your finger across the canvas while active to inspect close-up intersections.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Smart Selection Box</span><canvas data-demo="selection"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Blue &amp; Green Selection Box:</strong><br><br>
+                        <strong>How to Use:</strong><br>
+                        1. With the <strong>Select</strong> tool active, press and drag from an empty area.<br>
+                        2. <strong>Left to Right (Blue Box):</strong> Selects only objects completely enclosed inside the box.<br>
+                        3. <strong>Right to Left (Green Dashed Box):</strong> Quickly selects every object touched or crossed by the box boundary.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Mobile Panel Style</span><canvas data-demo="mobile_ui"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Mobile Only</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>Customizable Mobile UI &amp; Touch Helpers:</strong><br><br>
+                        <strong>How to Use:</strong><br>
+                        1. Open <strong>Menu &gt; Settings</strong> from the top-left corner.<br>
+                        2. Switch <strong>Panel Style</strong> anytime between <em>Floating Bottom Menu</em> and <em>Fixed Left Side Panel</em>.<br>
+                        3. Toggle the <strong>Ruler</strong> and <strong>Command Line</strong> switches to maximize canvas space.<br>
+                        4. Enable <strong>Touch Offset</strong> (shifts the cursor 60 px above your fingertip) and <strong>Virtual D-Pad</strong> to nudge selected objects with precision (the center button toggles between 1 px fine and 10 px fast steps).
                     </div>
                 </div>
             </div>
 
-            <div class="docs-section" id="faq" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
-                    Frequently Asked Questions
-                </h2>
+            <!-- 2. DXF, CLOUD & FILES -->
+            <div class="docs-section" id="files" data-category-group>
+                <h2>DXF, Tamgam Cloud &amp; Project Management</h2>
+                <p>Manage your drawings, sync across devices, and export in industry-standard formats from the File menu.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">DXF / PDF / SVG</span><canvas data-demo="dxf_io"></canvas></div>
+                    <div class="guide-tool-body">
+                        <p><strong>DXF Import/Export:</strong> Open DXF files from other CAD programs directly on desktop or mobile, or save your projects as DXF.</p>
+                        <p><strong>Exporting:</strong> Export vector drawings as .SVG and .PDF for crisp printing and presentations, or .PNG for quick sharing.</p>
+                        <p><strong>Save / Save As (JSON):</strong> Back up your projects in .json format with all layer and block data preserved.</p>
+                        <p><strong>Open File:</strong> Reopen previously saved TamgamCAD project files to continue editing.</p>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Image Tracing</span><canvas data-demo="tracing"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Tracing Over Image:</strong> Import JPG or PNG reference drawings as an underlay and trace over them.<br><br>
+                        <strong>Underlay Opacity &amp; Scale Calibration:</strong><br>
+                        1. Select the imported image and adjust transparency (10%–100%) via <strong>Site Pin &gt; Underlay Opacity</strong>.<br>
+                        2. Use <strong>Set Scale</strong> on a known wall or dimension on the image to draft at 1:1 real-world scale.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tamgam Cloud</span><canvas data-demo="cloud_sync"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge cloud">Tamgam Cloud</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>Cloud Projects (Windows ⇄ Android Sync):</strong><br><br>
+                        Back up your 2D/3D CAD projects—including layers, units, and project blocks—to your account and open them on another device.<br><br>
+                        <strong>How to Use:</strong><br>
+                        1. Sign in with the same email account on both devices (cloud saving is disabled for guest accounts).<br>
+                        2. Tap the <strong>Cloud</strong> button in the top toolbar, name your project, and save.<br>
+                        3. Open <strong>My Cloud Projects</strong> on your other device to continue right where you left off.<br><br>
+                        <div class="info-box"><strong>Note:</strong> Tamgam Cloud syncs 2D/3D CAD drawing projects across devices. Mobile-exclusive modules (3D Cabinet, 3D Sheet Metal, STL/OBJ Viewer, and calculators) run locally. Microsoft Store and Google Play licenses are valid only on the platform where purchased.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Ready Templates</span><canvas data-demo="quick_room"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Mobile Only</span>
+                            </div>
+                        </div>
+                        <strong>Templates &amp; Sample Projects:</strong><br><br>
+                        <strong>How to Use:</strong><br>
+                        1. On the mobile home screen, tap any card in the <strong>Templates &amp; Samples</strong> strip (<em>Architectural Floor Plan</em>, <em>CNC Decorative Panel</em>, or <em>Mechanical Gear</em>).<br>
+                        2. The project loads onto the canvas with all layers intact—ready to inspect, edit, or extrude in 3D.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. 2D DRAFTING -->
+            <div class="docs-section" id="drawing" data-category-group>
+                <h2>How to Create 2D Technical Drawings?</h2>
+                <p>TamgamCAD delivers a precision drafting experience across touchscreens, styluses, mice, and keyboards. Explore every drawing tool from basic geometry to smart architectural generators.</p>
+
+                <div class="info-box">Access drawing tools from the toolbar, the Command Line (CLI), or single-key keyboard shortcuts (see the in-app Help menu for the full shortcut list). You can draft freely via drag-and-drop or enter exact numerical dimensions.</div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Line</span><canvas data-demo="line"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Polyline</span><canvas data-demo="polyline"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Line &amp; Polyline:</strong> Pick a start point and an end point to draw. For exact lengths, pick the start point, move the cursor in the desired direction, type the dimension, and confirm. Double-click the final point to finish a continuous Polyline.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Circle</span><canvas data-demo="circle"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Circle:</strong> Pick the center point, drag outward to size, and click to finish—or pick the center and enter an exact radius value.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Arc</span><canvas data-demo="arc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Arc:</strong> Press and drag from the start point to set the chord length, release to lock the chord, then click a second time to define the arc bulge height.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Rectangle</span><canvas data-demo="rectangle"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Rectangle:</strong> Pick the first corner and click the opposite corner (or drag-and-drop). For exact dimensions, type <code>Width x Height</code> (or <code>Width * Height</code>) on the keyboard or use Dimension Input.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Ellipse</span><canvas data-demo="ellipse"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Ellipse:</strong> Create ellipses by dragging to define the major and minor axis widths.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Polygon</span><canvas data-demo="polygon"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Polygon:</strong> Enter the number of sides, pick the center point on the canvas, and drag to the desired radius.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Donut</span><canvas data-demo="donut"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Donut:</strong> Pick the center point, then enter the inner radius and outer radius sequentially to create a filled ring.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tan-Tan-Radius (TTR)</span><canvas data-demo="ttr"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Tan-Tan-Radius (TTR):</strong> Draw a circle tangent to two objects with a specified radius. Click the first object, click the second object, and enter a geometrically valid radius. You can trim the resulting circle afterward with <strong>Trim</strong> for smooth corner transitions.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tangent Line</span><canvas data-demo="tangent"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Tangent Line:</strong> Draw straight lines perfectly tangent to the outer edges of two circles.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Freehand</span><canvas data-demo="freehand"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Freehand:</strong> Sketch organic vector curves with a stylus or touch screen. Because it is vector-based, freehand geometry works with modification tools.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Smart Pen</span><canvas data-demo="smart_pen"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge new-tag">New</span></div>
+                        </div>
+                        <strong>Smart Pen:</strong> Instantly converts rough freehand sketches into clean CAD geometry (lines, arcs, circles, ellipses, triangles, rectangles, pentagons/hexagons, and open L/U wall paths).<br><br>
+                        <strong>How to Use:</strong><br>
+                        1. Select <strong>Smart Pen</strong> from the Draw menu (on desktop: <em>Freehand Line &gt; Smart Pen</em>).<br>
+                        2. Sketch the shape in one continuous stroke—a live ghost preview and dimension tag appear as you draw.<br>
+                        3. Lift your finger or mouse to snap the shape into crisp vector geometry aligned to axes or nearby corners. Unrecognized shapes (signatures, clouds, etc.) remain as freehand curves.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Smart Wall</span><canvas data-demo="smart_wall"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Smart Wall:</strong> Draw double-line architectural walls with auto-joining corners, 3D height, and optional brick hatching.<br><br>
+                        <strong>How to Use:</strong><br>
+                        1. Open <strong>Smart Wall</strong> from the Draw menu (on desktop: <em>Build &gt; Smart Wall</em>).<br>
+                        2. Set wall thickness (or tap a 10–30 cm preset), 3D height, and optional <strong>Brick Hatch</strong>.<br>
+                        3. Click wall corners in sequence and double-click the last point to finish. Smart Walls are automatically recognized in 3D Studio and Live Auto-BOQ.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Quick Room</span><canvas data-demo="quick_room"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Mobile Only</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>Quick Room Wizard:</strong> Generate 2D and 3D-ready floor plans in seconds using 5 architectural templates (<em>Single Room, L-Room, 1+1 Apt, 2+1 Apt, Multi-Room</em>).<br><br>
+                        <strong>How to Use:</strong><br>
+                        1. Tap the green <strong>Quick Room</strong> button in the mobile toolbar.<br>
+                        2. Pick a template and enter room name, width, length, wall thickness, and 3D height.<br>
+                        3. Toggle <strong>Door Opening</strong>, <strong>Window Opening</strong>, and <strong>Room Name / m² Label</strong>, then tap <strong>Create</strong>.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="desktop">
+                    <div class="demo-stage"><span class="demo-stage-label">Grid &amp; Columns</span><canvas data-demo="grid_axis"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge desktop">Desktop Only</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>Auto Grid &amp; Column Generator:</strong> Place labeled structural grid axes (A, B, C... / 1, 2, 3...) and intersection columns in one step.<br><br>
+                        <strong>How to Use:</strong><br>
+                        1. Open <strong>Build &gt; Grid &amp; Columns</strong> from the top Ribbon.<br>
+                        2. Enter X and Y bay spacings separated by commas (e.g. <code>400, 500, 400</code>).<br>
+                        3. Check <em>Place Columns at Intersections</em>, enter column width, depth, and 3D height, then click <strong>Create</strong>.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. MODIFY -->
+            <div class="docs-section" id="modify" data-category-group>
+                <h2>Trim, Offset &amp; Project Modification Guide</h2>
+                <p>Refine and detail your existing drawings with precision modification commands.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Trim</span><canvas data-demo="trim"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Extend</span><canvas data-demo="extend"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Trim &amp; Extend:</strong><br><br>
+                        <strong>How to Use Trim:</strong><br>
+                        1. Select the <strong>Trim</strong> tool.<br>
+                        2. Tap the overhanging segment you want to remove.<br>
+                        3. The excess portion is trimmed cleanly at the intersection.<br><br>
+                        <strong>How to Use Extend:</strong><br>
+                        1. Select the <strong>Extend</strong> tool.<br>
+                        2. Tap the line you want to extend toward a boundary.<br>
+                        3. The line extends automatically to meet the target edge.<br><br>
+                        <div class="info-box"><strong>Tip:</strong> Objects must intersect (for Trim) or align along a path toward a boundary (for Extend).</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Offset</span><canvas data-demo="offset"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Offset:</strong><br><br>
+                        1. Select the object you want to copy in parallel.<br>
+                        2. Choose <strong>Offset</strong> from the Modify menu.<br>
+                        3. Enter the offset distance (use +/- values to control inward or outward direction).<br><br>
+                        <em>Example:</em> Ideal for wall thicknesses or parallel mechanical edges.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Rotate</span><canvas data-demo="rotate"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Rotate:</strong><br><br>
+                        1. Select the object to rotate.<br>
+                        2. Choose <strong>Rotate</strong> from the Modify menu.<br>
+                        3. Enter the rotation angle in degrees and confirm.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Mirror</span><canvas data-demo="mirror"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Mirror:</strong><br><br>
+                        1. Select the objects to mirror.<br>
+                        2. Choose <strong>Mirror</strong> from the Modify menu.<br>
+                        3. Pick the start and end points of the symmetry axis.<br><br>
+                        <div class="info-box"><strong>Tip:</strong> Enable Ortho Mode for perfectly horizontal or vertical symmetry.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Array</span><canvas data-demo="array"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Array:</strong><br><br>
+                        <strong>Rectangular Array:</strong> Select the object, open <strong>Array</strong>, choose Rectangular, and enter rows, columns, and spacing.<br><br>
+                        <strong>Polar Array:</strong> Select the object, open <strong>Array</strong>, choose Polar, pick the center point, and set copy count and fill angle.<br><br>
+                        <div class="info-box"><strong>Tip:</strong> Uncheck "Rotate Items" if you want arrayed copies to keep their original orientation.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Chamfer</span><canvas data-demo="chamfer"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Fillet</span><canvas data-demo="fillet"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Chamfer &amp; Fillet:</strong><br><br>
+                        <strong>Chamfer:</strong> Select two straight lines, choose <strong>Chamfer</strong>, and enter the bevel distance.<br><br>
+                        <strong>Fillet:</strong> Select two straight lines, choose <strong>Fillet</strong>, and enter the corner radius to create a smooth arc.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Scale</span><canvas data-demo="scale_obj"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Scale:</strong><br><br>
+                        1. Select the object to resize.<br>
+                        2. Choose <strong>Scale</strong> and enter a scale factor (e.g. <code>2</code> to double, <code>0.5</code> to halve).
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Lengthen</span><canvas data-demo="lengthen"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Lengthen:</strong><br><br>
+                        1. Select the line you want to resize.<br>
+                        2. Choose <strong>Lengthen</strong> and enter the exact new total length.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Move to Position &amp; Align</span><canvas data-demo="align_move"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Move to Position &amp; Align:</strong><br><br>
+                        <strong>Move to Position:</strong> Select an object, click <strong>Move to Position</strong>, and enter exact target X and Y coordinates.<br><br>
+                        <strong>Align:</strong> Multi-select at least 2 objects, open <strong>Align</strong>, and choose <em>Left, Center H, Right, Top, Center V</em>, or <em>Bottom</em>.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. BOOLEAN -->
+            <div class="docs-section" id="boolean" data-category-group>
+                <h2>Grouping, Exploding &amp; Boolean Operations</h2>
+                <p>Combine, subtract, or intersect closed shapes to build complex parts cleanly.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Group / Ungroup</span><canvas data-demo="group"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Group &amp; Ungroup:</strong> Select multiple objects and run <strong>Group</strong> so they move and select as a single unit. Run <strong>Ungroup</strong> anytime to make them independent again.
+                        <div class="info-box"><strong>Tip:</strong> Grouping does not fuse geometry—it simply keeps related objects organized together.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Explode &amp; Join</span><canvas data-demo="explode_join"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Explode &amp; Join:</strong> Use <strong>Explode</strong> to break polylines or polygons into individual line segments. Use <strong>Join</strong> on touching lines to merge them into a single continuous polyline ready for hatching or Boolean operations.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Wrap (Boundary)</span><canvas data-demo="wrap"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Wrap (Outer Boundary):</strong> Select overlapping objects and run <strong>Wrap</strong> to extract only the clean outer perimeter contour—ideal for hatching, area calculations, and DXF export.
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <strong>Boolean Operations:</strong> Boolean commands work exclusively on <strong>closed geometries</strong> (circles, closed polylines, and unified shapes).
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Union</span><canvas data-demo="bool_union"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Union:</strong> Select overlapping closed shapes, open <strong>Boolean Operations &gt; Union</strong>, and fuse them into a single unified boundary.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Difference</span><canvas data-demo="bool_diff"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Difference:</strong> Select the main shape and the cutout shape, then choose <strong>Difference</strong> to subtract the second shape from the first (e.g. drilling holes or wall openings).
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Intersection</span><canvas data-demo="bool_inter"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Intersection:</strong> Keeps only the overlapping region shared by the selected closed shapes.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">XOR (Exclusion)</span><canvas data-demo="bool_xor"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Exclusion (XOR):</strong> Removes the overlapping region and retains only the non-overlapping areas of the selected shapes.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. DIMENSIONING & HATCH -->
+            <div class="docs-section" id="dimensioning" data-category-group>
+                <h2>Dimensioning, Hatching &amp; Annotations</h2>
+                <p>Add technical standards, material patterns, callouts, and schedules to your drawings.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Linear Dim</span><canvas data-demo="dim_smart"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Angular Dim</span><canvas data-demo="dim_angular"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Dimensioning:</strong><br><br>
+                        • <strong>Linear:</strong> Pick start and end points to place standard linear dimensions.<br>
+                        • <strong>Angular:</strong> Pick the vertex and two ray points to measure any angle.<br>
+                        • <strong>Diameter &amp; Radius:</strong> Select any circle or arc to label its diameter or radius automatically.<br>
+                        • <strong>Coordinate:</strong> Pick any point to display its exact X and Y coordinates.<br><br>
+                        <div class="info-box"><strong>Tip:</strong> Double-click any dimension text to override its label or customize architectural tick and arrowhead styles.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Quick Measure</span><canvas data-demo="quick_measure"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Mobile Only</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>Quick Measure (Non-Destructive):</strong><br><br>
+                        Check distances and angles instantly without adding permanent dimension objects to your drawing.<br><br>
+                        1. Tap <strong>Measure</strong> in the top bar.<br>
+                        2. Tap two points (with Snap enabled for exact corners).<br>
+                        3. View <strong>Distance, ΔX, ΔY, and Angle</strong> live in the bottom bar; the temporary cyan line disappears automatically when you switch tools.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Area Calculation</span><canvas data-demo="area_calc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Automatic Area Calculation:</strong> Select any completely closed geometry and run <strong>Area Calculation</strong> from the Dimension menu to compute its exact area (m² / cm²).
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Hatch</span><canvas data-demo="hatch"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Hatch Library:</strong> Open <strong>Hatch</strong>, choose a pattern (<em>Solid, Vertical, Diagonal, Crosshatch, Dotted, Brick, Checker, Honeycomb, Concrete</em>), and click inside any closed region.<br><br>
+                        <div class="info-box"><strong>Tip:</strong> Customize fill color and hatch line color independently for clearer technical drawings.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Text &amp; Leader</span><canvas data-demo="text_leader"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Text &amp; Leader:</strong> Use <strong>Text</strong> to place labels (double-click to edit size, font, color, and insert technical symbols like Ø, ±, °). Use <strong>Leader</strong> to pick a target point, drag the arrow direction, and add callout notes.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Table</span><canvas data-demo="table"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Table &amp; Settings:</strong> Choose <strong>Table</strong> from Annotation, set rows and columns, place it on the canvas, and double-click any cell to enter BOM, door/window schedule, or specification data.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. LAYERS, BLOCKS & .TLIB -->
+            <div class="docs-section" id="layers" data-category-group>
+                <h2>Professional Layer, Block &amp; .tlib Management</h2>
+                <p>Organize complex drawings with layers, reuse assemblies as blocks, and share custom libraries across devices.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Layers</span><canvas data-demo="layers"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Layers Panel:</strong> Open <strong>Layers</strong> from the top bar and tap <strong>+</strong> to create layers. Use the three-dot menu to rename or set colors, toggle visibility to declutter your view, or lock reference layers to prevent accidental edits.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Properties</span><canvas data-demo="properties"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Object Properties:</strong> Select any object and open <strong>Properties</strong> to change Line Color, Linetype (Continuous, Dashed, Dotted, etc.), and Lineweight in real time.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Match Properties</span><canvas data-demo="match_prop"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Match Properties:</strong> Open <strong>Match Properties</strong>, click the source object, then tap any target object to copy its color, linetype, and lineweight instantly.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Blocks &amp; Library</span><canvas data-demo="blocks"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Block Creation &amp; Library:</strong> Select objects, choose <strong>Create Block</strong>, name it, and save to the <em>Project Library</em> (current file) or <em>Global Library</em> (all projects). Double-click any placed block to edit either its individual properties or the master block definition across the entire drawing.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">.tlib Pack Sharing</span><canvas data-demo="tlib_share"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge new-tag">New</span></div>
+                        </div>
+                        <strong>Custom Block Library Sharing (.tlib):</strong><br><br>
+                        Export your custom project and global blocks as a single <code>.tlib.json</code> pack to share with teammates or transfer between Windows and Android.<br><br>
+                        1. <strong>Export:</strong> Click <strong>.tlib &gt; Export Block Library</strong> in the desktop top bar (or via <em>Library / Menu</em> on mobile).<br>
+                        2. <strong>Import:</strong> On another device, choose <strong>Import .tlib</strong> and pick the file to add all blocks to your library automatically.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. COMMAND LINE (CLI) -->
+            <div class="docs-section" id="cli" data-category-group>
+                <h2>Command Line (CLI) Guide</h2>
+                <p>Draft faster without leaving the canvas: type commands, enter exact coordinates, run live math calculations, and execute bulk selection filters.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Command Line (CLI)</span><canvas data-demo="cli_input"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>How to Use the Command Line:</strong><br><br>
+                        1. Click or tap the command box at the bottom of the screen (toggleable in mobile Settings).<br>
+                        2. Type a command and press <strong>Enter</strong>, or tap contextual quick chips (<em>Close [C]</em>, <em>Undo [U]</em>, <em>Finish</em>) above the bar.<br>
+                        3. <strong>Coordinates:</strong> Enter absolute <code>100,200</code>, relative <code>@150,0</code>, or polar <code>@200a45</code> (or <code>@200&lt;45</code>).<br>
+                        4. <strong>Live Calculator:</strong> Type <code>=1250/3+20</code> or <code>cal 450/2</code> to copy the result—or apply it directly as the active drawing length.<br>
+                        5. <strong>Switch Units:</strong> Type <code>unit cm</code>, <code>unit m</code>, or simply <code>mm</code>, <code>cm</code>, <code>in</code>, <code>ft</code>.<br><br>
+                        <div class="info-box"><strong>Full Command List:</strong> Open the in-app <strong>Help (?)</strong> menu anytime for the complete list of supported commands and keyboard shortcuts.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Macros &amp; Quick Commands</span><canvas data-demo="cli_macro"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Common Quick Commands:</strong>
+                        <div class="cli-cmd-list">
+                            <div class="cli-cmd-row">
+                                <strong>Draw:</strong>
+                                <span class="cli-chip">l 0,0 300,0</span>
+                                <span class="cli-chip">c 150</span>
+                                <span class="cli-chip">rec 400x300</span>
+                                <span class="cli-chip">pol 6 120</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>Modify:</strong>
+                                <span class="cli-chip">o 20</span>
+                                <span class="cli-chip">ro 90</span>
+                                <span class="cli-chip">sc 1.5</span>
+                                <span class="cli-chip">m 100,50</span>
+                                <span class="cli-chip">co 200,0 3</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>3D &amp; Elevation:</strong>
+                                <span class="cli-chip">th 280</span>
+                                <span class="cli-chip">elev 100</span>
+                                <span class="cli-chip">3d</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>Arch Macros:</strong>
+                                <span class="cli-chip">room 400x350 20</span>
+                                <span class="cli-chip">grid 4x3 500</span>
+                                <span class="cli-chip">stairs 16 28 120</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>Smart Select:</strong>
+                                <span class="cli-chip">sel type:circle</span>
+                                <span class="cli-chip">sel layer:wall</span>
+                                <span class="cli-chip">sel r&gt;50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. 3D STUDIO & DESIGN -->
+            <div class="docs-section" id="three-d" data-category-group>
+                <h2>3D Studio &amp; 3D Design Modules</h2>
+                <p>Extrude 2D plans into interactive 3D models with one tap, and use dedicated mobile 3D modules for cabinets, sheet metal folding, and STL/OBJ inspection.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">3D Studio &amp; Push/Pull</span><canvas data-demo="studio_3d"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>3D View, Camera &amp; Live Editing (Desktop &amp; Mobile):</strong><br><br>
+                        <strong>1. Entering 3D &amp; Camera Controls:</strong><br>
+                        • Click <strong>3D</strong> (or type <code>3d</code> in CLI).<br>
+                        • <em>Desktop:</em> Left-drag to orbit 360°; right-drag, middle-drag, or Space-drag to pan; scroll wheel to zoom toward the cursor.<br>
+                        • <em>Mobile:</em> One-finger drag to orbit; two-finger pinch/drag to zoom and pan.<br><br>
+                        <strong>2. Bottom Edit Bar &amp; Push/Pull:</strong><br>
+                        • Tap/click any wall or shape (or use <strong>&lt; / &gt;</strong> arrows) to select it, or choose <strong>All Objects</strong> for bulk edits.<br>
+                        • Adjust <strong>Extrude Height</strong> (with <code>10</code>, <code>100</code>, <code>280</code> presets), <strong>Z Elevation</strong>, and surface color from the 7-color palette.<br>
+                        • Enable <strong>Push/Pull</strong> to lock the camera and drag selected objects up or down live.<br><br>
+                        <strong>3. Right Toolbar (Architectural Visualization):</strong><br>
+                        • <strong>Preset Views:</strong> Switch between Isometric, Top Plan, and Front Elevation.<br>
+                        • <strong>Auto Roof:</strong> Cycles through <em>Off → Flat Terrace → Gable Roof → Hip Roof</em>.<br>
+                        • <strong>Wireframe (X-Ray), Multi-Story (1x–5x), Exploded View, Live Section Plane (Z/X), Sun Angle &amp; 360° Turntable</strong>.<br><br>
+                        <strong>4. Exporting (Top-Right):</strong><br>
+                        • <strong>3D Render (.PNG)</strong>, interactive browser-ready <strong>3D Client Presentation (.HTML)</strong>, and <strong>STL Export (Mobile Only)</strong> for 3D printing and external CAD apps.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Mobile 3D Studio Panel</span><canvas data-demo="studio_3d"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Mobile Only</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>WebGL Mobile 3D Studio Panel:</strong><br><br>
+                        Tap <strong>3D Studio</strong> in the top-left of the mobile 3D view to open the 4-tab real-time studio panel:<br><br>
+                        1. <strong>CAD Tab:</strong> <em>Solid, Wireframe, X-Ray</em> modes, <em>Box</em>, <em>Grid</em>, and horizontal <em>Section</em> (10%–100%) slider.<br>
+                        2. <strong>Material Tab:</strong> 9 surface finishes (<em>Smooth, Steel, Alum, Copper, Plaster, Brick, Concrete, Wood, Ceramic</em>) and 5 floor options (<em>Shadow, Off, Parquet, Tile, Concrete</em>).<br>
+                        3. <strong>Light Tab:</strong> Real-time shadows, shadowless <em>CNC Flat Light</em>, and live <code>07:00–18:00</code> <em>Sun Hour</em> slider.<br>
+                        4. <strong>View Tab:</strong> <em>ISO, TOP, FRONT, BACK, EYE</em> camera presets and zoom controls.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">3D Cabinet Designer</span><canvas data-demo="cabinet_3d"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Mobile Only</span>
+                                <span class="p-badge new-tag">New</span>
+                            </div>
+                        </div>
+                        <strong>3D Cabinet Designer:</strong><br><br>
+                        Design parametric cabinets, wardrobes, kitchen units, or dressers and export instant cut lists and 3D files.<br><br>
+                        1. Open <strong>3D Cabinet Designer</strong> and choose your unit (<code>mm, cm, m, in, ft</code>).<br>
+                        2. <strong>Tab 1 (Size &amp; Base):</strong> Set width, height, depth, board thickness, shelves (0–20), drawers (0–8 with live open slider), and base/leg type.<br>
+                        3. <strong>Tab 2 (Doors &amp; Glass):</strong> Choose door style (<em>None, Hinged 1–4, Single/Double Sliding, Lift/Drop</em>), open percentage, and glass finish.<br>
+                        4. <strong>Tab 3 (Handles &amp; Colors):</strong> Pick handle style, finish (<em>Chrome, Black, Gold</em>), and separate Carcass / Door colors.<br>
+                        5. <strong>Send to Cut List &amp; Export:</strong> Send parts directly to <strong>Cut List Optimizer</strong> or export as <strong>PDF</strong>, <strong>STL</strong>, or interactive <strong>3D HTML</strong>.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">3D Sheet Metal</span><canvas data-demo="sheet_metal"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>3D Sheet Metal Fold:</strong><br><br>
+                        Fold and unfold L, U, Z, and Box sheet-metal profiles in 3D, and calculate flat-blank dimensions and weight.<br><br>
+                        1. Select profile type (<strong>L, U, Z, Box</strong>) and unit.<br>
+                        2. Drag the <strong>Fold</strong> slider between <code>0%</code> (flat pattern) and <code>100%</code> (folded 3D part).<br>
+                        3. Set dimensions, thickness, and metal type (<em>Steel, Stainless, Aluminum, Copper, Black Painted</em>), then export as <strong>PDF</strong>, <strong>STL</strong>, or <strong>3D HTML</strong>.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">STL / OBJ Viewer</span><canvas data-demo="stl_viewer"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>3D STL / OBJ Viewer:</strong><br><br>
+                        Open <code>.STL</code> and <code>.OBJ</code> files for bounding-box, volume, and weight analysis, or view saved 2D projects in 3D.<br><br>
+                        1. Tap the folder icon to open any <code>.STL</code>, <code>.OBJ</code>, or <code>.JSON</code> file.<br>
+                        2. Switch between <strong>Solid, Wireframe</strong>, and <strong>X-Ray</strong>, slice with the <strong>Z-Section</strong> slider, or rotate 90° upright.<br>
+                        3. Pick from 7 materials (<em>PLA, ABS, PETG, Aluminum, Steel, Stainless, Brass</em>) for instant weight calculation and share as <strong>STL</strong> or <strong>3D HTML</strong>.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. FIELD, BOQ & CALCULATORS -->
+            <div class="docs-section" id="field-engineering" data-category-group>
+                <h2>Field Tools, Live BOQ, Rule Check &amp; Calculators</h2>
+                <p>Capture site data on mobile, run live takeoffs and checks on desktop, and complete civil, CNC, cut-list, and electrical calculations in one place.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Site Pin</span><canvas data-demo="site_pin"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Site Pin &amp; Field Notes:</strong><br><br>
+                        Attach color-coded priority pins (<em>High = Red, Medium = Orange, Low = Blue</em>), notes, and photos directly to points on your plan (mobile supports live camera capture and voice-to-text). Tap any pin in <strong>List Site Pins</strong> to jump the camera straight to that spot.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">PDF Site Report</span><canvas data-demo="pdf_report"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>PDF Proposal &amp; Site Report:</strong><br><br>
+                        Combines smart wall lengths/areas, room m², line totals, block counts, and photo site pins into a clean A4 PDF report ready to share via WhatsApp or email.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Photo Markup</span><canvas data-demo="photo_markup"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>Photo Measure &amp; Markup:</strong><br><br>
+                        Take or pick a site photo, choose your unit, and draw <strong>Dimensions, Arrows, Circles, or Text</strong> directly on the image. Share as <strong>PNG</strong>, export a dimensioned <strong>PDF</strong> report, or tap <strong>+ Task</strong> to send it straight to <em>Task Tracker</em>.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Task Tracker</span><canvas data-demo="task_tracker"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>Job &amp; Task Tracker:</strong><br><br>
+                        Track site punch lists with photos, assignees, due dates, priority tags, and voice input. Tap a task's status icon to cycle <em>To Do → In Progress → Done</em>, filter by project or status, and export a photo-backed <strong>PDF</strong> report.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="desktop">
+                    <div class="demo-stage"><span class="demo-stage-label">Auto-BOQ &amp; Rule Check</span><canvas data-demo="boq_drc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge desktop">Desktop Only</span></div>
+                        </div>
+                        <strong>Live Auto-BOQ &amp; Rule Check (DRC):</strong><br><br>
+                        • <strong>Auto-BOQ:</strong> Open from the <em>Construction Calc</em> Ribbon group to tabulate wall lengths, room areas, line totals, and block counts live from your drawing.<br>
+                        • <strong>Rule Check:</strong> Set minimum clearance (default 90 cm) and scan for gaps or overlaps; click any warning to focus the camera or highlight all issues on the canvas.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Construction Calcs</span><canvas data-demo="construction_calc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Construction, Steel &amp; Cost Calculators (Shared):</strong><br><br>
+                        Access 6 built-in tools from the <strong>Calculators</strong> menu: <strong>Concrete &amp; Structural</strong> (columns, beams, slabs, footings, stairs), <strong>Material Estimator</strong> (brick, plaster, paint, tile), <strong>Steel Weight</strong> (IPE, HEA, HEB, UPN, angles, tubes, plates), <strong>Rebar Reference</strong>, and <strong>Unit &amp; Currency Converter</strong>.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Cut List Optimizer</span><canvas data-demo="cut_opt"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>2D Panel &amp; 1D Linear Cut List Optimizer:</strong><br><br>
+                        Nest sheets (MDF, plywood, metal) or linear stock (profiles, pipes) with minimal waste. Set stock size, saw kerf, optional unit price, and grain rotation; add parts manually or import from <em>3D Cabinet Designer</em>, then export the color-coded cutting layout as <strong>PDF</strong>.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">CNC &amp; Geometry</span><canvas data-demo="cnc_machining"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>Mechanical, CNC, Sheet Metal &amp; CAD Geometry Solver:</strong><br><br>
+                        • <strong>CNC &amp; Sheet Metal (3 Tabs):</strong> Bend Allowance/Deduction &amp; V-Die width (send straight to <em>3D Sheet Metal</em>), CNC Speeds &amp; Feeds (RPM and mm/min), and searchable <code>M2–M36</code> ISO Metric Thread &amp; Tap Drill chart.<br>
+                        • <strong>CAD Geometry Solver (3 Tabs):</strong> Right Triangle &amp; Slope, Arc &amp; Chord, and Regular Polygon (3–24 sides) + Polar-to-Cartesian converter with live diagrams and <strong>PDF</strong> export.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Electrical &amp; Lighting</span><canvas data-demo="electrical_calc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Mobile Only</span></div>
+                        </div>
+                        <strong>Electrical &amp; Lighting Calculator (3 Tabs):</strong><br><br>
+                        1. <strong>Cable &amp; Voltage Drop:</strong> Calculate recommended cable size (mm²), current (A), voltage drop, and breaker rating for 1~ 230V / 3~ 400V copper or aluminum runs.<br>
+                        2. <strong>Lighting &amp; Fixtures:</strong> Compute fixture count and live ceiling grid layout (rows × columns) from room dimensions and preset room types.<br>
+                        3. <strong>Panel Power / Current / Breaker:</strong> Calculate apparent power (kVA), reactive power (kVAr), main breaker, and feeder cable with <strong>PDF</strong> export.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. TROUBLESHOOTING -->
+            <div class="docs-section" id="troubleshooting">
+                <h2>CAD Troubleshooting &amp; Tips</h2>
+                <div class="troubleshoot-grid interactive-card">
+                    <div class="t-item">
+                        <h3>Why Isn't Trim Working?</h3>
+                        <p>Make sure the lines physically intersect each other. For non-intersecting lines, use the <strong>Extend</strong> tool instead.</p>
+                    </div>
+                    <div class="t-item">
+                        <h3>Why Isn't Hatch Applying?</h3>
+                        <p>The boundary must be completely closed. Even a tiny gap will trigger an "Open Loop" error—use <strong>Join</strong> or Snap to close the perimeter.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. FAQ -->
+            <div class="docs-section" id="faq">
+                <h2>Frequently Asked Questions</h2>
                 <div class="faq-accordion">
                     <details class="faq-item">
-                        <summary>Can I open other DXF files with TamgamCAD?</summary>
-                        <p>Yes, TamgamCAD fully supports the industrial DXF format. You can both import and export your projects.</p>
+                        <summary>Can I open DXF files from other CAD programs in TamgamCAD?</summary>
+                        <p>Yes, TamgamCAD supports the industry-standard DXF format for both importing and exporting projects.</p>
                     </details>
                     <details class="faq-item">
-                        <summary>Does TamgamCAD work offline (without internet)?</summary>
-                        <p>Yes, TamgamCAD is optimized to run entirely on your device. You can draft and save without an internet connection.</p>
+                        <summary>Does TamgamCAD work offline without an internet connection?</summary>
+                        <p>Yes, all drafting, 3D modeling, and local saving run completely offline on your device. Internet is only needed for Tamgam Cloud sync.</p>
                     </details>
                     <details class="faq-item">
-                        <summary>Is there stylus support on Android tablets?</summary>
-                        <p>Yes, it works compatibly with pen pressure and sensitivity, allowing you to create more detailed technical drawings.</p>
+                        <summary>Is stylus support available on Android tablets?</summary>
+                        <p>Yes, TamgamCAD works smoothly with styluses and external keyboards for millimeter-precise drafting on tablets.</p>
                     </details>
                 </div>
             </div>
 
-            <div class="cta-highlight-box interactive-card" data-aos="zoom-in" style="margin-top: 40px;">
-                <h3 style="font-size: 24px; margin-bottom: 15px;">Start 2D Technical Drawing Now</h3>
-                <p>Download TamgamCAD for a professional CAD experience on mobile and tablet.</p>
+            <div class="cta-highlight-box interactive-card">
+                <h3>Start 2D &amp; 3D Technical Drafting Today</h3>
+                <p>Download TamgamCAD for a fast, professional CAD workflow on Windows desktop and Android mobile.</p>
                 <div class="cta-btn-container">
-                    <a href="index.html#platformlar" class="btn-primary">Download Now</a>
+                    <a href="index-en.html#platforms" class="btn-primary">Download Now</a>
                 </div>
             </div>
 
         </div>
     </div>
 </section>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const sections = document.querySelectorAll('.docs-section');
-            const navLinks = document.querySelectorAll('.docs-nav a');
-
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    if (scrollY >= sectionTop - 150) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href').includes(current)) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        });
-    </script>
 </main>
-<footer>
-        <div class="container footer-container">
-            <div class="footer-col">
-                <a href="index-en.html" class="logo">
-                     <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img" width="421" height="122" loading="lazy">
-                </a>
-                <p>An optimized, fast, and secure 2D CAD solution for professionals.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="features.html">Features</a></li>
-                    <li><a href="guide.html">User Guide</a></li>
-                    <li><a href="blog-en.html">Blog</a></li>
-                    <li><a href="index-en.html#iletisim">Contact</a></li>
-                </ul>
-            </div>
-          <div class="footer-col">
-                <h4>Legal</h4>
-                <ul>
-                    <li><a href="licence.html">Terms of Use (EULA)</a></li>
-                    <li><a href="licence.html">Privacy Policy</a></li>
-                    <li><a href="licence.html#pdpl">Website Terms & PDPL</a></li>
-                    <li><a href="cookies-policy.html">Cookie Policy</a></li>
-                </ul>
-            </div>
-                     <div class="footer-col">
-    <h4>Developer & Contact</h4>
-    <p class="developer-name"><strong>Esra ÖZDEL</strong></p>
-    <p class="developer-info">Türkiye</p>
-    <p class="developer-info"><a href="mailto:tamgamcad@hotmail.com">tamgamcad@hotmail.com</a></p>
-    
-    <div class="footer-socials">
-      
-        <a href="https://youtube.com/@TAMGAMCAD" target="_blank" title="YouTube" aria-label="TamgamCAD YouTube Channel">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
-        </a>
-    </div>
-</div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 TamgamCAD. All Rights Reserved.</p>
-        </div>
-    </footer>
 
-<!-- Scroll to Top Button -->
+<footer>
+    <div class="container footer-container">
+        <div class="footer-col">
+            <a href="index-en.html" class="logo">
+                <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img" width="422" height="122" loading="lazy">
+            </a>
+            <p>Fast, modern 2D &amp; 3D CAD and engineering solution for Windows and Android.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="guide.html">User Guide</a></li>
+                <li><a href="blog-en.html">Blog</a></li>
+                <li><a href="index-en.html#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+                <li><a href="licence.html">Terms of Use (EULA)</a></li>
+                <li><a href="licence.html">Privacy Policy</a></li>
+                <li><a href="licence.html#pdpl">Website Terms &amp; PDPL</a></li>
+                <li><a href="cookies-policy.html">Cookie Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Developer &amp; Contact</h4>
+            <p class="developer-name"><strong>Esra ÖZDEL</strong></p>
+            <p class="developer-info">Türkiye</p>
+            <p class="developer-info"><a href="mailto:tamgamcad@hotmail.com">tamgamcad@hotmail.com</a></p>
+            <div class="footer-socials">
+                <a href="https://youtube.com/@TAMGAMCAD" target="_blank" title="YouTube" aria-label="TamgamCAD YouTube Channel">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 TamgamCAD. All Rights Reserved.</p>
+    </div>
+</footer>
+
 <button id="scrollToTopBtn" aria-label="Scroll to top" class="scroll-to-top">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M18 15l-6-6-6 6"/>
     </svg>
 </button>
 
-<!-- AOS Animation Library Script -->
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-    // Initialize AOS
-    AOS.init({
-        once: true,
-        offset: 50,
-        duration: 600,
-        easing: 'ease-in-out'
-    });
-
-    // Scroll to Top Logic
-    const scrollToTopBtn = document.getElementById("scrollToTopBtn");
-    window.addEventListener("scroll", () => {
-        if (window.scrollY > 300) {
-            scrollToTopBtn.classList.add("show");
-        } else {
-            scrollToTopBtn.classList.remove("show");
-        }
-    });
-    scrollToTopBtn.addEventListener("click", () => {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-</script>
-
-    <div id="cookie-banner">
-        <div class="cookie-flex-container">
-
-    <div class="cookie-text">
-      This website uses cookies to improve user experience
-      and collect anonymous analytics data.
-
-      <a href="cookies-policy.html" class="cookie-link">
-         Cookie Policy
-      </a>
+<div id="cookie-banner">
+    <div class="cookie-flex-container">
+        <div class="cookie-text">
+            This website uses cookies to improve user experience and collect anonymous analytics data.
+            <a href="cookies-policy.html" class="cookie-link">Cookie Policy</a>
+        </div>
+        <div class="cookie-btn-group">
+            <button id="reject-cookies">Reject</button>
+            <button id="accept-cookies">Accept</button>
+        </div>
     </div>
-
-    <div class="cookie-btn-group">
-
-      <button id="reject-cookies">
-        Reject
-      </button>
-
-    <button id="accept-cookies">
-        Accept
-      </button>
-
-    </div>
-  </div>
 </div>
 
 <script>
-const banner = document.getElementById('cookie-banner');
+document.addEventListener('DOMContentLoaded', function() {
+    const sections = document.querySelectorAll('.docs-section');
+    const navLinks = document.querySelectorAll('.docs-nav a');
+    const scrollToTopBtn = document.getElementById('scrollToTopBtn');
 
-if (!localStorage.getItem('cookieChoice')) {
-  banner.style.display = 'block';
-}
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) scrollToTopBtn.classList.add('show');
+        else scrollToTopBtn.classList.remove('show');
 
-document.getElementById('accept-cookies').addEventListener('click', () => {
+        let current = '';
+        sections.forEach(section => {
+            if (section.classList.contains('platform-hidden')) return;
+            if (window.scrollY >= section.offsetTop - 160) {
+                current = section.getAttribute('id');
+            }
+        });
+        if (!current) return;
+        navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+        });
+    }, { passive: true });
 
-  gtag('consent', 'update', {
-    'analytics_storage': 'granted'
-  });
+    scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 
-  localStorage.setItem('cookieChoice', 'accepted');
-
-  banner.style.display = 'none';
-});
-
-document.getElementById('reject-cookies').addEventListener('click', () => {
-
-  gtag('consent', 'update', {
-    'analytics_storage': 'denied'
-  });
-
-  localStorage.setItem('cookieChoice', 'rejected');
-
-  banner.style.display = 'none';
+    const banner = document.getElementById('cookie-banner');
+    if (!localStorage.getItem('cookieChoice')) banner.style.display = 'block';
+    document.getElementById('accept-cookies').addEventListener('click', () => {
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        localStorage.setItem('cookieChoice', 'accepted');
+        banner.style.display = 'none';
+    });
+    document.getElementById('reject-cookies').addEventListener('click', () => {
+        gtag('consent', 'update', { 'analytics_storage': 'denied' });
+        localStorage.setItem('cookieChoice', 'rejected');
+        banner.style.display = 'none';
+    });
 });
 </script>
+<script src="js/tamgam-demos.js"></script>
 
 </body>
-
 </html>

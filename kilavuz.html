@@ -3,61 +3,47 @@
 <head>
     <meta charset="utf-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7H6342FC7T"></script>
-
 <script>
 window.dataLayer = window.dataLayer || [];
-
-function gtag(){
-  dataLayer.push(arguments);
-}
-
+function gtag(){ dataLayer.push(arguments); }
 gtag('js', new Date());
-
-gtag('consent', 'default', {
-  'analytics_storage': 'denied'
-});
-
-gtag('config', 'G-7H6342FC7T', {
-  anonymize_ip: true
-});
+gtag('consent', 'default', { 'analytics_storage': 'denied' });
+gtag('config', 'G-7H6342FC7T', { anonymize_ip: true });
 </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TamgamCAD Öğrenme Merkezi | Mobil CAD, DXF Düzenleme ve Teknik Çizim Rehberi</title>
-    <meta name="description" content="TamgamCAD ile mobilde teknik çizim yapın, DXF dosyalarını düzenleyin, Trim, Offset, Hatch ve Katman araçlarını öğrenin. Android ve Windows için profesyonel 2D CAD rehberi.">
+    <meta name="description" content="TamgamCAD ile mobilde ve masaüstünde teknik çizim yapın, DXF dosyalarını düzenleyin, Komut Satırı (CLI), Trim, Offset, Hatch, Katman, 3D Stüdyo ve hesaplayıcıları öğrenin.">
     <meta name="author" content="TamgamCAD">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tamgamcad.com/kilavuz.html">
-    <meta property="og:title" content="Kullanım Kılavuzu ve Belgeler | TamgamCAD 2D CAD Yazılımı">
-    <meta property="og:description" content="TamgamCAD 2D CAD yazılımının arayüzü, çizim araçları, boolean işlemleri ve katman yönetimi hakkında detaylı Türkçe kullanım kılavuzu.">
-    <meta property="og:image" content="https://tamgamcad.com/img/hero_img.png">
+    <meta property="og:title" content="Kullanım Kılavuzu ve Belgeler | TamgamCAD 2D &amp; 3D CAD Yazılımı">
+    <meta property="og:description" content="TamgamCAD yazılımının arayüzü, çizim araçları, komut satırı, boolean işlemleri, katman yönetimi, 3D Stüdyo ve mühendislik araçları hakkında detaylı Türkçe kullanım kılavuzu.">
+    <meta property="og:image" content="https://tamgamcad.com/img/masaustumobil.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://tamgamcad.com/kilavuz.html">
-    <meta name="twitter:title" content="Kullanım Kılavuzu ve Belgeler | TamgamCAD 2D CAD Yazılımı">
-    <meta name="twitter:description" content="TamgamCAD 2D CAD yazılımının arayüzü, çizim araçları, boolean işlemleri ve katman yönetimi hakkında detaylı Türkçe kullanım kılavuzu.">
-    <meta name="twitter:image" content="https://tamgamcad.com/img/hero_img.png">
+    <meta name="twitter:title" content="Kullanım Kılavuzu ve Belgeler | TamgamCAD">
+    <meta name="twitter:description" content="TamgamCAD arayüzü, 2D/3D araçları, komut satırı ve mühendislik hesaplayıcıları hakkında detaylı Türkçe kullanım kılavuzu.">
+    <meta name="twitter:image" content="https://tamgamcad.com/img/masaustumobil.webp">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tamgamcad.com/kilavuz.html">
     <link rel="alternate" hreflang="tr" href="https://tamgamcad.com/kilavuz.html">
     <link rel="alternate" hreflang="en" href="https://tamgamcad.com/guide.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-    
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="css/main.css">
     <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="apple-touch-icon" href="img/favicon.png">
-       <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "TamgamCAD Kullanım Kılavuzu",
-  "url": "https://tamgamcad.com/kilavuz.html",
-  "image": "https://tamgamcad.com/img/logotransparan.png",
-  "description": "Profesyoneller için optimize edilmiş mobil odaklı, gelişmiş 2D CAD çözümü kullanım rehberi."
-}
-</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "TamgamCAD Kullanım Kılavuzu",
+      "url": "https://tamgamcad.com/kilavuz.html",
+      "image": "https://tamgamcad.com/img/logotransparan.png",
+      "description": "Profesyoneller için optimize edilmiş mobil ve masaüstü 2D/3D CAD çözümü kullanım rehberi."
+    }
+    </script>
 </head>
 
 <body>
@@ -66,718 +52,1160 @@ gtag('config', 'G-7H6342FC7T', {
         <a href="index.html" class="logo">
             <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img">
         </a>
-        
+
         <nav class="main-nav">
-                <ul>
-                    <li><a href="index.html">Ana Sayfa</a></li>
-                    <li><a href="ozellikler.html">Özellikler</a></li>
-                    <li><a href="kilavuz.html" class="active">Kullanım Kılavuzu</a></li>
-                    <li><a href="blog-tr.html">Blog</a></li>
-                    <li><a href="index.html#iletisim">İletişim</a></li>
-                </ul>
-            </nav>
-            <div class="lang-switch">
-                <a href="kilavuz.html" class="active" aria-label="Türkçe">TR</a> <span aria-hidden="true">|</span> <a href="guide.html" aria-label="İngilizce">EN</a>
-            </div>
-            
-              <a href="index.html#platformlar" class="btn-primary">TamgamCAD Sürümler</a>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="ozellikler.html">Özellikler</a></li>
+                <li><a href="kilavuz.html" class="active">Kullanım Kılavuzu</a></li>
+                <li><a href="blog-tr.html">Blog</a></li>
+                <li><a href="index.html#iletisim">İletişim</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-switch">
+            <a href="kilavuz.html" class="active" aria-label="Türkçe">TR</a> <span aria-hidden="true">|</span> <a href="guide.html" aria-label="İngilizce">EN</a>
         </div>
-    </header>
-    <main>
-        
+
+        <a href="index.html#platformlar" class="btn-primary">Sürümleri İncele</a>
+    </div>
+</header>
+
+<main>
 <section class="docs-page bg-light">
     <div class="container docs-container">
         <aside class="docs-sidebar">
             <h3>Öğrenme Merkezi</h3>
             <ul class="docs-nav">
-                <li><a href="#baslangic" class="active" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path></svg> Hızlı Başlangıç</a></li>
-                <li><a href="#dosya" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path></svg> DXF & Dosya Yönetimi</a></li>
-                <li><a href="#cizim" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path></svg> 2D Çizim Nasıl Yapılır?</a></li>
-                <li><a href="#duzenleme" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg> Trim, Offset & Düzenleme</a></li>
-                <li><a href="#boolean" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 5.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 5.5v0A4.5 4.5 0 0 1 9.5 1h5A4.5 4.5 0 0 1 19 5.5v0Z"></path><path d="M19 18.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 18.5v0A4.5 4.5 0 0 1 9.5 14h5a4.5 4.5 0 0 1 4.5 4.5v0Z"></path></svg> Şekil Birleştirme (Boolean)</a></li>
-                <li><a href="#olculendirme" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg> Ölçü, Tarama & Hatch</a></li>
-                <li><a href="#katmanlar" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg> Katmanlar & Blok Sistemi</a></li>
-                <li><a href="#problem-cozme" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg> CAD Sorun Giderme</a></li>
-                <li><a href="#faq" style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Sıkça Sorulan Sorular</a></li>
+                <li><a href="#baslangic" class="active">Hızlı Başlangıç</a></li>
+                <li><a href="#dosya">DXF, Bulut &amp; Dosya</a></li>
+                <li><a href="#cizim">2D Çizim Nasıl Yapılır?</a></li>
+                <li><a href="#duzenleme">Trim, Offset &amp; Düzenleme</a></li>
+                <li><a href="#boolean">Şekil Birleştirme (Boolean)</a></li>
+                <li><a href="#olculendirme">Ölçü, Tarama &amp; Hatch</a></li>
+                <li><a href="#katmanlar">Katmanlar, Blok &amp; .tlib</a></li>
+                <li><a href="#komut-satiri">Komut Satırı (CLI)</a></li>
+                <li><a href="#ucboyut">3D Stüdyo &amp; Tasarım</a></li>
+                <li><a href="#saha-muhendislik">Saha, Metraj &amp; Hesaplar</a></li>
+                <li><a href="#problem-cozme">CAD Sorun Giderme</a></li>
+                <li><a href="#faq">Sıkça Sorulan Sorular</a></li>
             </ul>
         </aside>
 
         <div class="docs-content">
-            
-           <div class="docs-section" id="giris" data-aos="fade-up">
 
-   <h1>TamgamCAD 2D CAD Araçları Öğrenme Merkezi</h1>
+            <!-- GİRİŞ -->
+            <div class="docs-section" id="giris">
+                <h1>TamgamCAD 2D &amp; 3D CAD Öğrenme Merkezi</h1>
 
-    <p>
-        TamgamCAD; mobil cihazlar, tabletler ve masaüstü sistemler için geliştirilen modern bir 
-        <strong>2D CAD programı</strong> ve teknik çizim uygulamasıdır. 
-        Mimari çizimler, mühendislik projeleri, teknik detay planları ve günlük CAD ihtiyaçları için 
-        optimize edilen TamgamCAD; kullanıcı dostu arayüzü, hassas çizim araçları ve dokunmatik ekran desteğiyle 
-        profesyonel çizim deneyimini daha erişilebilir hale getirir.
-    </p>
+                <!-- ARAMA VE PLATFORM FİLTRESİ -->
+                <div class="guide-toolbar">
+                    <div class="guide-search-wrap">
+                        <input type="search" id="guide-search-input" class="guide-search-input" placeholder="Araç veya konu ara (ör. Trim, 3D Dolap, CLI, .tlib, Hızlı Oda, Aks, Bulut...)" aria-label="Kılavuzda ara">
+                        <button type="button" id="guide-search-btn" class="guide-search-btn">Ara</button>
+                    </div>
+                    <div class="platform-filter-bar">
+                        <button type="button" class="filter-pill active" data-platform-filter="all">Tümü</button>
+                        <button type="button" class="filter-pill" data-platform-filter="desktop-only">Masaüstüne Özel</button>
+                        <button type="button" class="filter-pill" data-platform-filter="mobile-only">Mobile Özel</button>
+                        <button type="button" class="filter-pill" data-platform-filter="both-only">Ortak Araçlar</button>
+                    </div>
+                </div>
 
-    <p>
-        Uygulama içerisinde; çizgi, polyline, daire, yay, ölçülendirme, hatch (tarama), katman yönetimi, 
-        boolean işlemleri, blok sistemi ve izometrik çizim araçları gibi gelişmiş 
-        <strong>2D teknik çizim</strong> özellikleri bulunmaktadır. 
-        Ayrıca <strong>DXF görüntüleme</strong>, DXF içe aktarma ve dışa aktarma desteği sayesinde 
-        farklı CAD yazılımlarıyla uyumlu şekilde çalışabilirsiniz.
-    </p>
+                <div id="guide-filter-status" class="guide-filter-status">
+                    <span id="guide-filter-status-text"></span>
+                    <button type="button" class="guide-reset-btn" data-reset-filters>Filtreyi Temizle</button>
+                </div>
 
-    <p>
-        TamgamCAD özellikle <strong>tablet uyumlu CAD uygulaması</strong> yapısıyla öne çıkar. 
-        Android tabletler, dokunmatik ekranlı cihazlar, stylus kalemler, harici klavye ve fare desteği sayesinde 
-        mobil ortamda hassas teknik çizimler oluşturabilirsiniz. 
-        İster sahada ister ofiste olun; mimari planlar, mühendislik çizimleri, mekanik detaylar ve 
-        teknik projeler üzerinde hızlı şekilde çalışabilirsiniz.
-    </p>
+                <div id="guide-empty-state" class="guide-empty-state">
+                    <p>Aradığınız kriterde bir araç bulunamadı.</p>
+                    <button type="button" class="btn-primary" data-reset-filters>Tüm Kılavuzu Göster</button>
+                </div>
 
-    <p>
-        Bu öğrenme merkezi içerisinde; çizim araçlarının kullanımı, düzenleme işlemleri, ölçülendirme sistemleri, 
-        hatch araçları, katman yönetimi, DXF işlemleri, boolean araçları ve mobil CAD kullanımına dair 
-        detaylı kullanım kılavuzlarını bulabilirsiniz. 
-        Yeni başlayan kullanıcılar temel teknik çizim araçlarını öğrenebilir, profesyonel kullanıcılar ise 
-        gelişmiş CAD özelliklerini daha verimli şekilde kullanabilir.
-    </p>
+                <div class="info-box">
+                    <strong>İnteraktif Önizleme:</strong> Her aracın yanındaki çizim kutusunun üzerine fareyle gelerek (mobilde dokunarak) aracın nasıl kullanıldığını canlı izleyebilirsiniz.
+                </div>
 
-   <img src="img/snap_en.webp" alt="TamgamCAD Mobil ve Masaüstü Arayüzü" class="docs-img" data-aos="zoom-in" data-aos-delay="100" onerror="this.style.display='none'">
-</div>
+              </div>
 
-            <div class="docs-section" id="baslangic" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path></svg>
-                    CAD Arayüzü ve Kişiselleştirme İpuçları
-                </h2>
-                <p>Teknik çizim süreçlerini hızlandıran kişiselleştirilebilir ayarlar sayesinde TamgamCAD arayüzünü kendi çalışma alışkanlıklarınıza göre optimize ederek çizim hızınızı artırın. 
+            <!-- 1. BAŞLANGIÇ -->
+            <div class="docs-section" id="baslangic" data-category-group>
+                <h2>CAD Arayüzü ve Kişiselleştirme İpuçları</h2>
+                <p>Teknik çizim süreçlerini hızlandıran kişiselleştirilebilir ayarlar sayesinde TamgamCAD arayüzünü kendi çalışma alışkanlıklarınıza göre optimize ederek çizim hızınızı artırın.
                     Bu özelliklere ayarlar menüsünden ulaşabilirsiniz. Mobilde ayarlar bölümü sol açılır menü içerisinde yer alır.</p>
-                    <div class="content-box-style interactive-card">
-                    <ul>
-                    <li>
-                        <strong>Tema Ayarları:</strong> Açık ve koyu tema seçenekleri sayesinde uzun süreli 
-                        çizim çalışmalarında daha konforlu kullanım sağlayabilirsiniz.
-                    </li>
 
-                    <li>
-                        <strong>Izgara Sistemi (Grid):</strong> Teknik çizimlerde hizalama ve ölçü kontrolü için 
-                        çalışma alanındaki ızgarayı aktif edebilir veya gizleyebilirsiniz.
-                    </li>
-                    <li><strong>İzometrik Izgara:</strong> Çalışma alanını 30° ve 150° eksenlerine kilitleyerek kusursuz izometrik perspektifler çizmenize olanak tanır.</li>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tema &amp; Izgara</span><canvas data-demo="theme_grid"></canvas></div>
+                    <div class="guide-tool-body">
+                        <p><strong>Tema Ayarları:</strong> Açık ve koyu tema seçenekleri sayesinde uzun süreli çizim çalışmalarında daha konforlu kullanım sağlayabilirsiniz.</p>
+                        <p><strong>Izgara Sistemi (Grid):</strong> Teknik çizimlerde hizalama ve ölçü kontrolü için çalışma alanındaki ızgarayı aktif edebilir veya gizleyebilirsiniz.</p>
+                    </div>
+                </div>
 
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">İzometrik Izgara</span><canvas data-demo="iso_grid"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>İzometrik Izgara:</strong> Çalışma alanını 30° ve 150° eksenlerine kilitleyerek kusursuz izometrik perspektifler çizmenize olanak tanır.
+                    </div>
+                </div>
 
-                    <li>
-                        <strong>Kenetleme (Snap):</strong> Uç nokta, orta nokta, kesişim ve merkez yakalama özellikleri ile 
-                        hassas CAD çizimleri oluşturabilirsiniz.
-                    </li>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Kenetleme (Snap)</span><canvas data-demo="snap"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Kenetleme (Snap):</strong> Uç nokta, orta nokta, kesişim ve merkez yakalama özellikleri ile hassas CAD çizimleri oluşturabilirsiniz.
+                    </div>
+                </div>
 
-                    <li>
-                        <strong>Ölçek Ayarı:</strong> Çizimlerinizi mm, cm veya metre ölçeğinde düzenlemek için 
-                        ölçek belirleme aracını kullanabilirsiniz. <br>
-                       <strong>Ölçek ayarla nasıl kullanılır?</strong>  <br>
-                      <p>  -Ölçek ayarla aracını seçin ve ekran üzerinde ilk noktayı belirleyin nokta gride yapışınca ardından ikinci noktayı belirleyin. Açılan ekranda belirlediğiniz uzunluğun gerçek hayattaki karşılığını girin.</p>
-                    </li>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Ölçek Ayarı</span><canvas data-demo="scale_calibrate"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Ölçek Ayarı:</strong> Çizimlerinizi mm, cm veya metre ölçeğinde düzenlemek için ölçek belirleme aracını kullanabilirsiniz.<br>
+                        <strong>Ölçek ayarla nasıl kullanılır?</strong><br>
+                        <p>-Ölçek ayarla aracını seçin ve ekran üzerinde ilk noktayı belirleyin nokta gride yapışınca ardından ikinci noktayı belirleyin. Açılan ekranda belirlediğiniz uzunluğun gerçek hayattaki karşılığını girin.</p>
+                    </div>
+                </div>
 
-                    <li>
-                        <strong>Ölçü Girişi:</strong> Mobil cihazlar ve tabletler için optimize edilen ölçü giriş sistemi ile 
-                        çizim sırasında doğrudan hassas değer girebilirsiniz. 
-                        <div class="info-box" style="margin-top: 10px;">İpucu: Ölçü girişi aracı çizim araçları aktif olduğunda ekranın alt kısmında görünür. Araç paneli açık ise ölçü giriş alanı görünmeyebilir bunun için önce araç panelini kapatın.</div>
-                    </li>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Ölçü Girişi</span><canvas data-demo="dim_input"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Ölçü Girişi:</strong> Mobil cihazlar ve tabletler için optimize edilen ölçü giriş sistemi ile çizim sırasında doğrudan hassas değer girebilirsiniz.
+                        <div class="info-box">İpucu: Ölçü girişi aracı çizim araçları aktif olduğunda ekranın alt kısmında görünür.</div>
+                    </div>
+                </div>
 
-                    <li>
-                        <strong>Dik Mod (Orto):</strong> Çizgileri yalnızca yatay ve dikey eksenlerde çizmek için 
-                        F8 kısayolunu veya orto modunu kullanabilirsiniz.
-                    </li>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Dik Mod (Orto)</span><canvas data-demo="ortho"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Dik Mod (Orto):</strong> Çizgileri yalnızca yatay ve dikey eksenlerde çizmek için F8 kısayolunu veya orto modunu kullanabilirsiniz.
+                    </div>
+                </div>
 
-                    <li>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Büyüteç Aracı</span><canvas data-demo="magnifier"></canvas></div>
+                    <div class="guide-tool-body">
                         <strong>Büyüteç Aracı:</strong> Küçük detaylarla çalışırken yakınlaştırılmış teknik çizim deneyimi sağlar. Büyüteç aktif olduğunda parmağınız ile ekran üzerinde hareket ettirerek detaylı bakış imkanı elde edebilirsiniz.
-                    </li>
+                    </div>
+                </div>
 
-                </ul></div>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Akıllı Seçim Kutusu</span><canvas data-demo="selection"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Mavi ve Yeşil Seçim Kutusu:</strong><br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. <strong>Seçim Aracı</strong> aktifken boş bir noktadan basılı tutup sürükleyin.<br>
+                        2. <strong>Soldan Sağa (Mavi Kutu):</strong> Yalnızca kutunun tamamen içinde kalan nesneleri seçer.<br>
+                        3. <strong>Sağdan Sola (Yeşil Kesikli Kutu):</strong> Kutu sınırının temas ettiği tüm nesneleri hızlıca seçer.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Mobil Panel Stili</span><canvas data-demo="mobile_ui"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Sadece Mobil</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>Özelleştirilebilir Mobil Arayüz &amp; Dokunmatik Yardımcılar:</strong><br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Sol üstteki <strong>Menü &gt; Ayarlar</strong> bölümünü açın.<br>
+                        2. <strong>Panel Stili</strong> seçeneğiyle araç çubuğunu <em>Alt Yüzen Menü</em> veya <em>Sol Sabit Yan Menü</em> arasında anında değiştirin.<br>
+                        3. Çizim alanını genişletmek için <strong>Cetvel</strong> ve <strong>Komut Satırı</strong> anahtarlarını açıp kapatın.<br>
+                        4. Parmak ucunun çizimi kapatmasını önlemek için <strong>Dokunma Ofseti</strong>'ni (imleci 60 piksel yukarı taşır), seçili nesneleri milimetrik kaydırmak için <strong>Sanal Yön Tuşları</strong>'nı aktif edin (orta tuş hassas 1 px / hızlı 10 px modu arasında geçiş yapar).
+                    </div>
+                </div>
             </div>
 
-            <div class="docs-section" id="dosya" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path></svg>
-                    Mobilde DXF Açma ve Proje Yönetimi
-                </h2>
+            <!-- 2. DXF & DOSYA YÖNETİMİ -->
+            <div class="docs-section" id="dosya" data-category-group>
+                <h2>DXF Açma ve Proje Yönetimi</h2>
                 <p>Dosya işlemleri bölümde yer alan araçlar, projelerinizi yönetmenize ve farklı formatlarda dışa aktarmanıza olanak tanır.</p>
-                <div class="content-box-style interactive-card">
-                    <ul>
-                        <li><strong>DXF İçe/Dışa Aktar:</strong> Diğer CAD yazılımlarıyla uyumlu DXF dosyalarınızı telefonda açın veya projelerinizi DXF olarak kaydedin.</li>
-                        <li><strong>Çıktı Alma:</strong> Çizimlerinizi vektörel sunumlar ve yüksek çözünürlüklü baskılar için .SVG ve .PDF, hızlı paylaşımlar için ise .PNG formatında dışa aktarın.</li>
-                        <li><strong>Resim Üzerinden Çizim (Tracing):</strong> JPG veya PNG formatındaki teknik resim görsellerini altlık olarak ekleyip üzerlerinden çizim yapın.</li>
-                        <li><strong> Kaydet/Farklı Kaydet (JSON):</strong> Projelerinizi tüm katman verileriyle birlikte .json formatında yedekleyin.</li>
-                        <li><strong>Dosya Aç:</strong> Daha önce kaydedilen TamgamCAD proje dosyalarını tekrar açarak düzenlemeye devam edin.</li>
-                    </ul>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">DXF / PDF / SVG</span><canvas data-demo="dxf_io"></canvas></div>
+                    <div class="guide-tool-body">
+                        <p><strong>DXF İçe/Dışa Aktar:</strong> Diğer CAD yazılımlarıyla uyumlu DXF dosyalarınızı telefonda açın veya projelerinizi DXF olarak kaydedin.</p>
+                        <p><strong>Çıktı Alma:</strong> Çizimlerinizi vektörel sunumlar ve yüksek çözünürlüklü baskılar için .SVG ve .PDF, hızlı paylaşımlar için ise .PNG formatında dışa aktarın.</p>
+                        <p><strong>Kaydet/Farklı Kaydet (JSON):</strong> Projelerinizi tüm katman verileriyle birlikte .json formatında yedekleyin.</p>
+                        <p><strong>Dosya Aç:</strong> Daha önce kaydedilen TamgamCAD proje dosyalarını tekrar açarak düzenlemeye devam edin.</p>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Resim Üzerinden Çizim</span><canvas data-demo="tracing"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Resim Üzerinden Çizim (Tracing):</strong> JPG veya PNG formatındaki teknik resim görsellerini altlık olarak ekleyip üzerlerinden çizim yapın.<br><br>
+                        <strong>Altlık Opaklığı &amp; Ölçek Kalibrasyonu:</strong><br>
+                        1. Eklediğiniz görseli seçip <strong>Saha Pini &gt; Altlık Opaklığı</strong> üzerinden saydamlığını (%10–%100) ayarlayın.<br>
+                        2. Görsel üzerindeki bilinen bir duvar veya ölçünün iki ucunu <strong>Ölçek Ayarla</strong> ile kalibre ederek birebir gerçek ölçüde çizime başlayın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tamgam Cloud</span><canvas data-demo="cloud_sync"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge cloud">Tamgam Cloud</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>Bulut Projeleri (Windows ⇄ Android Senkronizasyonu):</strong><br><br>
+                        2D/3D CAD çizim projelerinizi tüm katmanları, birimleri ve proje bloklarıyla birlikte hesabınıza yedekleyip diğer cihazınızda açmanızı sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Her iki cihazda da aynı e-posta hesabınızla oturum açın (misafir hesaplarda bulut kaydı kapalıdır).<br>
+                        2. Çizim ekranı üst menüsündeki <strong>Bulut</strong> butonuna dokunup projenize bir ad vererek kaydedin.<br>
+                        3. Diğer cihazınızda <strong>Bulut Projelerim</strong> ekranından projenizi seçip kaldığınız yerden devam edin.<br><br>
+                        <div class="info-box"><strong>Not:</strong> Tamgam Cloud, 2D/3D CAD çizim projelerini cihazlar arasında senkronize eder. Sadece mobilde bulunan 3D Dolap, 3D Sac Büküm, STL/OBJ Görüntüleyici ve hesaplayıcılar cihazda yerel çalışır. Microsoft Store ve Google Play paketleri yalnızca satın alındığı platformda geçerlidir.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Hazır Şablonlar</span><canvas data-demo="quick_room"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Sadece Mobil</span>
+                            </div>
+                        </div>
+                        <strong>Şablonlar ve Örnekler:</strong><br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Mobil ana ekrandaki <strong>Şablonlar ve Örnekler</strong> şeridinden <em>Mimari Kat Planı</em>, <em>CNC Dekoratif Panel</em> veya <em>Mekanik Dişli</em> kartlarından birine dokunun.<br>
+                        2. Proje tüm katmanlarıyla tuvale yüklenir; doğrudan inceleyebilir, düzenleyebilir veya 3D görünümde yükseltebilirsiniz.
+                    </div>
                 </div>
             </div>
 
-            <div class="docs-section" id="cizim" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path></svg>
-                    2D Teknik Çizim Nasıl Yapılır?
-                </h2>
-                <p>TamgamCAD, dokunmatik ekran, stylus kalem, fare ve klavye desteği sayesinde farklı cihazlarda profesyonel çizim deneyimi sunar. 
+            <!-- 3. 2D TEKNİK ÇİZİM -->
+            <div class="docs-section" id="cizim" data-category-group>
+                <h2>2D Teknik Çizim Nasıl Yapılır?</h2>
+                <p>TamgamCAD, dokunmatik ekran, stylus kalem, fare ve klavye desteği sayesinde farklı cihazlarda profesyonel çizim deneyimi sunar.
                      Temel geometriden karmaşık formlara kadar tüm çizim araçlarını keşfedin.</p>
+
+                <div class="info-box">Çizim araçlarına araçlar panelinden, komut satırından ve klavyeden tek harf tuşlayarak ulaşabilirsiniz. Klavye kısayollarına uygulamadaki yardım menüsünden ulaşabilirsiniz.
+                   Çizim araçlarını hem ölçüsüz sürükle-bırak veya başlangıç-bitiş şeklinde kullanabilir hem de hassas ölçü girerek kullanabilirsiniz.</div>
+
                 
-                  <div class="info-box">Çizim araçlarına araçlar panelinden, komut satırından ve klavyeden tek harf tuşlayarak  ulaşabilirsiniz. Klavye kısayollarına uygulamadaki yardım menüsünden ulaşabilirsiniz.
-                   Çizim araçlarını hem ölçüsüz sürükle-bırak veya başlangıç-bitiş şeklinde kullanabilir hem de hassas ölçü girerek kullanabilirsiniz.  </div>
-                  <br> <div class="content-box-style interactive-card">
-                  <ul>
-                    <img src="img/linecircle.webp" alt="2D Teknik Çizim Araçları" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-               
-                    <li><strong>Düz Çizgi (Line) ve Çoklu Çizgi (Polyline):</strong> Başlangıç noktasını belirleyin ardından bitiş noktasını belirleyerek çizimi tamamlayın. Ölçü girişli çizim için ilk noktayı belirleyin ve çizginin yönünü belirlemek için o yönde hareket ettirin ardından ölçüyü girin onayladığınız an çizim o boyutta oluşur.
-                         Devamlı çizgi için son noktada çift tıklama yapın.</li>
-
-                    <li><strong>Daire (Circle):</strong> Önce merkez noktasını belirleyin istediğiniz boyutu elde etmek için merkezden uzaklaşın ve ikinci nokta ile çizimi tamamlayın. Ölçü girişli çizim için merkez noktasını belirledikten sonra yarıçap değerini girerek dairenizi oluşturun.</li>
-
-                    <li><strong>Yay (Arc):</strong> Önce başlangıç noktasını belirleyin ve parmağınızı/fareyi hiç bırakmadan kiriş uzunluğunu belirlemek için sürükleyin parmağınızı/fareyi bıraktığınız an kiriş oluşur ardından ikinci tıklama ile bombe yüksekliğini belirleyin. </li>
-
-                    <li><strong>Kare / Dikdörtgen (Rectangle):</strong> Önce ilk noktayı belirleyin ardından genişlik ve yüksekliği belirlemek için ikinci noktaya tıklayın veya sürükle bırak ile serbest çizim oluşturun. Ölçülü giriş için klavyeden Genişlik X Yükseklik (veya Genişlik * Yükseklik) formatında net ölçü girin ya da ölçü girişini kullanın.</li>
-
-                    <li><strong>Elips (Ellipse):</strong> Sürükle-bırak yöntemiyle eksen genişliklerini belirleyerek serbest elipsler oluşturun.</li>
-
-                    <li><strong>Çokgen (Polygon):</strong> Önce kenar sayısını belirleyin ve ekran üzerinde merkez belirleyin istenilen boyuta geldiğinde çizimi bitirin.</li>
-
-                    <li><strong>Halka (Donut):</strong> Önce merkez noktasını belirleyin, ardından sırasıyla iç çemberin ve dış çemberin yarıçaplarını girerek kalın cidarlı bir halka oluşturun.</li>
-                    
-                    <img src="img/ttr.webp" alt="2D Teknik Çizim Araçları" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-               
-                    <li><strong>Tan-Tan-Radius (TTR):</strong> İki farklı nesneye teğet olan ve belirlediğiniz yarıçap değerine sahip bir çember çizmek için kullanın. TTR için önce ilk nesneye ardından ikinci nesneye tıklayın ve açılan pencereden bir yarıçap değeri girin. Girdiğiniz yarıçap değeri, iki nesne arasındaki mesafeye geometrik olarak uygun olmalıdır. TTR ile oluşan çemberleri sonradan Trim komutuyla budayarak yumuşak köşe dönüşleri elde edebilirsiniz.</li>
-                    
-                    <li><strong>Teğet Çizgi (Tangent Line):</strong> : İki farklı çemberin dış yüzeylerine kusursuz bir şekilde teğet geçen doğrusal çizgiler çizmek için kullanın.</li>
-
-                    <li><strong>Serbest Çizim (Freehand):</strong> Vektörel tabanlı serbest çizim aracıyla stylus veya dokunmatik ekran ile organik çizimler yapın. Serbest çizgi matematiksel alt yapısı sayesinde düzenleme araçları ile beraber kullanılabilir.</li>
-                </ul></div>
-
-            </div>
-
-            <div class="docs-section" id="duzenleme" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-                    Trim, Offset ve Proje Düzenleme Rehberi
-                </h2>
-                <p>Mevcut çizimlerinizi modifiye ederek profesyonel detaylar ekleyin.</p>
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Kırp & Uzat (Trim & Extend):</strong><br><br>
-        <img src="img/trimextend.webp" alt="2D Teknik Çizim Araçları" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-               
-        <strong>Trim (Kırp) Nasıl Kullanılır?</strong><br>
-        1. Araç menüsünden <strong>Trim</strong> aracını seçin.<br>
-        2. Kırpmak istediğiniz alana dokunun.<br>
-        3. Sistem, kesişim noktasına göre fazla kısmı otomatik olarak kaldıracaktır.<br><br>
-
-        <em>Örnek:</em> Duvar çizgilerinin taşan kısımlarını temizlemek veya kesişen çizgileri düzenlemek için kullanılır.<br><br>
-
-        <strong>Extend (Uzat) Nasıl Kullanılır?</strong><br>
-        1. Araç panelinden <strong>Extend</strong> aracını seçin.<br>
-        2. Çizginin ulaşmasını istediğiniz referans çizgiye dokunun.<br>
-        3. Çizgi otomatik olarak hedef nesneye kadar uzatılır.<br><br>
-
-        <div class="info-box">
-        <strong>İpucu:</strong> Trim ve Extend işlemlerinin çalışabilmesi için nesnelerin kesişmesi veya aynı doğrultuda olması gerekir.
-        </div>
-        
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Ötele (Offset):</strong><br><br>
-
-        1. Paralel kopyasını oluşturmak istediğiniz nesneyi seçin.<br>
-        2. Araç panelinden <strong>Offset</strong> aracını seçin.<br>
-        3. Açılan pencerede mesafe değerini girin.<br>
-        4. İç veya dış yönü belirlemek için +/- değerlerini kullanın.<br><br>
-
-        <em>Örnek:</em> Mimari planlarda duvar kalınlığı oluşturmak veya paralel teknik çizgiler üretmek için kullanılır.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Döndür (Rotate):</strong><br><br>
-
-        1. Döndürmek istediğiniz nesneyi seçin.<br>
-        2. Araç panelinden <strong>Rotate</strong> aracını seçin.<br>
-        3. Açılan pencerede döndürme açısını girin.<br>
-        4. İşlem otomatik uygulanacaktır.<br><br>
-
-        <em>Örnek:</em> Teknik parçaları belirli açılarda hizalamak veya yerleşim planlarını çevirmek için kullanılır.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Aynala (Mirror):</strong><br><br>
-
-        1. Aynalamak istediğiniz nesneleri seçin.<br>
-        2. Araç panelinden <strong>Mirror</strong> aracını seçin.<br>
-        3. Simetri ekseninin başlangıç noktasını belirleyin.<br>
-        4. Ardından bitiş noktasını seçin.<br>
-        5. Sistem seçilen nesnenin simetrik kopyasını oluşturacaktır.<br><br>
-        <em>Örnek:</em> Simetrik mobilyalar, mekanik parçalar veya plan çizimlerinde hızlı çoğaltma sağlar.
-        
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>İpucu:</strong> Hassas simetri için dik (orto) modunu aktif edin.
-        </div>
-
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Çoğalt (Array):</strong><br><br>
-
-        <strong>Dikdörtgensel Çoğaltma:</strong><br>
-        1. Çoğaltılacak nesneyi seçin.<br>
-        2. Araç panelinden <strong>Array</strong> aracını açın.<br>
-        3. Açılan pencereden dikdörtgensel çoğaltma seçeneğini belirleyin.<br>
-        3. Satır ve sütun sayılarını girin.<br>
-        4. Nesneler arası mesafeyi belirleyin.<br>
-        5. Sistem otomatik çoğaltma yapacaktır.<br><br>
-
-        <strong>Dairesel Çoğaltma:</strong><br>
-        1. Çoğaltılacak nesneyi seçin.<br>
-        2. Araç panelinden <strong>Array</strong> aracını açın.<br>
-        3. Açılan pencereden dairesel çoğaltma seçeneğini belirleyin.<br>
-        4. Merkez noktayı belirleyin.<br>
-        5. Kopya sayısını girin.<br>
-        6. Dönüş açısını ayarlayın.<br>
-        7. Nesneler dairesel düzende yerleştirilir.<br><br>
-         <em>Örnek:</em> Kolon dizilimi, vida delikleri veya tekrar eden teknik detaylarda kullanılır.
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>İpucu:</strong> Tam dönüş için "Nesneleri Döndür" seçeneğinin seçili olmadığına dikkat edin.
-        </div>
-          
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Pah Kır & Köşe Yuvarla (Chamfer ve Fillet):</strong><br><br>
-        <img src="img/chamfer.webp" alt="2D Teknik Çizim Araçları" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-          
-        <strong>Chamfer (Pah Kırma):</strong><br>
-        1. Önce pah kırılacak iki düz çizgiyi seçin.<br>
-        1. Araç panelinden <strong>Chamfer</strong> aracını seçin.<br>
-        3. Pah mesafesini girin.<br>
-        4. Köşe düz kesim şeklinde düzenlenecektir.<br><br>
-
-        <strong>Fillet (Köşe Yuvarlama):</strong><br>
-        1. Önce köşe yuvarlanacak iki düz çizgiyi seçin.<br>
-        2. Araç panelinden <strong>Fillet</strong> aracını seçin.<br>
-        3. Yuvarlama yarıçapını girin.<br>
-        4. Sistem otomatik yay oluşturacaktır.<br><br>
-
-        <em>Örnek:</em> Keskin köşeleri yumuşatmak veya teknik geçişler oluşturmak için kullanılır.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Ölçekle (Scale):</strong><br><br>
-
-        1. Ölçeklenecek nesneyi seçin.<br>
-        2. Araç panelinden <strong>Scale</strong> aracını seçin.<br>
-        3. Açılan ekranda Ölçek oranını girin.<br>
-        4. Nesne orantılı şekilde büyütülür veya küçültülür.<br><br>
-
-        <em>Örnek:</em> Teknik detayları farklı ölçekte yeniden kullanmak için idealdir.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Yeniden Boyutlandır (Lengthen):</strong><br><br>
-        1. Uzatmak veya kısaltmak istediğiniz çizgiyi seçin.<br>
-        2. Araç panelinden <strong>Lengthen</strong> aracını seçin.<br>
-        3. Yeni uzunluk değerini girin.<br>
-        4. Sistem çizgiyi otomatik olarak güncelleyecektir.<br><br>
-
-        <em>Örnek:</em> Teknik çizimde ölçü değişikliği gerektiğinde hızlı düzenleme sağlar.
-    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="boolean" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 5.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 5.5v0A4.5 4.5 0 0 1 9.5 1h5A4.5 4.5 0 0 1 19 5.5v0Z"></path><path d="M19 18.5a4.5 4.5 0 0 1-4.5 4.5h-5A4.5 4.5 0 0 1 5 18.5v0A4.5 4.5 0 0 1 9.5 14h5a4.5 4.5 0 0 1 4.5 4.5v0Z"></path></svg>
-                    Gruplama, Parçalama ve Boolean İşlemleri
-                </h2>
-                <p>Kapalı alanları birleştirerek veya birbirinden çıkararak karmaşık parçalar tasarlayın.</p>
-              
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Grupla (Group) & Grubu Çöz (Ungroup):</strong><br><br>
-
-        <strong>Group Nasıl Kullanılır?</strong><br>
-        1. Birlikte hareket ettirmek istediğiniz nesneleri seçin.<br>
-        2. Araç panelinden <strong>Group</strong> komutunu açın.<br>
-        3. Seçilen tüm nesneler artık tek bir nesne gibi davranacaktır.<br><br>
-
-        <em>Örnek:</em> Kapı, pencere ve duvar detaylarını birlikte taşımak veya çoğaltmak için kullanılabilir.<br><br>
-
-        <strong>Ungroup Nasıl Kullanılır?</strong><br>
-        1. Daha önce oluşturulan grubu seçin.<br>
-        2. <strong>Ungroup</strong> komutunu çalıştırın.<br>
-        3. Grup içerisindeki tüm nesneler tekrar bağımsız hale gelir.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Grup işlemi nesneleri fiziksel olarak birleştirmez. Sadece birlikte seçilmesini ve taşınmasını kolaylaştırır.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Parçala (Explode) & Uç Uca Ekle (Join):</strong><br><br>
-
-        <strong>Explode (Parçala) Nasıl Kullanılır?</strong><br>
-        1. Polyline, polygon veya birleşik nesneyi seçin.<br>
-        2. İşlemler bölümünden <strong>Explode</strong> aracını seçin.<br>
-        3. Sistem nesneyi bağımsız çizgilere veya alt parçalara ayıracaktır.<br><br>
-
-        <em>Örnek:</em> Bir polyline içerisindeki tek bir segmenti düzenlemek istediğinizde kullanılır.<br><br>
-
-        <strong>Join (Uç Uca Ekle) Nasıl Kullanılır?</strong><br>
-        1. Birleştirmek istediğiniz çizgileri seçin.<br>
-        2. Çizgilerin uç noktalarının birbirine temas ettiğinden emin olun.<br>
-        3. İşlemler bölümünden <strong>Join</strong> aracını seçin.<br>
-        4. Sistem çizgileri tek bir sürekli nesneye dönüştürecektir.<br><br>
-
-        <em>Örnek:</em> Açık çizgileri kapalı polyline haline getirerek hatch veya boolean işlemlerine uygun hale getirebilirsiniz.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Dış Zarf Birleştir (Wrap):</strong><br><br>
-
-        1. Üst üste binen veya karmaşık şekilde iç içe geçmiş nesneleri seçin.<br>
-        2. İşlemler bölümünden <strong>Wrap</strong> aracını seçin.<br>
-        3. Sistem iç detayları analiz ederek yalnızca dış konturu oluşturacaktır.<br>
-        4. Yeni oluşan nesne kapalı bir çevre geometrisi olarak oluşturulur.<br><br>
-
-        <em>Örnek:</em> Birden fazla şekilden oluşan karmaşık planların dış sınırını hızlıca elde etmek için kullanılır.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Wrap işlemleri özellikle hatch, alan hesabı ve DXF dışa aktarma işlemlerinde temiz geometri oluşturmak için faydalıdır.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Boolean İşlemleri:</strong><br><br>
-        <img src="img/boolean.webp" alt="2D Teknik Çizim Araçları" class="docs-img" data-aos="zoom-in" onerror="this.style.display='none'">
-         
-        Boolean araçları yalnızca <strong>kapalı geometriler</strong> üzerinde çalışır. 
-        Daireler, kapalı polyline nesneleri ve birleşik şekiller arasında matematiksel geometri işlemleri yapabilirsiniz.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Birleştir (Union):</strong><br><br>
-
-        1. Birleştirilecek kapalı şekilleri seçin.<br>
-        2. işlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>Union</strong> alanını seçin.<br>
-        3. Üst üste gelen alanlar tek bir bütün haline dönüştürülür.<br><br>
-
-        <em>Örnek:</em> Birden fazla odadan oluşan mimari alanları tek bir kapalı plan haline getirmek için kullanılabilir.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Çıkar (Difference):</strong><br><br>
-
-        1. Ana şekli seçin.<br>
-        2. Çıkarılacak ikinci şekli belirleyin.<br>
-        3. işlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>Difference</strong> alanını seçin.<br>
-        4. İkinci şeklin kapladığı alan ana geometriden kesilerek çıkarılır.<br><br>
-
-        <em>Örnek:</em> Bir levha üzerinde delik açmak veya pencere boşluğu oluşturmak için kullanılabilir.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Kesişim (Intersection):</strong><br><br>
-
-        1. Kesişen kapalı nesneleri seçin.<br>
-        2. işlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>Intersection</strong> alanını seçin.<br>
-        3. Sistem yalnızca ortak kesişim alanını bırakacaktır.<br><br>
-
-        <em>Örnek:</em> İki farklı alanın ortak kullanım bölgesini hesaplamak veya analiz etmek için kullanılabilir.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Sadece Farklar (Exclusion / XOR):</strong><br><br>
-
-        1. Birbirine temas eden veya üst üste gelen şekilleri seçin.<br>
-        2. İşlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>XOR</strong> alanını seçin.<br>
-        3. Ortak kesişim alanı silinir ve yalnızca farklı bölgeler korunur.<br><br>
-
-        <em>Örnek:</em> Çakışan teknik alanları temizlemek veya karmaşık geometrileri ayırmak için kullanılabilir.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> XOR işlemi, kesişen alanları kaldırdığı için teknik çizimlerde temiz ve ayrıştırılmış geometri oluşturmak amacıyla sık kullanılır.
-        </div>
-    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="olculendirme" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
-                    Teknik Çizim Ölçülendirme ve Tarama (Hatch)
-                </h2>
-                <p>Projelerinize teknik derinlik ve materyal bilgisi ekleyin.</p>
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Ölçülendirme (Dimension):</strong><br><br>
-
-        Teknik çizimlerinizi standartlara uygun şekilde ölçülendirmek için doğrusal, açısal, çap ve yarıçap araçlarını kullanabilirsiniz.<br><br>
-
-        <strong>Doğrusal Ölçü Nasıl Eklenir?</strong><br>
-        1. Araç panelinden Dimension aracını açın ardından <strong>doğrusal</strong> ölçümü seçin.<br>
-        2. Ölçülendirilecek çizginin veya alanın başlangıç noktasını seçin.<br>
-        3. Ardından bitiş noktasını belirleyin.<br>
-        4. Sistem ölçü değerini otomatik olarak oluşturacaktır.<br><br>
-
-        <strong>Açısal Ölçü Nasıl Eklenir?</strong><br>
-        1. Araç panelinden Dimension aracını seçin ardından <strong>açısal</strong> ölçümü seçin.<br>
-        2. Ölçülendirilecek alanın örneğin üçgenin A noktası için önce B noktasını ve sonra C noktasını seçin.<br>
-        3. Sistem açı değerini otomatik hesaplayacaktır.<br><br>
-
-        <strong>Çap ve Yarıçap Ölçüsü:</strong><br>
-         1. Araç panelinden Dimension aracını seçin ardından <strong>çap</strong> veya <strong>yarıçap</strong> ölçümü seçin.<br>
-        2. Ölçülendirilecek daire veya yay nesnesini seçin.<br>
-        3. Çap veya yarıçap değeri otomatik oluşturulur.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Ölçüleri daha sonra manuel olarak Metin Düzenleme aracıyla içeriğini düzenleyebilir, mimari çentik ve ok ucu stillerini değiştirebilirsiniz.
-        </div>
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>İpucu:</strong> Koordinat eklemek için ölçü aracından <strong>Koordinat</strong> seçeneğini kullanabilirsiniz. Koordinat ölçüsü, belirlediğiniz noktanın X ve Y koordinatlarını teknik çizim üzerinde göstermek için idealdir.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Otomatik Alan Hesabı:</strong><br><br>
-
-        1. Kapalı bir geometri seçin.<br>
-        2. Ölçülendirme araçları içerisinden <strong>Alan Hesabı</strong> aracını açın.<br>
-        3. Sistem seçilen alanın ölçüsünü otomatik olarak hesaplayacaktır.<br><br>
-
-        <em>Örnek:</em> Oda metrekaresi, kapalı teknik alanlar veya yüzey hesaplamaları için kullanılabilir.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Alan hesabının doğru çalışabilmesi için seçilen geometrinin tamamen kapalı olması gerekir.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Tarama (Hatch) Kütüphanesi:</strong><br><br>
-
-        Hatch araçları, kapalı alanların içini teknik çizim standartlarına uygun desenlerle doldurmanızı sağlar.<br><br>
-
-        <strong>Hatch Nasıl Kullanılır?</strong><br>
-        1. <strong>Hatch</strong> aracını açın.<br>
-        2. Kullanmak istediğiniz deseni belirleyin.<br>
-        3. Tarama uygulanacak kapalı alanı seçin.<br>
-        4. Tarama işlemi otomatik uygulanacaktır.<br><br>
-         <div class="info-box">
-            <strong>İpucu:</strong> Dolgu rengi ve tarama çizgilerinin rengini ayrı ayrı ayarlayarak teknik çizimlerinizi daha okunabilir ve profesyonel hale getirebilirsiniz.
-        </div>
-        
-        <br>
-        <strong>Desteklenen Hatch Desenleri:</strong><br>
-        • Solid Dolgu<br>
-        • Dikey Çizgili<br>
-        • Diyagonal<br>
-        • Çapraz Tarama<br>
-        • Noktalı Desen<br>
-        • Tuğla<br>
-        • Dama<br>
-        • Petek<br>
-        • Beton Deseni<br><br>
-
-        <em>Örnek:</em> Betonarme alanlar, duvar taramaları, malzeme gösterimleri veya teknik kesit çizimleri için kullanılabilir.
-
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>İpucu:</strong> Dolgu rengini kaldırdığınızda çizgi rengi transparan hale gelir, çizime devam etmeden önce renk paletinden yeni çizgi rengi seçtiğinizden emin olun.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Metin ve Kılavuz (Text / Leader):</strong><br><br>
-
-        Teknik çizimlerde açıklama eklemek, detay göstermek ve nesneleri işaretlemek için metin ve oklu metin araçlarını kullanabilirsiniz.<br><br>
-
-        <strong>Düz Metin Ekleme:</strong><br>
-        1. Metin aracını seçin.<br>
-        2. Yazının yerleşeceği noktayı belirleyin.<br>
-        3. Metin içeriğini klavyeden girin.<br>
-        4. Yazı boyutunu, yazı tipini, rengini ve içeriğini düzenlemek için metnin üzerine çift tıklayın.<br><br>
-
-         <div class="info-box">
-            <strong>İpucu:</strong> Teknik çizimlerde sık kullanılan sembolleri (Ø, ±, °, ⌀ gibi) metin düzenleme ekranında klavyeden kolayca ekleyebilirsiniz.
-        </div><br>
-
-        <strong>Leader (Kılavuz Çizgisi) Nasıl Kullanılır?</strong><br>
-        1. Leader aracını açın.<br>
-        2. İşaretlenecek noktayı seçin.<br>
-        3. Ok yönünü belirleyin.<br>
-        4. Açıklama metnini girin.<br>
-        5. Sistem oklu açıklama çizgisini oluşturacaktır.<br><br>
-
-        <em>Örnek:</em> Teknik detay açıklamaları, parça isimleri veya üretim notları eklemek için kullanılabilir.
-        <div class="info-box" style="margin-top: 10px;">
-            <strong>İpucu:</strong> Oklu metnin içeriğini daha sonra düzenlemek için metnin üzerine çift tıklayarak metin düzenleme ekranını açabilirsiniz.
-        </div><br>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Tablo ve Ayarları:</strong><br><br>
-
-        Çalışma alanına teknik tablolar, malzeme listeleri veya özellik tabloları ekleyebilirsiniz.<br><br>
-
-        <strong>Tablo Oluşturma:</strong><br>
-        1. Notlandırma bölümünden <strong>Tablo</strong> aracını seçin.<br>
-        2. Tabloyu yerleştirmek istediğiniz alanı seçin.<br>
-        3. Satır ve sütun sayılarını belirleyin.<br>
-        4. Tablo ekrana eklenince içeriğine veri eklemek için hücreye çift tıklayın<br>
-        5. <strong>Tablo Ayarları</strong> ile tablo özelliklerini düzenleyin.<br><br>
-
-
-        <em>Örnek:</em> Kapı-pencere listeleri, malzeme tabloları veya teknik açıklama bölümleri oluşturmak için kullanılabilir.
-    </li>
-
-                </ul></div>
-            </div>
-
-            <div class="docs-section" id="katmanlar" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 12 12 17 22 12"></polyline><polyline points="2 17 12 22 22 17"></polyline></svg>
-                    Profesyonel Katman (Layer) ve Blok Yönetimi
-                </h2>
-                <p>Karmaşık projeleri katmanlara ayırarak yönetin ve bloklarla hız kazanın.</p>
-                <div class="content-box-style interactive-card">
-                <ul style="list-style: none; margin-left: 0;">
-
-    <li style="margin-bottom: 25px;">
-        <strong>Katman Paneli (Layers):</strong><br><br>
-
-        Katman sistemi; büyük teknik çizimlerde nesneleri düzenli şekilde yönetmenizi sağlar. 
-        Çizimleri farklı kategorilere ayırabilir, görünürlüğü kontrol edebilir ve yanlış düzenlemeleri önleyebilirsiniz.<br><br>
-
-        <strong>Yeni Katman Oluşturma:</strong><br>
-        1. Üst menüden <strong>Layers</strong> panelini açın.<br>
-        2. Yeni katman oluşturmak için <strong>+</strong> işaretine dokunun.<br>
-        3. Sağ taraftaki üç nokta ile katman özelliklerini açın<br>
-        4. Katman ismini ve rengini belirleyin.<br><br>
-    
-
-        <strong>Katman Görünürlüğü:</strong><br>
-        • Katmanı gizleyerek çalışma alanından geçici olarak kaldırabilirsiniz.<br>
-        • Tekrar görünür yaparak çalışmaya devam edebilirsiniz.<br><br>
-
-        <strong>Katman Kilitleme:</strong><br>
-        • Kilitlenen katman üzerindeki nesneler seçilemez veya düzenlenemez.<br>
-        • Özellikle referans çizimleri korumak için kullanışlıdır.<br><br>
-
-        <em>Örnek:</em> Mimari projelerde duvarlar, ölçüler, mobilyalar ve elektrik çizimleri ayrı katmanlarda tutulabilir.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Katmanları düzenli isimlendirmek karmaşık projelerde çalışma hızını ciddi şekilde artırır.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Nesne Özellikleri (Properties):</strong><br><br>
-
-        Seçili nesnelerin görsel özelliklerini özellikler alanından hızlıca değiştirebilirsiniz.<br><br>
-
-        <strong>Değiştirilebilen Özellikler:</strong><br>
-        • Çizgi Rengi<br>
-        • Çizgi Tipi (Sürekli, Kesik, Noktalı vb.)<br>
-        • Çizgi Kalınlığı<br><br>
-
-        <strong>Nasıl Kullanılır?</strong><br>
-        1. Düzenlemek istediğiniz nesneyi seçin.<br>
-        2. <strong>Özellikler</strong> panelini açın.<br>
-        3. Renk, çizgi tipi veya kalınlık değerlerini değiştirin.<br>
-        4. Seçilen nesne anında güncellenecektir.<br><br>
-
-        <em>Örnek:</em> Teknik resimde düz çizgileri kesik çizgiye dönüştürmek veya önemli detayları farklı renklerle göstermek için kullanılabilir.
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Özellik Eşleştir (Match Properties):</strong><br><br>
-
-        Match Properties aracı; bir nesnenin görsel özelliklerini diğer nesnelere hızlıca aktarmanızı sağlar.<br><br>
-
-        <strong>Nasıl Kullanılır?</strong><br>
-        1. <strong>Özellik Eşleştir</strong> aracını açın.<br>
-        2. Özellikleri kopyalanacak kaynak nesneyi seçin.<br>
-        3. Ardından özellik aktarılacak hedef nesneye dokunun.<br>
-        4. Sistem renk, çizgi tipi ve çizgi kalınlığını otomatik aktaracaktır.<br><br>
-
-        <em>Örnek:</em> Büyük projelerde tüm çizgi stillerini manuel değiştirmek yerine tek tıkla standart görünüm oluşturabilirsiniz.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Özellik eşleştirme aracı, teknik çizimlerde görsel standart oluşturmayı hızlandırır.
-        </div>
-    </li>
-
-    <li style="margin-bottom: 25px;">
-        <strong>Blok Oluşturma:</strong><br><br>
-
-        Tekrar kullanılan çizimleri blok haline getirerek aynı nesneyi sürekli yeniden çizmek zorunda kalmadan kullanabilirsiniz.<br><br>
-
-        <strong>Blok Nasıl Oluşturulur?</strong><br>
-        1. Blok haline getirilecek nesneleri seçin.<br>
-        2. İşlemler alanından <strong>Blok Oluştur</strong> aracını seçin.<br>
-        3. Blok için bir isim belirleyin.<br>
-  
-        4. Blok konumunu belirleyin.<br>
-              <em>* Proje Kütüphanesi o an üzerinde çalıştığınız çizim dosyası için, Global Kütüphane farklı çizim dosyaları için kullanılır.</em><br>
-        5. Sistem nesneleri tek bir blok haline dönüştürecektir.<br><br>
-
-        <em>Örnek:</em> Kapılar, pencereler, mobilyalar veya teknik semboller için idealdir.      
-<br><br>
-        <strong>Blok Düzenleme:</strong><br>
-        • Bir bloğu düzenlemek için çift tıklayabilir ya da kütüphane panelinden ilgili alanı seçebilirsiniz<br>
-         - Anlık ve özel düzenleme için Varsayılan Özellikleri, tüm projedeki blokları tek seferde düzenlemek için İçeriği Düzenleyi kullanabilirsiniz.<br>
-        
-    </li>
-
-    <li style="margin-bottom: 25px;">
-       
-        <strong>Kütüphaneden Kullanma:</strong><br><br>
-        1. Kütüphane panelini açın.<br>
-        2. Kullanılacak bloğu seçin.<br>
-        3. Blok çalışma alanına yerleşecektir.<br><br>
-
-        <em>Örnek:</em> Standart teknik semboller veya sık kullanılan mimari detayları tüm projelerde tekrar kullanabilirsiniz.<br><br>
-
-        <div class="info-box">
-            <strong>İpucu:</strong> Global kütüphane kullanımı özellikle büyük projelerde ciddi zaman kazandırır.
-        </div>
-    </li>
-
-                </ul></div>
-            </div>
-
-           
-
-            <div class="docs-section" id="problem-cozme" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
-                    CAD Sorun Giderme ve İpuçları
-                </h2>
-                <div class="troubleshoot-grid interactive-card" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 20px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;">
-                    <div class="t-item">
-                        <h3 style="color: var(--dark-bg); margin-bottom: 10px; font-size: 18px;">Trim (Kırpma) Neden Çalışmıyor?</h3>
-                        <p style="font-size: 15px; color: var(--text-light);">Çizgilerin fiziksel olarak birbiriyle kesiştiğinden emin olun. Kesişmeyen objeler için <strong>Extend</strong> aracını kullanın.</p>
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Line</span><canvas data-demo="line"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Polyline</span><canvas data-demo="polyline"></canvas></div>
                     </div>
-                    <div class="t-item">
-                        <h3 style="color: var(--dark-bg); margin-bottom: 10px; font-size: 18px;">Hatch (Tarama) Neden Uygulanmıyor?</h3>
-                        <p style="font-size: 15px; color: var(--text-light);">Tarama yapabilmek için alanın tamamen kapalı olması gerekir. Eğer küçük bir boşluk bile varsa sistem "Açık Loop" hatası verir.</p>
+                    <div class="guide-tool-body">
+                        <strong>Düz Çizgi (Line) ve Çoklu Çizgi (Polyline):</strong> Başlangıç noktasını belirleyin ardından bitiş noktasını belirleyerek çizimi tamamlayın. Ölçü girişli çizim için ilk noktayı belirleyin ve çizginin yönünü belirlemek için o yönde hareket ettirin ardından ölçüyü girin onayladığınız an çizim o boyutta oluşur. Devamlı çizgi için son noktada çift tıklama yapın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Daire (Circle)</span><canvas data-demo="circle"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Daire (Circle):</strong> Önce merkez noktasını belirleyin istediğiniz boyutu elde etmek için merkezden uzaklaşın ve ikinci nokta ile çizimi tamamlayın. Ölçü girişli çizim için merkez noktasını belirledikten sonra yarıçap değerini girerek dairenizi oluşturun.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Yay (Arc)</span><canvas data-demo="arc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Yay (Arc):</strong> Önce başlangıç noktasını belirleyin ve parmağınızı/fareyi hiç bırakmadan kiriş uzunluğunu belirlemek için sürükleyin parmağınızı/fareyi bıraktığınız an kiriş oluşur ardından ikinci tıklama ile bombe yüksekliğini belirleyin.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Kare / Dikdörtgen</span><canvas data-demo="rectangle"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Kare / Dikdörtgen (Rectangle):</strong> Önce ilk noktayı belirleyin ardından genişlik ve yüksekliği belirlemek için ikinci noktaya tıklayın veya sürükle bırak ile serbest çizim oluşturun. Ölçülü giriş için klavyeden Genişlik X Yükseklik (veya Genişlik * Yükseklik) formatında net ölçü girin ya da ölçü girişini kullanın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Elips (Ellipse)</span><canvas data-demo="ellipse"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Elips (Ellipse):</strong> Sürükle-bırak yöntemiyle eksen genişliklerini belirleyerek serbest elipsler oluşturun.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Çokgen (Polygon)</span><canvas data-demo="polygon"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Çokgen (Polygon):</strong> Önce kenar sayısını belirleyin ve ekran üzerinde merkez belirleyin istenilen boyuta geldiğinde çizimi bitirin.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Halka (Donut)</span><canvas data-demo="donut"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Halka (Donut):</strong> Önce merkez noktasını belirleyin, ardından sırasıyla iç çemberin ve dış çemberin yarıçaplarını girerek kalın cidarlı bir halka oluşturun.
+                    </div>
+                </div>
+
+               
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tan-Tan-Radius (TTR)</span><canvas data-demo="ttr"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Tan-Tan-Radius (TTR):</strong> İki farklı nesneye teğet olan ve belirlediğiniz yarıçap değerine sahip bir çember çizmek için kullanın. TTR için önce ilk nesneye ardından ikinci nesneye tıklayın ve açılan pencereden bir yarıçap değeri girin. Girdiğiniz yarıçap değeri, iki nesne arasındaki mesafeye geometrik olarak uygun olmalıdır. TTR ile oluşan çemberleri sonradan Trim komutuyla budayarak yumuşak köşe dönüşleri elde edebilirsiniz.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Teğet Çizgi</span><canvas data-demo="tangent"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Teğet Çizgi (Tangent Line):</strong> : İki farklı çemberin dış yüzeylerine kusursuz bir şekilde teğet geçen doğrusal çizgiler çizmek için kullanın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Serbest Çizim</span><canvas data-demo="freehand"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Serbest Çizim (Freehand):</strong> Vektörel tabanlı serbest çizim aracıyla stylus veya dokunmatik ekran ile organik çizimler yapın. Serbest çizgi matematiksel alt yapısı sayesinde düzenleme araçları ile beraber kullanılabilir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Akıllı Kalem</span><canvas data-demo="smart_pen"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge new-tag">Yeni</span></div>
+                        </div>
+                        <strong>Akıllı Kalem:</strong> Serbest el taslaklarınızı anında düzgün CAD geometrisine (düz çizgi, yay, daire, elips, üçgen, kare/dikdörtgen, beşgen/altıgen ve L/U açık duvar çizgileri) dönüştürür.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Çizim menüsünden (masaüstünde <em>Serbest Çizgi &gt; Akıllı Kalem</em>) <strong>Akıllı Kalem</strong> aracını seçin.<br>
+                        2. Parmağınızı veya fareyi kaldırmadan şekli tek hamlede kabaca çizin; sistem çizim sırasında canlı hayalet önizleme ve ölçü etiketi gösterir.<br>
+                        3. Elinizi bıraktığınızda şekil otomatik olarak temiz vektöre dönüşür ve yatay/dikey eksenlere veya mevcut köşe noktalarına hizalanır. Tanınmayan serbest formlar (imza, bulut vb.) serbest eğri olarak korunur.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Akıllı Duvar</span><canvas data-demo="smart_wall"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Akıllı Duvar:</strong> Köşeleri otomatik birleşen, 3D yüksekliği ve isteğe bağlı tuğla taraması hazır çift çizgili mimari duvarlar oluşturur.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Çizim araçlarından (masaüstünde <em>Mimari &gt; Akıllı Duvar</em>) <strong>Akıllı Duvar</strong>'ı açın.<br>
+                        2. Açılan pencerede duvar kalınlığını (veya 10–30 cm hazır çiplerden birini), 3D duvar yüksekliğini ve isterseniz <strong>Tuğla Taraması</strong> seçeneğini belirleyip başlatın.<br>
+                        3. Tuvalde duvar köşelerine sırayla dokunun; bitirmek için son noktaya çift tıklayın. Çizilen duvarlar 3D görünümde ve metraj hesaplarında otomatik tanınır.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Hızlı Oda</span><canvas data-demo="quick_room"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Sadece Mobil</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>Hızlı Oda Sihirbazı:</strong> 5 hazır mimari şablonla (<em>Tek Oda, L-Oda, 1+1 Daire, 2+1 Daire ve Çoklu Oda</em>) saniyeler içinde 2D ve 3D hazır plan üretir.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Mobil çizim panelindeki yeşil <strong>Hızlı Oda</strong> butonuna dokunun.<br>
+                        2. Şablon türünü seçin; oda adı, genişlik, uzunluk, duvar kalınlığı ve 3D duvar yüksekliğini girin.<br>
+                        3. İsterseniz <strong>Kapı Boşluğu</strong>, <strong>Pencere Boşluğu</strong> ve <strong>Oda Adı / m² Etiketi</strong> seçeneklerini açık bırakıp <strong>Oluştur</strong>'a basın. Plan otomatik ölçeklenerek ekrana odaklanır.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="desktop">
+                    <div class="demo-stage"><span class="demo-stage-label">Aks ve Kolon</span><canvas data-demo="grid_axis"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge desktop">Sadece Masaüstü</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>Aks ve Kolon Oluşturucu:</strong> İnşaat projelerinde harf (A, B, C...) ve rakam (1, 2, 3...) etiketli taşıyıcı aks ızgarasını ve kesişim kolonlarını tek adımda yerleştirir.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Üst şerit menüsünden <strong>Mimari &gt; Aks ve Kolon</strong> aracını açın.<br>
+                        2. X ve Y aks aralıklarını virgülle ayırarak girin (ör. <code>400, 500, 400</code>).<br>
+                        3. Kesişimlere kolon yerleştirilsin kutusunu işaretleyip kolon en, boy ve 3D yüksekliğini girerek <strong>Oluştur</strong>'a tıklayın.
                     </div>
                 </div>
             </div>
 
-            <div class="docs-section" id="faq" data-aos="fade-up">
-                <h2 style="display: flex; align-items: center; gap: 10px; color: var(--primary-color);">
-                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
-                    Sıkça Sorulan Sorular
-                </h2>
+            <!-- 4. DÜZENLEME -->
+            <div class="docs-section" id="duzenleme" data-category-group>
+                <h2>Trim, Offset ve Proje Düzenleme Rehberi</h2>
+                <p>Mevcut çizimlerinizi modifiye ederek profesyonel detaylar ekleyin.</p>
+
+               
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Trim</span><canvas data-demo="trim"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Extend</span><canvas data-demo="extend"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Kırp &amp; Uzat (Trim &amp; Extend):</strong><br><br>
+                        <strong>Trim (Kırp) Nasıl Kullanılır?</strong><br>
+                        1. Araç menüsünden <strong>Trim</strong> aracını seçin.<br>
+                        2. Kırpmak istediğiniz alana dokunun.<br>
+                        3. Sistem, kesişim noktasına göre fazla kısmı otomatik olarak kaldıracaktır.<br><br>
+                        <em>Örnek:</em> Duvar çizgilerinin taşan kısımlarını temizlemek veya kesişen çizgileri düzenlemek için kullanılır.<br><br>
+                        <strong>Extend (Uzat) Nasıl Kullanılır?</strong><br>
+                        1. Araç panelinden <strong>Extend</strong> aracını seçin.<br>
+                        2. Çizginin ulaşmasını istediğiniz referans çizgiye dokunun.<br>
+                        3. Çizgi otomatik olarak hedef nesneye kadar uzatılır.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Trim ve Extend işlemlerinin çalışabilmesi için nesnelerin kesişmesi veya aynı doğrultuda olması gerekir.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Ötele (Offset)</span><canvas data-demo="offset"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Ötele (Offset):</strong><br><br>
+                        1. Paralel kopyasını oluşturmak istediğiniz nesneyi seçin.<br>
+                        2. Araç panelinden <strong>Offset</strong> aracını seçin.<br>
+                        3. Açılan pencerede mesafe değerini girin.<br>
+                        4. İç veya dış yönü belirlemek için +/- değerlerini kullanın.<br><br>
+                        <em>Örnek:</em> Mimari planlarda duvar kalınlığı oluşturmak veya paralel teknik çizgiler üretmek için kullanılır.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Döndür (Rotate)</span><canvas data-demo="rotate"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Döndür (Rotate):</strong><br><br>
+                        1. Döndürmek istediğiniz nesneyi seçin.<br>
+                        2. Araç panelinden <strong>Rotate</strong> aracını seçin.<br>
+                        3. Açılan pencerede döndürme açısını girin.<br>
+                        4. İşlem otomatik uygulanacaktır.<br><br>
+                        <em>Örnek:</em> Teknik parçaları belirli açılarda hizalamak veya yerleşim planlarını çevirmek için kullanılır.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Aynala (Mirror)</span><canvas data-demo="mirror"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Aynala (Mirror):</strong><br><br>
+                        1. Aynalamak istediğiniz nesneleri seçin.<br>
+                        2. Araç panelinden <strong>Mirror</strong> aracını seçin.<br>
+                        3. Simetri ekseninin başlangıç noktasını belirleyin.<br>
+                        4. Ardından bitiş noktasını seçin.<br>
+                        5. Sistem seçilen nesnenin simetrik kopyasını oluşturacaktır.<br><br>
+                        <em>Örnek:</em> Simetrik mobilyalar, mekanik parçalar veya plan çizimlerinde hızlı çoğaltma sağlar.
+                        <div class="info-box"><strong>İpucu:</strong> Hassas simetri için dik (orto) modunu aktif edin.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Çoğalt (Array)</span><canvas data-demo="array"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Çoğalt (Array):</strong><br><br>
+                        <strong>Dikdörtgensel Çoğaltma:</strong><br>
+                        1. Çoğaltılacak nesneyi seçin.<br>
+                        2. Araç panelinden <strong>Array</strong> aracını açın.<br>
+                        3. Açılan pencereden dikdörtgensel çoğaltma seçeneğini belirleyin.<br>
+                        3. Satır ve sütun sayılarını girin.<br>
+                        4. Nesneler arası mesafeyi belirleyin.<br>
+                        5. Sistem otomatik çoğaltma yapacaktır.<br><br>
+                        <strong>Dairesel Çoğaltma:</strong><br>
+                        1. Çoğaltılacak nesneyi seçin.<br>
+                        2. Araç panelinden <strong>Array</strong> aracını açın.<br>
+                        3. Açılan pencereden dairesel çoğaltma seçeneğini belirleyin.<br>
+                        4. Merkez noktayı belirleyin.<br>
+                        5. Kopya sayısını girin.<br>
+                        6. Dönüş açısını ayarlayın.<br>
+                        7. Nesneler dairesel düzende yerleştirilir.<br><br>
+                        <em>Örnek:</em> Kolon dizilimi, vida delikleri veya tekrar eden teknik detaylarda kullanılır.
+                        <div class="info-box"><strong>İpucu:</strong> Tam dönüş için "Nesneleri Döndür" seçeneğinin seçili olmadığına dikkat edin.</div>
+                    </div>
+                </div>
+
+                
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Chamfer</span><canvas data-demo="chamfer"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Fillet</span><canvas data-demo="fillet"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Pah Kır &amp; Köşe Yuvarla (Chamfer ve Fillet):</strong><br><br>
+                        <strong>Chamfer (Pah Kırma):</strong><br>
+                        1. Önce pah kırılacak iki düz çizgiyi seçin.<br>
+                        1. Araç panelinden <strong>Chamfer</strong> aracını seçin.<br>
+                        3. Pah mesafesini girin.<br>
+                        4. Köşe düz kesim şeklinde düzenlenecektir.<br><br>
+                        <strong>Fillet (Köşe Yuvarlama):</strong><br>
+                        1. Önce köşe yuvarlanacak iki düz çizgiyi seçin.<br>
+                        2. Araç panelinden <strong>Fillet</strong> aracını seçin.<br>
+                        3. Yuvarlama yarıçapını girin.<br>
+                        4. Sistem otomatik yay oluşturacaktır.<br><br>
+                        <em>Örnek:</em> Keskin köşeleri yumuşatmak veya teknik geçişler oluşturmak için kullanılır.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Ölçekle (Scale)</span><canvas data-demo="scale_obj"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Ölçekle (Scale):</strong><br><br>
+                        1. Ölçeklenecek nesneyi seçin.<br>
+                        2. Araç panelinden <strong>Scale</strong> aracını seçin.<br>
+                        3. Açılan ekranda Ölçek oranını girin.<br>
+                        4. Nesne orantılı şekilde büyütülür veya küçültülür.<br><br>
+                        <em>Örnek:</em> Teknik detayları farklı ölçekte yeniden kullanmak için idealdir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Lengthen</span><canvas data-demo="lengthen"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Yeniden Boyutlandır (Lengthen):</strong><br><br>
+                        1. Uzatmak veya kısaltmak istediğiniz çizgiyi seçin.<br>
+                        2. Araç panelinden <strong>Lengthen</strong> aracını seçin.<br>
+                        3. Yeni uzunluk değerini girin.<br>
+                        4. Sistem çizgiyi otomatik olarak güncelleyecektir.<br><br>
+                        <em>Örnek:</em> Teknik çizimde ölçü değişikliği gerektiğinde hızlı düzenleme sağlar.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Konuma Taşı &amp; Hizala</span><canvas data-demo="align_move"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Konuma Taşı &amp; Hizala:</strong><br><br>
+                        <strong>Konuma Taşı Nasıl Kullanılır?</strong><br>
+                        1. Taşımak istediğiniz nesneyi seçin (mobilde üstte hızlı işlem çubuğu, masaüstünde <em>Düzenle</em> grubunda <strong>Konuma Taşı</strong> aktif olur).<br>
+                        2. Açılan pencerede hedef X ve Y koordinatlarını girip onaylayın.<br><br>
+                        <strong>Hizala Nasıl Kullanılır?</strong><br>
+                        1. En az 2 nesneyi çoklu seçimle işaretleyin.<br>
+                        2. <strong>Hizala</strong> butonundan <em>Sola, Yatay Ortala, Sağa, Üste, Dikey Ortala</em> veya <em>Alta</em> seçeneğine tıklayın.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. BOOLEAN -->
+            <div class="docs-section" id="boolean" data-category-group>
+                <h2>Gruplama, Parçalama ve Boolean İşlemleri</h2>
+                <p>Kapalı alanları birleştirerek veya birbirinden çıkararak karmaşık parçalar tasarlayın.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Group / Ungroup</span><canvas data-demo="group"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Grupla (Group) &amp; Grubu Çöz (Ungroup):</strong><br><br>
+                        <strong>Group Nasıl Kullanılır?</strong><br>
+                        1. Birlikte hareket ettirmek istediğiniz nesneleri seçin.<br>
+                        2. Araç panelinden <strong>Group</strong> komutunu açın.<br>
+                        3. Seçilen tüm nesneler artık tek bir nesne gibi davranacaktır.<br><br>
+                        <em>Örnek:</em> Kapı, pencere ve duvar detaylarını birlikte taşımak veya çoğaltmak için kullanılabilir.<br><br>
+                        <strong>Ungroup Nasıl Kullanılır?</strong><br>
+                        1. Daha önce oluşturulan grubu seçin.<br>
+                        2. <strong>Ungroup</strong> komutunu çalıştırın.<br>
+                        3. Grup içerisindeki tüm nesneler tekrar bağımsız hale gelir.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Grup işlemi nesneleri fiziksel olarak birleştirmez. Sadece birlikte seçilmesini ve taşınmasını kolaylaştırır.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Explode &amp; Join</span><canvas data-demo="explode_join"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Parçala (Explode) &amp; Uç Uca Ekle (Join):</strong><br><br>
+                        <strong>Explode (Parçala) Nasıl Kullanılır?</strong><br>
+                        1. Polyline, polygon veya birleşik nesneyi seçin.<br>
+                        2. İşlemler bölümünden <strong>Explode</strong> aracını seçin.<br>
+                        3. Sistem nesneyi bağımsız çizgilere veya alt parçalara ayıracaktır.<br><br>
+                        <em>Örnek:</em> Bir polyline içerisindeki tek bir segmenti düzenlemek istediğinizde kullanılır.<br><br>
+                        <strong>Join (Uç Uca Ekle) Nasıl Kullanılır?</strong><br>
+                        1. Birleştirmek istediğiniz çizgileri seçin.<br>
+                        2. Çizgilerin uç noktalarının birbirine temas ettiğinden emin olun.<br>
+                        3. İşlemler bölümünden <strong>Join</strong> aracını seçin.<br>
+                        4. Sistem çizgileri tek bir sürekli nesneye dönüştürecektir.<br><br>
+                        <em>Örnek:</em> Açık çizgileri kapalı polyline haline getirerek hatch veya boolean işlemlerine uygun hale getirebilirsiniz.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Dış Zarf (Wrap)</span><canvas data-demo="wrap"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Dış Zarf Birleştir (Wrap):</strong><br><br>
+                        1. Üst üste binen veya karmaşık şekilde iç içe geçmiş nesneleri seçin.<br>
+                        2. İşlemler bölümünden <strong>Wrap</strong> aracını seçin.<br>
+                        3. Sistem iç detayları analiz ederek yalnızca dış konturu oluşturacaktır.<br>
+                        4. Yeni oluşan nesne kapalı bir çevre geometrisi olarak oluşturulur.<br><br>
+                        <em>Örnek:</em> Birden fazla şekilden oluşan karmaşık planların dış sınırını hızlıca elde etmek için kullanılır.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Wrap işlemleri özellikle hatch, alan hesabı ve DXF dışa aktarma işlemlerinde temiz geometri oluşturmak için faydalıdır.</div>
+                    </div>
+                </div>
+
+               
+                <div class="info-box">
+                    <strong>Boolean İşlemleri:</strong> Boolean araçları yalnızca <strong>kapalı geometriler</strong> üzerinde çalışır. Daireler, kapalı polyline nesneleri ve birleşik şekiller arasında matematiksel geometri işlemleri yapabilirsiniz.
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Union (Birleştir)</span><canvas data-demo="bool_union"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Birleştir (Union):</strong><br><br>
+                        1. Birleştirilecek kapalı şekilleri seçin.<br>
+                        2. işlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>Union</strong> alanını seçin.<br>
+                        3. Üst üste gelen alanlar tek bir bütün haline dönüştürülür.<br><br>
+                        <em>Örnek:</em> Birden fazla odadan oluşan mimari alanları tek bir kapalı plan haline getirmek için kullanılabilir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Difference (Çıkar)</span><canvas data-demo="bool_diff"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Çıkar (Difference):</strong><br><br>
+                        1. Ana şekli seçin.<br>
+                        2. Çıkarılacak ikinci şekli belirleyin.<br>
+                        3. işlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>Difference</strong> alanını seçin.<br>
+                        4. İkinci şeklin kapladığı alan ana geometriden kesilerek çıkarılır.<br><br>
+                        <em>Örnek:</em> Bir levha üzerinde delik açmak veya pencere boşluğu oluşturmak için kullanılabilir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Intersection</span><canvas data-demo="bool_inter"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Kesişim (Intersection):</strong><br><br>
+                        1. Kesişen kapalı nesneleri seçin.<br>
+                        2. işlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>Intersection</strong> alanını seçin.<br>
+                        3. Sistem yalnızca ortak kesişim alanını bırakacaktır.<br><br>
+                        <em>Örnek:</em> İki farklı alanın ortak kullanım bölgesini hesaplamak veya analiz etmek için kullanılabilir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">XOR (Farklar)</span><canvas data-demo="bool_xor"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Sadece Farklar (Exclusion / XOR):</strong><br><br>
+                        1. Birbirine temas eden veya üst üste gelen şekilleri seçin.<br>
+                        2. İşlemler bölümünden Boolean İşlemleri aracını seçin ve açılan pencereden <strong>XOR</strong> alanını seçin.<br>
+                        3. Ortak kesişim alanı silinir ve yalnızca farklı bölgeler korunur.<br><br>
+                        <em>Örnek:</em> Çakışan teknik alanları temizlemek veya karmaşık geometrileri ayırmak için kullanılabilir.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> XOR işlemi, kesişen alanları kaldırdığı için teknik çizimlerde temiz ve ayrıştırılmış geometri oluşturmak amacıyla sık kullanılır.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. ÖLÇÜLENDİRME & HATCH -->
+            <div class="docs-section" id="olculendirme" data-category-group>
+                <h2>Teknik Çizim Ölçülendirme ve Tarama (Hatch)</h2>
+                <p>Projelerinize teknik derinlik ve materyal bilgisi ekleyin.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="guide-dual-demos">
+                        <div class="demo-stage"><span class="demo-stage-label">Doğrusal Ölçü</span><canvas data-demo="dim_smart"></canvas></div>
+                        <div class="demo-stage"><span class="demo-stage-label">Açısal Ölçü</span><canvas data-demo="dim_angular"></canvas></div>
+                    </div>
+                    <div class="guide-tool-body">
+                        <strong>Ölçülendirme (Dimension):</strong><br><br>
+                        Teknik çizimlerinizi standartlara uygun şekilde ölçülendirmek için doğrusal, açısal, çap ve yarıçap araçlarını kullanabilirsiniz.<br><br>
+                        <strong>Doğrusal Ölçü Nasıl Eklenir?</strong><br>
+                        1. Araç panelinden Dimension aracını açın ardından <strong>doğrusal</strong> ölçümü seçin.<br>
+                        2. Ölçülendirilecek çizginin veya alanın başlangıç noktasını seçin.<br>
+                        3. Ardından bitiş noktasını belirleyin.<br>
+                        4. Sistem ölçü değerini otomatik olarak oluşturacaktır.<br><br>
+                        <strong>Açısal Ölçü Nasıl Eklenir?</strong><br>
+                        1. Araç panelinden Dimension aracını açın ardından <strong>açısal</strong> ölçümü seçin.<br>
+                        2. Ölçülendirilecek alanın örneğin üçgenin A noktası için önce B noktasını ve sonra C noktasını seçin.<br>
+                        3. Sistem açı değerini otomatik hesaplayacaktır.<br><br>
+                        <strong>Çap ve Yarıçap Ölçüsü:</strong><br>
+                        1. Araç panelinden Dimension aracını açın ardından <strong>çap</strong> veya <strong>yarıçap</strong> ölçümü seçin.<br>
+                        2. Ölçülendirilecek daire veya yay nesnesini seçin.<br>
+                        3. Çap veya yarıçap değeri otomatik oluşturulur.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Ölçüleri daha sonra manuel olarak Metin Düzenleme aracıyla içeriğini düzenleyebilir, mimari çentik ve ok ucu stillerini değiştirebilirsiniz.</div>
+                        <div class="info-box"><strong>İpucu:</strong> Koordinat eklemek için ölçü aracından <strong>Koordinat</strong> seçeneğini kullanabilirsiniz. Koordinat ölçüsü, belirlediğiniz noktanın X ve Y koordinatlarını teknik çizim üzerinde göstermek için idealdir.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Hızlı Ölçü</span><canvas data-demo="quick_measure"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Sadece Mobil</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>Hızlı Ölçü (Çizimde İz Bırakmadan):</strong><br><br>
+                        Projeye kalıcı ölçü nesnesi eklemeden iki nokta arasındaki mesafeyi ve açıyı anlık kontrol etmenizi sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Çizim ekranı üst menüsündeki <strong>Hızlı Ölçü</strong> butonuna dokunun.<br>
+                        2. İlk noktaya ve ardından ikinci noktaya dokunun (Snap açıksa köşe/uç noktalara otomatik kenetlenir).<br>
+                        3. İki nokta arasında geçici turkuaz ölçü çizgisi ve alt çubukta <strong>Mesafe, ΔX, ΔY ve Açı</strong> değerleri anında görünür. Başka bir araca geçtiğinizde geçici çizgi otomatik silinir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Alan Hesabı</span><canvas data-demo="area_calc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Otomatik Alan Hesabı:</strong><br><br>
+                        1. Kapalı bir geometri seçin.<br>
+                        2. Ölçülendirme araçları içerisinden <strong>Alan Hesabı</strong> aracını açın.<br>
+                        3. Sistem seçilen alanın ölçüsünü otomatik olarak hesaplayacaktır.<br><br>
+                        <em>Örnek:</em> Oda metrekaresi, kapalı teknik alanlar veya yüzey hesaplamaları için kullanılabilir.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Alan hesabının doğru çalışabilmesi için seçilen geometrinin tamamen kapalı olması gerekir.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tarama (Hatch)</span><canvas data-demo="hatch"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Tarama (Hatch) Kütüphanesi:</strong><br><br>
+                        Hatch araçları, kapalı alanların içini teknik çizim standartlarına uygun desenlerle doldurmanızı sağlar.<br><br>
+                        <strong>Hatch Nasıl Kullanılır?</strong><br>
+                        1. <strong>Hatch</strong> aracını açın.<br>
+                        2. Kullanmak istediğiniz deseni belirleyin.<br>
+                        3. Tarama uygulanacak kapalı alanı seçin.<br>
+                        4. Tarama işlemi otomatik uygulanacaktır.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Dolgu rengi ve tarama çizgilerinin rengini ayrı ayrı ayarlayarak teknik çizimlerinizi daha okunabilir ve profesyonel hale getirebilirsiniz.</div><br>
+                        <strong>Desteklenen Hatch Desenleri:</strong><br>
+                        • Solid Dolgu • Dikey Çizgili • Diyagonal • Çapraz Tarama • Noktalı Desen • Tuğla • Dama • Petek • Beton Deseni<br><br>
+                        <em>Örnek:</em> Betonarme alanlar, duvar taramaları, malzeme gösterimleri veya teknik kesit çizimleri için kullanılabilir.
+                        <div class="info-box"><strong>İpucu:</strong> Dolgu rengini kaldırdığınızda çizgi rengi transparan hale gelir, çizime devam etmeden önce renk paletinden yeni çizgi rengi seçtiğinizden emin olun.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Text &amp; Leader</span><canvas data-demo="text_leader"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Metin ve Kılavuz (Text / Leader):</strong><br><br>
+                        Teknik çizimlerde açıklama eklemek, detay göstermek ve nesneleri işaretlemek için metin ve oklu metin araçlarını kullanabilirsiniz.<br><br>
+                        <strong>Düz Metin Ekleme:</strong><br>
+                        1. Metin aracını seçin.<br>
+                        2. Yazının yerleşeceği noktayı belirleyin.<br>
+                        3. Metin içeriğini klavyeden girin.<br>
+                        4. Yazı boyutunu, yazı tipini, rengini ve içeriğini düzenlemek için metnin üzerine çift tıklayın.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Teknik çizimlerde sık kullanılan sembolleri (Ø, ±, °, ⌀ gibi) metin düzenleme ekranında klavyeden kolayca ekleyebilirsiniz.</div><br>
+                        <strong>Leader (Kılavuz Çizgisi) Nasıl Kullanılır?</strong><br>
+                        1. Leader aracını açın.<br>
+                        2. İşaretlenecek noktayı seçin.<br>
+                        3. Ok yönünü belirleyin.<br>
+                        4. Açıklama metnini girin.<br>
+                        5. Sistem oklu açıklama çizgisini oluşturacaktır.<br><br>
+                        <em>Örnek:</em> Teknik detay açıklamaları, parça isimleri veya üretim notları eklemek için kullanılabilir.
+                        <div class="info-box"><strong>İpucu:</strong> Oklu metnin içeriğini daha sonra düzenlemek için metnin üzerine çift tıklayarak metin düzenleme ekranını açabilirsiniz.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Tablo</span><canvas data-demo="table"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Tablo ve Ayarları:</strong><br><br>
+                        Çalışma alanına teknik tablolar, malzeme listeleri veya özellik tabloları ekleyebilirsiniz.<br><br>
+                        <strong>Tablo Oluşturma:</strong><br>
+                        1. Notlandırma bölümünden <strong>Tablo</strong> aracını seçin.<br>
+                        2. Tabloyu yerleştirmek istediğiniz alanı seçin.<br>
+                        3. Satır ve sütun sayılarını belirleyin.<br>
+                        4. Tablo ekrana eklenince içeriğine veri eklemek için hücreye çift tıklayın<br>
+                        5. <strong>Tablo Ayarları</strong> ile tablo özelliklerini düzenleyin.<br><br>
+                        <em>Örnek:</em> Kapı-pencere listeleri, malzeme tabloları veya teknik açıklama bölümleri oluşturmak için kullanılabilir.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. KATMANLAR, BLOKLAR & .TLIB -->
+            <div class="docs-section" id="katmanlar" data-category-group>
+                <h2>Profesyonel Katman (Layer), Blok ve .tlib Yönetimi</h2>
+                <p>Karmaşık projeleri katmanlara ayırarak yönetin, bloklarla hız kazanın ve kendi blok kütüphanenizi paylaşın.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Katmanlar (Layers)</span><canvas data-demo="layers"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Katman Paneli (Layers):</strong><br><br>
+                        Katman sistemi; büyük teknik çizimlerde nesneleri düzenli şekilde yönetmenizi sağlar. Çizimleri farklı kategorilere ayırabilir, görünürlüğü kontrol edebilir ve yanlış düzenlemeleri önleyebilirsiniz.<br><br>
+                        <strong>Yeni Katman Oluşturma:</strong><br>
+                        1. Üst menüden <strong>Layers</strong> panelini açın.<br>
+                        2. Yeni katman oluşturmak için <strong>+</strong> işaretine dokunun.<br>
+                        3. Sağ taraftaki üç nokta ile katman özelliklerini açın<br>
+                        4. Katman ismini ve rengini belirleyin.<br><br>
+                        <strong>Katman Görünürlüğü:</strong><br>
+                        • Katmanı gizleyerek çalışma alanından geçici olarak kaldırabilirsiniz.<br>
+                        • Tekrar görünür yaparak çalışmaya devam edebilirsiniz.<br><br>
+                        <strong>Katman Kilitleme:</strong><br>
+                        • Kilitlenen katman üzerindeki nesneler seçilemez veya düzenlenemez.<br>
+                        • Özellikle referans çizimleri korumak için kullanışlıdır.<br><br>
+                        <em>Örnek:</em> Mimari projelerde duvarlar, ölçüler, mobilyalar ve elektrik çizimleri ayrı katmanlarda tutulabilir.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Katmanları düzenli isimlendirmek karmaşık projelerde çalışma hızını ciddi şekilde artırır.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Özellikler</span><canvas data-demo="properties"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Nesne Özellikleri (Properties):</strong><br><br>
+                        Seçili nesnelerin görsel özelliklerini özellikler alanından hızlıca değiştirebilirsiniz.<br><br>
+                        <strong>Değiştirilebilen Özellikler:</strong><br>
+                        • Çizgi Rengi • Çizgi Tipi (Sürekli, Kesik, Noktalı vb.) • Çizgi Kalınlığı<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Düzenlemek istediğiniz nesneyi seçin.<br>
+                        2. <strong>Özellikler</strong> panelini açın.<br>
+                        3. Renk, çizgi tipi veya kalınlık değerlerini değiştirin.<br>
+                        4. Seçilen nesne anında güncellenecektir.<br><br>
+                        <em>Örnek:</em> Teknik resimde düz çizgileri kesik çizgiye dönüştürmek veya önemli detayları farklı renklerle göstermek için kullanılabilir.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Match Properties</span><canvas data-demo="match_prop"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Özellik Eşleştir (Match Properties):</strong><br><br>
+                        Match Properties aracı; bir nesnenin görsel özelliklerini diğer nesnelere hızlıca aktarmanızı sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. <strong>Özellik Eşleştir</strong> aracını açın.<br>
+                        2. Özellikleri kopyalanacak kaynak nesneyi seçin.<br>
+                        3. Ardından özellik aktarılacak hedef nesneye dokunun.<br>
+                        4. Sistem renk, çizgi tipi ve çizgi kalınlığını otomatik aktaracaktır.<br><br>
+                        <em>Örnek:</em> Büyük projelerde tüm çizgi stillerini manuel değiştirmek yerine tek tıkla standart görünüm oluşturabilirsiniz.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Özellik eşleştirme aracı, teknik çizimlerde görsel standart oluşturmayı hızlandırır.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Blok &amp; Kütüphane</span><canvas data-demo="blocks"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Blok Oluşturma:</strong><br><br>
+                        Tekrar kullanılan çizimleri blok haline getirerek aynı nesneyi sürekli yeniden çizmek zorunda kalmadan kullanabilirsiniz.<br><br>
+                        <strong>Blok Nasıl Oluşturulur?</strong><br>
+                        1. Blok haline getirilecek nesneleri seçin.<br>
+                        2. İşlemler alanından <strong>Blok Oluştur</strong> aracını seçin.<br>
+                        3. Blok için bir isim belirleyin.<br>
+                        4. Blok konumunu belirleyin.<br>
+                        <em>* Proje Kütüphanesi o an üzerinde çalıştığınız çizim dosyası için, Global Kütüphane farklı çizim dosyaları için kullanılır.</em><br>
+                        5. Sistem nesneleri tek bir blok haline dönüştürecektir.<br><br>
+                        <em>Örnek:</em> Kapılar, pencereler, mobilyalar veya teknik semboller için idealdir.<br><br>
+                        <strong>Blok Düzenleme:</strong><br>
+                        • Bir bloğu düzenlemek için çift tıklayabilir ya da kütüphane panelinden ilgili alanı seçebilirsiniz<br>
+                        - Anlık ve özel düzenleme için Varsayılan Özellikleri, tüm projedeki blokları tek seferde düzenlemek için İçeriği Düzenleyi kullanabilirsiniz.<br><br>
+                        <strong>Kütüphaneden Kullanma:</strong><br>
+                        1. Kütüphane panelini açın.<br>
+                        2. Kullanılacak bloğu seçin.<br>
+                        3. Blok çalışma alanına yerleşecektir.<br><br>
+                        <em>Örnek:</em> Standart teknik semboller veya sık kullanılan mimari detayları tüm projelerde tekrar kullanabilirsiniz.<br><br>
+                        <div class="info-box"><strong>İpucu:</strong> Global kütüphane kullanımı özellikle büyük projelerde ciddi zaman kazandırır.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">.tlib Paket Paylaşımı</span><canvas data-demo="tlib_share"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge new-tag">Yeni</span></div>
+                        </div>
+                        <strong>Özel Blok Kütüphanesi Paylaşımı (.tlib):</strong><br><br>
+                        Kendi oluşturduğunuz proje ve global bloklarınızı tek bir <code>.tlib.json</code> paketi halinde yedekleyip ekip arkadaşlarınızla veya diğer cihazlarınızla (Windows ⇄ Android) paylaşmanızı sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. <strong>Dışa Aktar:</strong> Masaüstünde üst menüdeki <strong>.tlib</strong> butonundan (mobilde <em>Kütüphane / Menü</em> üzerinden) <strong>Blok Kütüphanesini Dışa Aktar</strong> seçeneğine tıklayın; özel bloklarınız <code>TamgamCAD_Blocks_....tlib.json</code> olarak kaydedilir.<br>
+                        2. <strong>İçe Aktar:</strong> Başka bir cihazda <strong>.tlib İçe Aktar</strong> ile bu dosyayı seçtiğinizde içindeki tüm bloklar kütüphanenize otomatik eklenir.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. KOMUT SATIRI (CLI) -->
+            <div class="docs-section" id="komut-satiri" data-category-group>
+                <h2>Komut Satırı (CLI) Rehberi</h2>
+                <p>Çizim ekranının altındaki komut satırını kullanarak menülerde gezmeden çizim yapabilir, koordinat girebilir, canlı matematiksel hesaplama yapabilir ve toplu seçim komutları çalıştırabilirsiniz.</p>
+
+              <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Komut Satırı (CLI)</span><canvas data-demo="cli_input"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Komut Satırı Nasıl Kullanılır?</strong><br><br>
+                        1. Ekranın altındaki komut kutusuna dokunun/tıklayın (mobilde Ayarlardan açıp kapatılabilir).<br>
+                        2. Komut yazıp <strong>Enter</strong>'a basın veya çizim durumuna göre komut satırının üstünde otomatik çıkan hızlı çiplere (<em>Kapat [C]</em>, <em>Geri Al [U]</em>, <em>Bitir</em>) dokunun.<br>
+                        3. <strong>Koordinat Girişi:</strong> Mutlak <code>100,200</code>, bağıl <code>@150,0</code> veya açılı <code>@200a45</code> (ya da <code>@200&lt;45</code>) yazabilirsiniz.<br>
+                        4. <strong>Canlı Hesap Makinesi:</strong> <code>=1250/3+20</code> veya <code>cal 450/2</code> yazdığınızda sonuç panoya kopyalanır; aktif çizim varsa uzunluk olarak doğrudan uygulanır.<br>
+                        5. <strong>Birim Değiştirme:</strong> <code>unit cm</code>, <code>unit m</code> veya doğrudan <code>mm</code>, <code>cm</code>, <code>in</code>, <code>ft</code> yazarak birimi değiştirin.<br><br>
+                        <div class="info-box"><strong>Tüm Komutlar ve Kısayollar:</strong> Desteklenen tüm komutların ve klavye kısayollarının eksiksiz listesine uygulama içindeki <strong>Yardım (?)</strong> menüsünden her zaman ulaşabilirsiniz.</div>
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Makro &amp; Hızlı Komutlar</span><canvas data-demo="cli_macro"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Sık Kullanılan Hızlı Komutlar:</strong>
+                        <div class="cli-cmd-list">
+                            <div class="cli-cmd-row">
+                                <strong>Çizim:</strong>
+                                <span class="cli-chip">l 0,0 300,0</span>
+                                <span class="cli-chip">c 150</span>
+                                <span class="cli-chip">rec 400x300</span>
+                                <span class="cli-chip">pol 6 120</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>Düzenleme:</strong>
+                                <span class="cli-chip">o 20</span>
+                                <span class="cli-chip">ro 90</span>
+                                <span class="cli-chip">sc 1.5</span>
+                                <span class="cli-chip">m 100,50</span>
+                                <span class="cli-chip">co 200,0 3</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>3D &amp; Kot:</strong>
+                                <span class="cli-chip">th 280</span>
+                                <span class="cli-chip">elev 100</span>
+                                <span class="cli-chip">3d</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>Mimari Makro:</strong>
+                                <span class="cli-chip">oda 400x350 20</span>
+                                <span class="cli-chip">aks 4x3 500</span>
+                                <span class="cli-chip">merdiven 16 28 120</span>
+                            </div>
+                            <div class="cli-cmd-row">
+                                <strong>Toplu Seçim:</strong>
+                                <span class="cli-chip">sec tip:daire</span>
+                                <span class="cli-chip">sec katman:duvar</span>
+                                <span class="cli-chip">sec r&gt;50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. 3D STÜDYO & TASARIM -->
+            <div class="docs-section" id="ucboyut" data-category-group>
+                <h2>3D Stüdyo ve 3D Tasarım Modülleri</h2>
+                <p>2D planlarınızı tek dokunuşla 3D ortamda yükseltip canlı düzenleyin; mobil sürümdeki özel 3D modüllerle dolap, sac büküm ve STL/OBJ modelleri üzerinde çalışın.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">3D Stüdyo &amp; Push/Pull</span><canvas data-demo="studio_3d"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>3D Görünüm, Kamera &amp; Canlı Düzenleme (Masaüstü &amp; Mobil):</strong><br><br>
+                        <strong>1. 3D'ye Geçiş ve Kamera Kontrolü:</strong><br>
+                        • Çizim ekranından <strong>3D</strong> butonuna (veya komut satırında <code>3d</code>) basarak modelinize geçin.<br>
+                        • <em>Masaüstü:</em> Sol tuşla sürükleyerek 360° döndürün; sağ tuş, orta tuş veya Boşluk tuşuyla kaydırın; fare tekerleğiyle imlecin olduğu noktaya yakınlaşın.<br>
+                        • <em>Mobil:</em> Tek parmakla sürükleyerek döndürün; iki parmakla yakınlaştırıp sahneyi kaydırın.<br><br>
+                        <strong>2. Alt Düzenleme Paneli ve Push/Pull (Tut &amp; Yükselt):</strong><br>
+                        • Bir duvarı veya şekli seçmek için doğrudan üzerine dokunun/tıklayın ya da alt paneldeki <strong>&lt; / &gt;</strong> oklarını kullanın. <strong>Tüm Nesneler</strong> seçeneğiyle tüm projeye toplu değişiklik yapabilirsiniz.<br>
+                        • <strong>Yükseklik (Extrude)</strong> sürgüsü ve hazır yükseklik tuşlarıyla (<code>10</code>, <code>100</code>, <code>280</code>) yüksekliği, <strong>Z Kotu</strong> sürgüsüyle yerden yüksekliği ve 7 renkli paletten yüzey rengini anında değiştirin.<br>
+                        • <strong>Push/Pull</strong> modunu açtığınızda kamera kilitlenir: seçili nesneye dokunup yukarı veya aşağı sürükleyerek yüksekliğini canlı olarak ayarlayabilirsiniz.<br><br>
+                        <strong>3. Sağ Araç Menüsü (Mimari Görselleştirme):</strong><br>
+                        • <strong>Hazır Açılar:</strong> İzometrik, Üst Plan ve Ön Cephe görünümlerine tek tıkla geçin.<br>
+                        • <strong>Otomatik Çatı:</strong> Tıkladıkça 4 mod arasında döner: <em>Kapalı → Düz Teras → Beşik Çatı → Kırma Çatı</em>.<br>
+                        • <strong>Tel Kafes (X-Ray):</strong> Duvarların arkasını görmek için tel kafes görünümünü açın.<br>
+                        • <strong>Çok Katlı Bina (1x–5x):</strong> Planınızı tek dokunuşla 5 kata kadar çoğaltarak bina kütlesini inceleyin.<br>
+                        • <strong>Patlatılmış Görünüm:</strong> Katları ve çatıyı mavi kesikli hizalama çizgileriyle dikeyde ayırarak kat planlarını üst üste sunun.<br>
+                        • <strong>Canlı Kesit Bıçağı:</strong> Makas ikonunu açıp alt paneldeki <strong>Z / X</strong> ekseni ve sürgüyle binayı kesip iç mekanı inceleyin.<br>
+                        • <strong>Güneş Açısı &amp; 360° Döndürme:</strong> Işık yönünü değiştirin veya modeli otomatik vitrin dönüşüne alın.<br><br>
+                        <strong>4. Dışa Aktarma (Sağ Üst Menü):</strong><br>
+                        • <strong>3D Render (.PNG):</strong> Mevcut kamera açısından yüksek çözünürlüklü görsel kaydedin.<br>
+                        • <strong>3D Müşteri Sunumu (.HTML):</strong> Herhangi bir telefon veya bilgisayar tarayıcısında uygulama gerekmeden 360° açılabilen etkileşimli sunum dosyası oluşturun.<br>
+                        • <strong>STL Dışa Aktarım (Sadece Mobil):</strong> Sağ üstteki <strong>STL</strong> butonuyla 3D modeli 3D yazıcı ve diğer CAD yazılımları için <code>.stl</code> olarak kaydedin.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Mobil 3D Studio Paneli</span><canvas data-demo="studio_3d"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Sadece Mobil</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>Web Tabanlı Mobil 3D Studio Paneli:</strong><br><br>
+                        Mobil 3D ekranının sol üstündeki <strong>3D Studio</strong> butonuna dokunduğunuzda açılan 4 sekmeli panelle malzeme, ışık ve kamera ayarlarını gerçek zamanlı yönetebilirsiniz:<br><br>
+                        1. <strong>CAD Sekmesi:</strong> <em>Solid, Wireframe, X-Ray</em> modları, <em>Box</em> (sınır kutusu), <em>Grid</em> (ızgara) ve yatay <em>Section</em> (%10–%100) kesit sürgüsü.<br>
+                        2. <strong>Material Sekmesi:</strong> 9 yüzey dokusu (<em>Smooth, Steel, Alum, Copper, Plaster, Brick, Concrete, Wood, Ceramic</em>) ve 5 zemin kaplaması (<em>Shadow, Off, Parquet, Tile, Concrete</em>).<br>
+                        3. <strong>Light Sekmesi:</strong> Gerçek zamanlı gölgeyi aç/kapa, teknik inceleme için gölgesiz <em>CNC Flat Light</em> ve <code>07:00–18:00</code> arası canlı <em>Sun Hour</em> güneş saati sürgüsü.<br>
+                        4. <strong>View Sekmesi:</strong> <em>ISO, TOP, FRONT, BACK, EYE</em> (göz hizası) kamera açıları ve yakınlaştırma tuşları.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">3D Dolap Tasarımcısı</span><canvas data-demo="cabinet_3d"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row">
+                                <span class="p-badge mobile">Sadece Mobil</span>
+                                <span class="p-badge new-tag">Yeni</span>
+                            </div>
+                        </div>
+                        <strong>3D Dolap Tasarımcısı:</strong><br><br>
+                        Parametrik dolap, gardırop, mutfak modülü veya şifonyer tasarlayıp otomatik kesim listesi ve 3D çıktı üretmenizi sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Mobil ana ekrandan <strong>3D Dolap Tasarımcısı</strong>'nı açın ve sağ üstten biriminizi (<code>mm, cm, m, in, ft</code>) seçin.<br>
+                        2. <strong>1. Sekme (Ölçü &amp; Ayak):</strong> Genişlik, yükseklik, derinlik ve plaka kalınlığını sürgülerle (veya sağdaki değer kutusuna dokunup klavyeden net sayı girerek) ayarlayın. <strong>Raf</strong> (0–20), <strong>Çekmece</strong> (0–8 adet, yükseklik ve canlı çekmece açma sürgüsü) ile <strong>Ayak/Baza</strong> tipini (<em>Yok, Baza, Metal, Ahşap</em>) belirleyin.<br>
+                        3. <strong>2. Sekme (Kapak &amp; Cam):</strong> Kapak mekanizmasını (<em>Yok, Menteşeli 1–4 kapak, Tek Sürgü, Çift Sürgü, Yukarı/Aşağı Açılır</em>), kapak açıklık yüzdesini ve cam seçeneğini (<em>Dolu, Şeffaf, Füme</em>) seçin.<br>
+                        4. <strong>3. Sekme (Kulp &amp; Renk):</strong> Kulp tipini (<em>Yok, Çubuk, Düğme, Kenar — sürgülüde gömme profil</em>), kaplamasını (<em>Krom, Siyah, Altın</em>) ve Gövde / Kapak renklerini (8 renk paleti) ayrı ayrı seçin.<br>
+                        5. <strong>Kesime Aktar &amp; Paylaş:</strong> 1. sekmenin altındaki parça listesini tek dokunuşla <strong>Kesim Optimizasyonu</strong>'na gönderin (gövde ve kapak rengi farklıysa plaka bazlı seçim sunulur) veya üst çubuktan <strong>PDF</strong>, <strong>STL</strong> ya da canlı kapak/çekmece açılabilir <strong>3D HTML</strong> olarak dışa aktarın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">3D Sac Büküm</span><canvas data-demo="sheet_metal"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>3D Sac Büküm ve Katlama:</strong><br><br>
+                        L, U, Z ve Kutu sac profillerini 3D ortamda canlı katlayıp açın ve kesim için düz açınım (flat blank) ölçüleriyle ağırlığını hesaplayın.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Profil tipini (<strong>L, U, Z, Kutu</strong>) ve birimi (<code>mm, cm, m, in, ft</code>) seçin.<br>
+                        2. <strong>Katlama</strong> sürgüsünü <code>%0</code> (düz sac açınımı) ile <code>%100</code> (bükülmüş 3D parça) arasında kaydırarak katlama simülasyonunu izleyin.<br>
+                        3. Taban genişliği, uzunluk, flanş yüksekliği ve et kalınlığını sürgülerle veya rakamlara dokunarak manuel girin; alttan metal tipini (<em>Çelik, Paslanmaz, Alüminyum, Bakır, Siyah Boyalı</em>) seçin.<br>
+                        4. Üstteki özet etiketinden düz açınım ölçüsü ile tahmini ağırlığı görün; üst çubuktan <strong>PDF</strong>, <strong>STL</strong> veya etkileşimli <strong>3D HTML</strong> dışa aktarın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">STL / OBJ Görüntüleyici</span><canvas data-demo="stl_viewer"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>3D STL / OBJ Görüntüleyici:</strong><br><br>
+                        3D yazıcı veya dış CAD yazılımlarından gelen <code>.STL</code> ve <code>.OBJ</code> dosyalarını açın, boyut/hacim/ağırlık analizi yapın veya kayıtlı 2D çizimlerinizi anında 3D modele çevirin.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Sağ üstteki klasör ikonundan cihazınızdaki <code>.STL</code>, <code>.OBJ</code> veya <code>.JSON</code> dosyasını açın ya da <strong>Çizimlerim / STL</strong> butonuyla kayıtlı projelerinizi ve örnek modelleri listeleyin.<br>
+                        2. <strong>Katı, Tel Kafes</strong> veya <strong>X-Ray</strong> görünümünü seçin; <strong>Kesit (Z)</strong> sürgüsüyle modelin iç yapısını dilimleyin. Yatay gelen dış STL modellerini üstteki <strong>90° Döndür</strong> ikonuyla dikleştirin.<br>
+                        3. Alttaki 7 malzeme çipinden birini (<em>PLA, ABS, PETG, Alüminyum, Çelik, Paslanmaz, Pirinç</em>) seçerek otomatik <strong>boyut, hacim ve ağırlık</strong> değerini görün; isterseniz <strong>STL</strong> veya <strong>3D HTML</strong> olarak paylaşın.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. SAHA, METRAJ & HESAPLAR -->
+            <div class="docs-section" id="saha-muhendislik" data-category-group>
+                <h2>Saha Araçları, Metraj, Denetim ve Hesaplayıcılar</h2>
+                <p>Şantiyede anlık veri toplayın, ofiste canlı metraj ve denetim alın, inşaat, makine, kesim ve elektrik hesaplarını tek yerden tamamlayın.</p>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">Saha Pini</span><canvas data-demo="site_pin"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>Saha Pini &amp; Şantiye Notları:</strong><br><br>
+                        Çizim üzerindeki belirli noktalara renkli öncelik rozeti, açıklama ve fotoğraf bağlamanızı sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Üst menüden <strong>Saha Pini &gt; Saha Pini Ekle</strong> seçeneğine tıklayın.<br>
+                        2. Başlık, not ve öncelik seviyesini (<em>Yüksek = Kırmızı, Orta = Turuncu, Düşük = Mavi</em>) girin; fotoğraf ekleyin (mobilde doğrudan <strong>kamera ile çekebilir</strong> ve <strong>mikrofonla sesli yazdırabilirsiniz</strong>).<br>
+                        3. Onayladıktan sonra çizimde pinin duracağı noktaya dokunun.<br>
+                        4. <strong>Saha Pinlerini Listele</strong> penceresinden herhangi bir pine dokunduğunuzda kamera doğrudan o noktaya odaklanır ve fotoğrafı tam ekran açabilirsiniz.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">PDF Saha Raporu</span><canvas data-demo="pdf_report"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>PDF Teklif &amp; Saha Raporu:</strong><br><br>
+                        Çiziminizdeki akıllı duvar uzunlukları/alanları, kapalı alan metrekareleri, çizgi boyları, blok adetleri ve fotoğraflı saha pinlerini tek bir kurumsal A4 PDF raporunda birleştirir.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Çizim ekranı üst çubuğundaki kırmızı <strong>PDF Teklif &amp; Saha Raporu</strong> butonuna dokunun.<br>
+                        2. Proje adını ve müşteri adını girip <strong>Rapor Oluştur</strong>'a basın; oluşan PDF dosyasını doğrudan WhatsApp veya e-posta ile paylaşın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Fotoğraf İşaretleme</span><canvas data-demo="photo_markup"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>Fotoğraf Ölçü ve İşaretleme:</strong><br><br>
+                        Şantiye veya mekan fotoğraflarının üzerine doğrudan ölçü çizgileri, oklar, daireler ve notlar ekleyip paylaşmanızı sağlar.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Ana ekrandan <strong>Fotoğraf Ölçü ve İşaretleme</strong>'yi açın; kamerayla fotoğraf çekin veya galeriden seçin.<br>
+                        2. Üstten ölçü birimini (<code>mm, cm, m, in, ft</code>), alttan renk paletini ve 4 araçtan birini (<strong>Ölçü, Ok, Daire, Metin</strong>) seçin.<br>
+                        3. Fotoğraf üzerinde sürükleyerek ölçü çizgisi çektiğinizde açılan pencereye gerçek ölçüyü girin; Metin aracında noktaya dokunup notunuzu yazın.<br>
+                        4. Üst çubuktan işaretli görseli <strong>PNG</strong> olarak paylaşın, ölçü tablosu içeren <strong>PDF</strong> raporu alın veya yeşil <strong>+ Görev</strong> ikonuyla doğrudan <em>İş ve Görev Takibi</em>'ne yeni görev olarak aktarın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+               <div class="demo-stage"><span class="demo-stage-label">İş &amp; Görev Takibi</span><canvas data-demo="task_tracker"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>İş ve Görev Takibi:</strong><br><br>
+                        Şantiye ve proje yapılacaklar listenizi fotoğraf, sorumlu kişi, termin tarihi ve sesli notlarla takip edin.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Sağ alttaki <strong>Yeni Görev</strong> butonuna dokunun; başlık (mikrofonla sesli giriş destekli), proje/şantiye adı, sorumlu kişi, bitiş tarihi, öncelik, durum, not ve kamera/galeri fotoğrafı ekleyin.<br>
+                        2. Görev kartının solundaki durum ikonuna tek dokunuşla görevi <em>Yapılacak → Devam Ediyor → Tamamlandı</em> şeklinde ilerletin; geciken görevler otomatik kırmızı etiketlenir.<br>
+                        3. Arama, durum çipleri ve proje filtresiyle listenizi süzün; sağ üstteki <strong>PDF</strong> butonuyla tüm görevleri veya yalnızca bekleyen görevleri fotoğraflı rapor halinde paylaşın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="desktop">
+                    <div class="demo-stage"><span class="demo-stage-label">Metraj &amp; Denetim</span><canvas data-demo="boq_drc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge desktop">Sadece Masaüstü</span></div>
+                        </div>
+                        <strong>Canlı Metraj &amp; Çizim Denetimi:</strong><br><br>
+                        <strong>Canlı Metraj Nasıl Kullanılır?</strong><br>
+                        1. Üst şerit menüsündeki <em>İnşaat Hesaplayıcı</em> grubundan <strong>Canlı Metraj</strong>'a tıklayın.<br>
+                        2. Sistem aktif çizimdeki duvar uzunluklarını, kapalı alan metrekarelerini, hat boylarını ve blok adetlerini otomatik hesaplayıp tablo halinde sunar.<br><br>
+                        <strong>Çizim Denetimi (DRC) Nasıl Kullanılır?</strong><br>
+                        1. Aynı gruptan <strong>Denetim</strong> butonuna tıklayın ve minimum geçiş boşluğunu (varsayılan 90 cm) girip <strong>Denetimi Başlat</strong>'a basın.<br>
+                        2. Listelenen hata ve uyarılardan herhangi birine tıklayarak kamerayı o noktaya odaklayın; isterseniz <strong>Tuvalde İşaretle</strong> ile tüm sorunlu bölgeleri sahnede gösterip sonra temizleyin.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="both">
+                    <div class="demo-stage"><span class="demo-stage-label">İnşaat Hesaplayıcıları</span><canvas data-demo="construction_calc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <strong>İnşaat, Çelik ve Maliyet Hesaplayıcıları (Ortak):</strong><br><br>
+                        Masaüstünde üst menüdeki <strong>Hesaplar</strong> açılır menüsünden, mobilde ise hesaplayıcılar menüsünden ulaşabileceğiniz 6 entegre araç:<br><br>
+                        1. <strong>İnşaat Hesaplayıcı:</strong> Beton hacmi, kolon, kiriş, döşeme, temel ve merdiven hesapları.<br>
+                        2. <strong>Malzeme Tahmini:</strong> Oda veya duvar ölçülerine göre tuğla, sıva, boya, fayans ve harç miktarı tahmini.<br>
+                        3. <strong>Çelik Ağırlığı:</strong> IPE, HEA, HEB, UPN, köşebent, kutu profil, boru ve sac levhaların boya göre toplam ağırlığı.<br>
+                        4. <strong>Donatı Referansı:</strong> Demir çaplarına göre birim ağırlık (kg/m) ve kesit alanı tabloları.<br>
+                        5. <strong>Birim Dönüştürücü &amp; Para Birimi Seç:</strong> Uzunluk, alan, hacim, ağırlık dönüşümleri ve maliyet hesapları için aktif para birimi ayarı.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Kesim Optimizasyonu</span><canvas data-demo="cut_opt"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>2D Plaka &amp; 1D Profil Kesim Optimizasyonu:</strong><br><br>
+                        MDF, kontrplak, sac plaka (2D) veya profil, alüminyum, çıta ve boruları (1D) en az fireyle yerleştirip kesim planı çıkarır.<br><br>
+                        <strong>Nasıl Kullanılır?</strong><br>
+                        1. Üstten <strong>2D Plaka</strong> veya <strong>1D Profil</strong> sekmesini ve birimi (<code>mm, cm, m, in, ft</code>) seçin.<br>
+                        2. <strong>1. Adım:</strong> Stok plaka/profil ölçüsünü girin (veya hazır şablonlara dokunun), <strong>Testere Payı (Kerf)</strong>, isteğe bağlı <strong>Birim Fiyat</strong> ve 2D'de <strong>Parça Döndürme</strong> ayarını belirleyin.<br>
+                        3. <strong>2. Adım:</strong> Sağ alttaki <strong>Parça Ekle</strong> ile ölçü, adet ve etiket girin (veya <em>3D Dolap Tasarımcısı</em>'ndan tek tıkla aktarın).<br>
+                        4. <strong>3. Adım:</strong> Sistem otomatik gereken plaka/çubuk sayısını, verimlilik/fire yüzdesini, toplam maliyeti ve yakınlaştırılabilir renkli kesim şemasını çizer. Üstten <strong>PDF</strong> olarak atölyeye gönderin.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Makine, CNC &amp; Geometri</span><canvas data-demo="cnc_machining"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>Makine, CNC, Sac Metal &amp; CAD Geometri Çözücü:</strong><br><br>
+                        • <strong>Makine, CNC ve Sac Metal (3 Sekme):</strong><br>
+                        1. <em>Sac Büküm:</em> Flanş A/B, kalınlık, iç yarıçap, büküm açısı ve malzeme K-faktörünü girerek <strong>Açınım Boyu, Büküm Payı (BA), Büküm Düşümü (BD)</strong> ve <strong>V-Kalıp Genişliği</strong>'ni hesaplayın; alttaki butonla verileri doğrudan <em>3D Sac Katlama</em> ekranına gönderin.<br>
+                        2. <em>CNC Devir &amp; İlerleme:</em> Malzeme şablonu (Alüminyum, Çelik, Paslanmaz, Pirinç, MDF), kesme hızı (Vc), takım çapı, ağız sayısı ve diş başına ilerleme (fz) ile <strong>RPM</strong> ve <strong>mm/dk</strong> değerini alın.<br>
+                        3. <em>Vida &amp; Matkap:</em> <code>M2–M36</code> ISO metrik vida adım, kılavuz matkap çapı, boşluk deliği ve anahtar ağzı tablosunda anında arama yapın; tüm hesapları <strong>PDF</strong> olarak paylaşın.<br><br>
+                        • <strong>CAD Geometri Çözücü (3 Sekme):</strong> Dik Üçgen &amp; Eğim (<code>A+B</code>, <code>A+α°</code>, <code>C+α°</code>), Yay &amp; Kiriş (<code>Kiriş+Yükseklik</code> veya <code>R+θ°</code>) ile Düzgün Çokgen (3–24 kenar) ve Polar→Kartezyen (<code>ΔX, ΔY</code>) çözücülerini canlı şemalarla kullanıp <strong>PDF</strong> alın.
+                    </div>
+                </div>
+
+                <div class="guide-tool-card" data-platform="mobile">
+                    <div class="demo-stage"><span class="demo-stage-label">Elektrik &amp; Aydınlatma</span><canvas data-demo="electrical_calc"></canvas></div>
+                    <div class="guide-tool-body">
+                        <div class="guide-card-header">
+                            <div class="platform-badge-row"><span class="p-badge mobile">Sadece Mobil</span></div>
+                        </div>
+                        <strong>Elektrik ve Aydınlatma Hesaplayıcısı (3 Sekme):</strong><br><br>
+                        1. <strong>Kablo &amp; Gerilim Düşümü:</strong> Faz tipini (1~ 230V / 3~ 400V), iletkeni (Bakır/Alüminyum), güç (kW), hat uzunluğu (m), cos φ ve maksimum düşüm yüzdesini girerek standartlara uygun <strong>kablo kesiti (mm²)</strong>, <strong>akım (A)</strong>, <strong>gerilim düşümü</strong> ve <strong>sigorta</strong> önerisini alın.<br>
+                        2. <strong>Aydınlatma &amp; Armatür:</strong> Oda en/boyu, hazır mekan şablonu (Salon, Mutfak, Ofis, Atölye, Koridor), tavan kullanım faktörü ve armatür lümen/watt değerini girin; sistem canlı <strong>tavan armatür yerleşim şemasını</strong> (satır × sütun) ve simetrik ızgara tamamlama seçeneğini sunar.<br>
+                        3. <strong>Pano Güç / Akım / Sigorta:</strong> Toplam güçten görünür güç (kVA), reaktif güç (kVAr), ana sigorta ve besleme kablosunu hesaplayın; alttaki hızlı kablo-sigorta referans tablosundan faydalanıp tüm sekmeleri <strong>PDF</strong> olarak dışa aktarın.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. SORUN GİDERME -->
+            <div class="docs-section" id="problem-cozme">
+                <h2>CAD Sorun Giderme ve İpuçları</h2>
+                <div class="troubleshoot-grid interactive-card">
+                    <div class="t-item">
+                        <h3>Trim (Kırpma) Neden Çalışmıyor?</h3>
+                        <p>Çizgilerin fiziksel olarak birbiriyle kesiştiğinden emin olun. Kesişmeyen objeler için <strong>Extend</strong> aracını kullanın.</p>
+                    </div>
+                    <div class="t-item">
+                        <h3>Hatch (Tarama) Neden Uygulanmıyor?</h3>
+                        <p>Tarama yapabilmek için alanın tamamen kapalı olması gerekir. Eğer küçük bir boşluk bile varsa sistem "Açık Loop" hatası verir.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. SSS -->
+            <div class="docs-section" id="faq">
+                <h2>Sıkça Sorulan Sorular</h2>
                 <div class="faq-accordion">
                     <details class="faq-item">
                         <summary>TamgamCAD ile diğer DXF dosyalarını açabilir miyim?</summary>
@@ -794,9 +1222,9 @@ gtag('config', 'G-7H6342FC7T', {
                 </div>
             </div>
 
-            <div class="cta-highlight-box interactive-card" data-aos="zoom-in" style="margin-top: 40px;">
-                <h3 style="font-size: 24px; margin-bottom: 15px;">2D Teknik Çizime Hemen Başlayın</h3>
-                <p>Mobilde ve tablette profesyonel CAD deneyimi için TamgamCAD'i indirin.</p>
+            <div class="cta-highlight-box interactive-card">
+                <h3>2D &amp; 3D Teknik Çizime Hemen Başlayın</h3>
+                <p>Windows masaüstünde ve Android mobilde profesyonel CAD deneyimi için TamgamCAD'i indirin.</p>
                 <div class="cta-btn-container">
                     <a href="index.html#platformlar" class="btn-primary">Hemen İndir</a>
                 </div>
@@ -805,165 +1233,112 @@ gtag('config', 'G-7H6342FC7T', {
         </div>
     </div>
 </section>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const sections = document.querySelectorAll('.docs-section');
-            const navLinks = document.querySelectorAll('.docs-nav a');
-
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    if (scrollY >= sectionTop - 150) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href').includes(current)) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        });
-    </script>
 </main>
- 
- 
-  <footer>
-        <div class="container footer-container">
-            <div class="footer-col">
-              <a href="index.html" class="logo">
-               <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img" width="422" height="122" loading="lazy">
-           
-        </a>
-                <p>Profesyoneller için optimize edilmiş, hızlı ve güvenli 2D CAD çözümü.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Hızlı Linkler</h4>
-                <ul>
-                    <li><a href="ozellikler.html">Özellikler</a></li>
-                    <li><a href="kilavuz.html">Kullanım Kılavuzu</a></li>
-                    <li><a href="blog-tr.html">Blog</a></li>
-                    <li><a href="index.html#iletisim">İletişim</a></li>
-                </ul>
-            </div>
-          <div class="footer-col">
-                <h4>Yasal</h4>
-                <ul>
-                    <li><a href="lisans.html">Kullanım Koşulları (EULA)</a></li>
-                    <li><a href="lisans.html">Gizlilik Sözleşmesi</a></li>
-                    <li><a href="lisans.html#kvkk">Web Sitesi Koşulları & KVKK</a></li>
-                    <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
-                </ul>
-            </div>
-          <div class="footer-col">
-    <h4>Geliştirici & İletişim</h4>
-    <p class="developer-name"><strong>Esra ÖZDEL</strong></p>
-    <p class="developer-info">Türkiye</p>
-    <p class="developer-info"><a href="mailto:tamgamcad@hotmail.com">tamgamcad@hotmail.com</a></p>
-    
-    <div class="footer-socials">
-      
-        <a href="https://youtube.com/@TAMGAMCAD" target="_blank" title="YouTube" aria-label="TamgamCAD YouTube Kanalı">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
-        </a>
-    </div>
-</div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 TamgamCAD. Tüm Hakları Saklıdır.</p>
-        </div>
-    </footer>
 
-<!-- Yukarı Çık Butonu -->
+<footer>
+    <div class="container footer-container">
+        <div class="footer-col">
+            <a href="index.html" class="logo">
+                <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img" width="422" height="122" loading="lazy">
+            </a>
+            <p>Windows ve Android için hızlı, modern 2D &amp; 3D CAD ve mühendislik çözümü.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Hızlı Linkler</h4>
+            <ul>
+                <li><a href="ozellikler.html">Özellikler</a></li>
+                <li><a href="kilavuz.html">Kullanım Kılavuzu</a></li>
+                <li><a href="blog-tr.html">Blog</a></li>
+                <li><a href="index.html#iletisim">İletişim</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Yasal</h4>
+            <ul>
+                <li><a href="lisans.html">Kullanım Koşulları (EULA)</a></li>
+                <li><a href="lisans.html">Gizlilik Sözleşmesi</a></li>
+                <li><a href="lisans.html#kvkk">Web Sitesi Koşulları &amp; KVKK</a></li>
+                <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Geliştirici &amp; İletişim</h4>
+            <p class="developer-name"><strong>Esra ÖZDEL</strong></p>
+            <p class="developer-info">Türkiye</p>
+            <p class="developer-info"><a href="mailto:tamgamcad@hotmail.com">tamgamcad@hotmail.com</a></p>
+            <div class="footer-socials">
+                <a href="https://youtube.com/@TAMGAMCAD" target="_blank" title="YouTube" aria-label="TamgamCAD YouTube Kanalı">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 TamgamCAD. Tüm Hakları Saklıdır.</p>
+    </div>
+</footer>
+
 <button id="scrollToTopBtn" aria-label="Yukarı Çık" class="scroll-to-top">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M18 15l-6-6-6 6"/>
     </svg>
 </button>
 
-<!-- AOS Animation Library Script -->
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-    // Initialize AOS
-    AOS.init({
-        once: true,
-        offset: 50,
-        duration: 600,
-        easing: 'ease-in-out'
-    });
-
-    // Yukarı Çık Butonu İşlevi
-    const scrollToTopBtn = document.getElementById("scrollToTopBtn");
-    window.addEventListener("scroll", () => {
-        if (window.scrollY > 300) {
-            scrollToTopBtn.classList.add("show");
-        } else {
-            scrollToTopBtn.classList.remove("show");
-        }
-    });
-    scrollToTopBtn.addEventListener("click", () => {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-</script>
-
-    <div id="cookie-banner">
-
+<div id="cookie-banner">
     <div class="cookie-flex-container">
-
-    <div class="cookie-text">
-      Bu web sitesi, deneyimi geliştirmek ve anonim analiz verileri toplamak için çerezler kullanır.
-      
-      <a href="cerez-politikasi.html" class="cookie-link">
-         Çerez Politikası
-      </a>
+        <div class="cookie-text">
+            Bu web sitesi, deneyimi geliştirmek ve anonim analiz verileri toplamak için çerezler kullanır.
+            <a href="cerez-politikasi.html" class="cookie-link">Çerez Politikası</a>
+        </div>
+        <div class="cookie-btn-group">
+            <button id="reject-cookies">Reddet</button>
+            <button id="accept-cookies">Kabul Et</button>
+        </div>
     </div>
-
-    <div class="cookie-btn-group">
-      <button id="reject-cookies">
-        Reddet
-      </button>
-
-      <button id="accept-cookies">
-        Kabul Et
-      </button>
-
-    </div>
-  </div>
 </div>
 
 <script>
-const banner = document.getElementById('cookie-banner');
+document.addEventListener('DOMContentLoaded', function() {
+    const sections = document.querySelectorAll('.docs-section');
+    const navLinks = document.querySelectorAll('.docs-nav a');
+    const scrollToTopBtn = document.getElementById('scrollToTopBtn');
 
-if (!localStorage.getItem('cookieChoice')) {
-  banner.style.display = 'block';
-}
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) scrollToTopBtn.classList.add('show');
+        else scrollToTopBtn.classList.remove('show');
 
-document.getElementById('accept-cookies').addEventListener('click', () => {
+        let current = '';
+        sections.forEach(section => {
+            if (section.classList.contains('platform-hidden')) return;
+            if (window.scrollY >= section.offsetTop - 160) {
+                current = section.getAttribute('id');
+            }
+        });
+        if (!current) return;
+        navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+        });
+    }, { passive: true });
 
-  gtag('consent', 'update', {
-    'analytics_storage': 'granted'
-  });
+    scrollToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 
-  localStorage.setItem('cookieChoice', 'accepted');
-
-  banner.style.display = 'none';
-});
-
-document.getElementById('reject-cookies').addEventListener('click', () => {
-
-  gtag('consent', 'update', {
-    'analytics_storage': 'denied'
-  });
-
-  localStorage.setItem('cookieChoice', 'rejected');
-
-  banner.style.display = 'none';
+    const banner = document.getElementById('cookie-banner');
+    if (!localStorage.getItem('cookieChoice')) banner.style.display = 'block';
+    document.getElementById('accept-cookies').addEventListener('click', () => {
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        localStorage.setItem('cookieChoice', 'accepted');
+        banner.style.display = 'none';
+    });
+    document.getElementById('reject-cookies').addEventListener('click', () => {
+        gtag('consent', 'update', { 'analytics_storage': 'denied' });
+        localStorage.setItem('cookieChoice', 'rejected');
+        banner.style.display = 'none';
+    });
 });
 </script>
+<script src="js/tamgam-demos.js"></script>
 
 </body>
-
 </html>
