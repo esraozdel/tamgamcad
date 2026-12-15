@@ -85,7 +85,6 @@ header {
     color: var(--primary-color);
 }
 
-/* BUTONLAR */
 .btn-primary {
     background-color: var(--primary-color);
     color: var(--white);
@@ -111,7 +110,6 @@ header {
     background-color: var(--white);
     color: var(--white);
 }
-
 
 .hero.hero-dark-fullscreen {
    background-color: #0f172a !important; 
@@ -451,7 +449,6 @@ footer {
     border: 1px solid #e2e8f0; 
 }
 
-
 .contact {
     background-color: var(--bg-light);
     padding: 80px 0;
@@ -514,14 +511,12 @@ footer {
     transition: border-color 0.3s ease;
 }
 
-
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
 }
-
 
 @media screen and (max-width: 768px) {
     .contact-wrapper {
@@ -557,7 +552,6 @@ footer {
 .pricing-card:hover {
     transform: translateY(-5px);
 }
-
 
 .pro-card {
     border: 2px solid var(--primary-color);
@@ -632,7 +626,6 @@ footer {
     width: 100%;
 }
 
-
 @media screen and (max-width: 768px) {
     .pricing-cards {
         flex-direction: column;
@@ -644,7 +637,6 @@ footer {
         transform: scale(1) translateY(-5px);
     }
 }
-
 
 .docs-page {
     padding: 60px 0;
@@ -700,7 +692,6 @@ footer {
     background-color: rgba(37, 99, 235, 0.1);
     color: var(--primary-color);
 }
-
 
 .docs-content {
     flex: 1;
@@ -872,7 +863,6 @@ footer {
     top: -9px;
 }
 
-
 .download-section {
     padding: 100px 0;
     background: linear-gradient(135deg, var(--dark-bg), #1e293b);
@@ -896,7 +886,6 @@ footer {
     margin-bottom: 30px;
     line-height: 1.8;
 }
-
 
 .store-badge {
     display: inline-block;
@@ -928,7 +917,6 @@ footer {
     margin: 20px 0; 
 }
 
-
 .lang-switch {
     margin-left: 20px;
     margin-right: 20px;
@@ -950,7 +938,6 @@ footer {
     color: #cbd5e1;
     margin: 0 2px;
 }
-
 
 .platforms-section {
     padding: 100px 0;
@@ -1005,7 +992,6 @@ footer {
     margin-bottom: 30px;
     line-height: 1.6;
 }
-
 
 .platform-card .play-soon {
     font-weight: bold;
@@ -1070,7 +1056,6 @@ footer {
     flex-direction: column;
     gap: 15px;
 }
-
 
 .faq-item {
     background-color: #ffffff;
@@ -1175,7 +1160,6 @@ footer {
     margin-bottom: 30px;
     text-align: left;
 }
-
 
 .cta-action p {
     font-size: 18px; 
@@ -1326,7 +1310,6 @@ footer {
     color: var(--primary-color); 
     transform: translateY(-3px); 
 }
-
 
 @media screen and (max-width: 768px) {
     .footer-socials {
@@ -1480,7 +1463,7 @@ footer {
 .showcase-card {
     background: var(--bg-light);
     border-radius: 12px;
-    padding: 0; /* İç boşluğu sıfırlıyoruz ki görseller tam otursun */
+    padding: 0; 
     border: 1px solid #e2e8f0;
     box-shadow: 0 10px 30px rgba(0,0,0,0.08);
     position: relative;
@@ -1510,7 +1493,6 @@ footer {
     visibility: visible;
     z-index: 2; 
 }
-
 
 .blog-detail-page {
     padding: 60px 0;
@@ -1574,7 +1556,6 @@ footer {
 .blog-content li {
     margin-bottom: 10px;
 }
-
 
 @media screen and (max-width: 768px) {
     .blog-detail-page {
@@ -1652,7 +1633,6 @@ footer {
     text-decoration: underline;
 }
 
-
 @media screen and (max-width: 768px) {
     .blog-page {
         padding: 30px 15px;
@@ -1671,7 +1651,6 @@ footer {
     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
     border: 1px solid #e2e8f0;
 }
-
 
 .blog-card {
     padding: 0; 
@@ -1699,7 +1678,6 @@ footer {
     flex-grow: 1;
 }
 
-/* Makale İçi Internal Link (Doğal SEO bağlantıları için) */
 .internal-link {
     color: var(--primary-color);
     font-weight: 600;
@@ -1712,7 +1690,6 @@ footer {
     color: var(--primary-hover);
 }
 
-/* Makale Sonu CTA Kutusu */
 .blog-cta-section {
     background: linear-gradient(135deg, #f8fafc, #eff6ff);
     border: 1px solid #bfdbfe;
@@ -1735,7 +1712,6 @@ footer {
     font-size: 16px;
     line-height: 1.6;
 }
-
 
 @media screen and (max-width: 768px) {
     .article-main-img {
@@ -1810,7 +1786,6 @@ footer {
     line-height: 1.6;
 }
 
-
 @media screen and (max-width: 768px) {
     .featured-article {
         flex-direction: column;
@@ -1854,8 +1829,6 @@ footer {
     background: #f1f5f9;
 }
 
-
-
 .section-spacing {
     padding: 100px 0;
 }
@@ -1867,7 +1840,6 @@ footer {
 .bg-light {
     background-color: var(--bg-light);
 }
-
 
 .glass-header {
     background-color: rgba(255, 255, 255, 0.85) !important;
@@ -1882,7 +1854,6 @@ footer {
     border: 1px solid rgba(255, 255, 255, 0.4);
 }
 
-
 .interactive-card {
     transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), 
                 box-shadow 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
@@ -1893,7 +1864,6 @@ footer {
     border-color: var(--primary-color);
     box-shadow: 0 20px 40px rgba(37, 99, 235, 0.12);
 }
-
 
 .icon-wrapper {
     display: inline-flex;
@@ -1912,7 +1882,6 @@ footer {
     background-color: var(--primary-color);
     color: var(--white);
 }
-
 
 .hero-gradient-overlay {
     position: absolute;
@@ -1958,7 +1927,6 @@ footer {
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(37, 99, 235, 0.4);
 }
-
 
 @media screen and (max-width: 768px) {
     .scroll-to-top {
@@ -2049,7 +2017,6 @@ footer {
     list-style: none; 
 }
 
-
 .blog-detail-page ul li::before {
     content: "•";
     color: var(--primary-color);
@@ -2059,7 +2026,6 @@ footer {
     left: 0;
     top: -2px;
 }
-
 
 .related-articles {
     margin-top: 60px;
@@ -2187,8 +2153,6 @@ footer {
     color: var(--primary-color);
 }
 
-
-
 .platform-filter-bar {
     display: flex;
     flex-wrap: wrap;
@@ -2286,7 +2250,6 @@ footer {
     display: none !important;
 }
 
-/* Canlı HTML5 Canvas İnteraktif Demo Kutuları */
 .demo-split-card {
     display: grid;
     grid-template-columns: 320px 1fr;
@@ -2382,7 +2345,6 @@ footer {
     margin-top: 4px;
 }
 
-/* Kılavuz Arama Kutusu */
 .guide-toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -2412,7 +2374,6 @@ footer {
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
-/* Bulut & Lisans Bilgilendirme Kutusu */
 .cloud-license-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -2445,7 +2406,6 @@ footer {
     margin: 0;
 }
 
-/* Cihaz Vitrini (Masaüstü + Mobil Yan Yana) */
 .device-compare-grid {
     display: grid;
     grid-template-columns: 1.45fr 1fr;
@@ -2486,7 +2446,6 @@ footer {
     box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
 }
 
-/* Özellikler Kategori Başlığı */
 .feature-category-block {
     margin-bottom: 56px;
 }
@@ -2524,7 +2483,6 @@ footer {
     display: block;
 }
 
-/* Karşılaştırma Tablosu İyileştirmesi */
 .matrix-badge-yes { color: #059669; font-weight: 700; }
 .matrix-badge-no { color: #94a3b8; }
 .matrix-badge-note { display: block; font-size: 11px; color: var(--text-light); font-weight: 500; margin-top: 2px; }
@@ -2538,7 +2496,6 @@ footer {
     }
 }
 
-/* Platform Kartları — Dengeli Hizalama & Vurgu */
 .platforms-wrapper {
     align-items: stretch;
 }
@@ -2621,7 +2578,6 @@ footer {
     margin-top: 6px;
 }
 
-/* Hover / Dokunarak Oynat Demo Durumu */
 .mini-demo-wrap,
 .demo-stage {
     position: relative;
@@ -2650,12 +2606,10 @@ footer {
     opacity: 0;
     transform: scale(0.9);
 }
-/* Filtreleme sonrası 1 veya 2 kart kaldığında kartların tüm ekrana esnemesini engeller */
+
 .features-page .features-grid {
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
 }
-
-
 
 .guide-search-wrap {
     display: flex;
@@ -2806,8 +2760,6 @@ footer {
     justify-content: flex-start;
 }
 
-
-
 .features-hero-band {
     background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
     color: #ffffff;
@@ -2855,7 +2807,6 @@ footer {
     color: #ffffff;
 }
 
-/* Kategori Sekme Çubuğu */
 .features-tabs-bar {
     background: var(--white);
     border-bottom: 1px solid #e2e8f0;
@@ -2908,7 +2859,6 @@ footer {
     display: none !important;
 }
 
-/* Özellikler Ana Alanı */
 .features-body-section {
     padding: 36px 0 64px;
     background-color: var(--bg-light);
@@ -2927,7 +2877,6 @@ footer {
     font-size: 21px;
 }
 
-/* Kompakt Yatay Kart Izgarası */
 .compact-features-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
@@ -3019,7 +2968,6 @@ footer {
     line-height: 1.5;
 }
 
-/* Tam Genişlik Alt Kutular (Sıkışıklığı Kaldırır) */
 .features-full-box {
     width: 100%;
     max-width: 100% !important;
@@ -3058,7 +3006,6 @@ footer {
     padding: 14px;
 }
 
-/* CTA Buton Grubu — Mobilde Üst Üste Binmeyi Önler */
 .cta-action-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -3081,7 +3028,6 @@ footer {
     color: #ffffff;
 }
 
-/* Mobil Uyum */
 @media screen and (max-width: 768px) {
     .features-hero-band {
         padding: 24px 0 22px;
@@ -3143,14 +3089,13 @@ footer {
         width: 100%;
     }
 }
-/* İkili demoları her ekranda alt alta diz (Trim/Extend, Chamfer/Fillet, Ölçü) */
+
 .guide-dual-demos {
     display: flex !important;
     flex-direction: column !important;
     gap: 10px !important;
 }
 
-/* Sık Kullanılan Hızlı Komutlar için temiz liste düzeni */
 .cli-cmd-list {
     display: flex;
     flex-direction: column;
@@ -3174,7 +3119,6 @@ footer {
     min-width: 125px;
     color: var(--dark-bg);
 }
-
 
 .content-row .text-content,
 .content-row .home-demo-card {
@@ -3244,11 +3188,248 @@ footer {
 
 .showcase-img {
     object-fit: cover;
-    transform: scale(1.14); /* Kenarlardaki boş masayı kırpar, tableti büyütür */
+    transform: scale(1.14); 
     image-rendering: -webkit-optimize-contrast;
 }
 
 html[lang="en"] .mini-demo-wrap::after,
 html[lang="en"] .demo-stage::after {
     content: "▶ Preview";
+}
+
+.library-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.library-search-input {
+    flex: 1;
+    min-width: 240px;
+    max-width: 420px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1.5px solid #cbd5e1;
+    font-family: inherit;
+    font-size: 14px;
+    background: var(--white);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.library-search-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.library-count-badge {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
+.library-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 20px;
+}
+
+.library-card {
+    background: var(--white);
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.library-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    box-shadow: 0 14px 28px rgba(37, 99, 235, 0.10);
+}
+
+.library-thumb-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #0f172a;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.library-thumb-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.library-thumb-fallback {
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.library-tier-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.tier-free { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+.tier-ad   { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+.tier-pro  { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+
+.library-format-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 3px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: rgba(15, 23, 42, 0.82);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.library-card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+}
+
+.library-card-body h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark-bg);
+    margin: 0;
+    line-height: 1.35;
+}
+
+.library-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--text-light);
+}
+
+.library-meta-row span {
+    background: #f1f5f9;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.library-card-actions {
+    margin-top: auto;
+    padding-top: 8px;
+    display: flex;
+    gap: 8px;
+}
+
+.library-card-actions .btn-primary,
+.library-card-actions .btn-secondary {
+    flex: 1;
+    text-align: center;
+    padding: 9px 12px;
+    font-size: 13.5px;
+}
+
+.library-empty-box {
+    text-align: center;
+    padding: 48px 20px;
+    background: var(--white);
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+    color: var(--text-light);
+}
+
+.library-cat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.library-cat-card {
+    background: var(--white);
+    border: 1.5px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 28px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.library-cat-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    box-shadow: 0 12px 24px rgba(37, 99, 235, 0.10);
+}
+
+.library-cat-icon {
+    font-size: 38px;
+    line-height: 1;
+}
+
+.library-cat-card h3 {
+    font-size: 17px;
+    color: var(--dark-bg);
+    margin: 0;
+}
+
+.library-cat-count {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-color);
+    background: #eff6ff;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.library-back-bar {
+    display: none;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.library-back-btn {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1.5px solid var(--primary-color);
+    background: var(--white);
+    color: var(--primary-color);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.library-back-btn:hover {
+    background: var(--primary-color);
+    color: var(--white);
 }
