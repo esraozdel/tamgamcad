@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7H6342FC7T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('consent', 'default', { 'analytics_storage': 'denied' });
+        gtag('config', 'G-7H6342FC7T', { anonymize_ip: true });
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online 2D Blok &amp; 3D Model Kütüphanesi | TamgamCAD</title>
+    <meta name="description" content="TamgamCAD için ücretsiz ve optimize edilmiş 2D CAD blokları (.DXF, .TLIB) ve mobil uyumlu düşük poligonlu 3D modeller (.GLB) kütüphanesi.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tamgamcad.com/kutuphane.html">
+    <link rel="alternate" hreflang="tr" href="https://tamgamcad.com/kutuphane.html">
+    <link rel="alternate" hreflang="en" href="https://tamgamcad.com/library.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+</head>
+
+<body>
+<header class="glass-header">
+    <div class="container header-container">
+        <a href="index.html" class="logo">
+            <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img" width="423" height="112" fetchpriority="high">
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="ozellikler.html">Özellikler</a></li>
+                <li><a href="kutuphane.html" class="active">Kütüphane</a></li>
+                <li><a href="kilavuz.html">Kullanım Kılavuzu</a></li>
+                <li><a href="blog-tr.html">Blog</a></li>
+                <li><a href="index.html#iletisim">İletişim</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-switch">
+            <a href="kutuphane.html" class="active" aria-label="Türkçe">TR</a> <span aria-hidden="true">|</span> <a href="library.html" aria-label="İngilizce">EN</a>
+        </div>
+
+        <a href="index.html#platformlar" class="btn-primary">Sürümleri İncele</a>
+    </div>
+</header>
+
+<main>
+<!-- ÜST BANT -->
+    <section class="features-hero-band">
+        <div class="container">
+            <h1>Ücretsiz 3D Model Kütüphanesi (.OBJ)</h1>
+            <p>TamgamCAD 3D Stüdyo ve tüm 3D yazılımlar için düşük poligonlu, ücretsiz indirilebilir .OBJ modelleri. İndirin ve TamgamCAD'de <strong>3D İçe Aktar</strong> ile anında sahnenize ekleyin.</p>
+            <div class="cta-action-buttons" style="margin-top: 18px;">
+                <a href="https://play.google.com/store/apps/details?id=com.tamgam.cizimaraci" target="_blank" rel="noopener noreferrer" class="btn-primary">Google Play'den İndir</a>
+                <a href="index.html#platformlar" class="btn-secondary" style="border-color: #60a5fa; color: #ffffff;">Tüm Sürümleri İncele</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORİ SEKMELERİ (catalog.json'dan otomatik dolar) -->
+    <div class="features-tabs-bar">
+        <div class="container">
+            <div class="features-tabs-scroll" id="category-tabs">
+                <button class="cat-tab-btn active" data-cat="all">Tüm Kategoriler</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- KÜTÜPHANE IZGARASI -->
+    <section class="features-body-section">
+        <div class="container">
+            <div class="library-toolbar">
+                <input type="search" id="library-search" class="library-search-input" placeholder="Model veya blok ara (örn: koltuk, kapı, masa)..." aria-label="Kütüphanede ara">
+                <span class="library-count-badge" id="library-count">Yükleniyor...</span>
+            </div>
+
+           <div class="library-back-bar" id="library-back-bar">
+                <button type="button" class="library-back-btn" id="library-back-btn">← Tüm Kategorilere Dön</button>
+                <h2 id="library-active-title" style="font-size: 20px; margin: 0; color: var(--dark-bg);"></h2>
+            </div>
+
+            <div class="library-cat-grid" id="library-cat-grid"></div>
+            <div class="library-grid" id="library-grid" style="display: none;"></div>
+
+           <div class="library-empty-box" id="library-empty" style="display: none;">
+                <p><strong>Sonuç bulunamadı.</strong> Farklı bir arama kelimesi veya kategori seçmeyi deneyin.</p>
+            </div>
+
+           
+            <div class="cta-highlight-box" style="margin-top: 50px;">
+                <h3>Bu 3D Modelleri Doğrudan TamgamCAD'de Kullanın</h3>
+                <p>İndirdiğiniz <strong>.OBJ</strong> dosyalarını TamgamCAD 3D Stüdyo içindeki <em>İçe Aktar</em> aracıyla sahnenize ekleyebilir, döndürebilir, ölçeklendirebilir ve projenizle birlikte sunabilirsiniz.</p>
+                <div class="cta-action-buttons">
+                    <a href="https://play.google.com/store/apps/details?id=com.tamgam.cizimaraci" target="_blank" rel="noopener noreferrer" class="btn-primary">Android (Google Play)</a>
+                    <a href="https://apps.microsoft.com/store/detail/9NKZJR6L9L7C?cid=DevShareMCLPCS" target="_blank" rel="noopener noreferrer" class="btn-secondary">Windows (Microsoft Store)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-container">
+        <div class="footer-col">
+            <a href="index.html" class="logo">
+                <img src="img/logotransparan.png" alt="TamgamCAD Logo" class="logo-img" width="422" height="122" loading="lazy">
+            </a>
+            <p>Windows ve Android için hızlı, modern 2D &amp; 3D CAD ve mühendislik çözümü.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Hızlı Linkler</h4>
+            <ul>
+                <li><a href="ozellikler.html">Özellikler</a></li>
+                <li><a href="kutuphane.html">Kütüphane</a></li>
+                <li><a href="kilavuz.html">Kullanım Kılavuzu</a></li>
+                <li><a href="blog-tr.html">Blog</a></li>
+                <li><a href="index.html#iletisim">İletişim</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Yasal</h4>
+            <ul>
+                <li><a href="lisans.html">Kullanım Koşulları (EULA)</a></li>
+                <li><a href="lisans.html">Gizlilik Sözleşmesi</a></li>
+                <li><a href="lisans.html#kvkk">Web Sitesi Koşulları &amp; KVKK</a></li>
+                <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Geliştirici &amp; İletişim</h4>
+            <p class="developer-name"><strong>Esra ÖZDEL</strong></p>
+            <p class="developer-info">Türkiye</p>
+            <p class="developer-info"><a href="mailto:tamgamcad@hotmail.com">tamgamcad@hotmail.com</a></p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 TamgamCAD. Tüm Hakları Saklıdır.</p>
+    </div>
+</footer>
+
+<button id="scrollToTopBtn" aria-label="Yukarı Çık" class="scroll-to-top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+<script>
+(function() {
+    const CATALOG_URL = 'library/catalog.json';
+    const catGridEl = document.getElementById('library-cat-grid');
+    const gridEl = document.getElementById('library-grid');
+    const backBarEl = document.getElementById('library-back-bar');
+    const backBtnEl = document.getElementById('library-back-btn');
+    const activeTitleEl = document.getElementById('library-active-title');
+    const emptyEl = document.getElementById('library-empty');
+    const countEl = document.getElementById('library-count');
+    const catTabsEl = document.getElementById('category-tabs');
+    const searchEl = document.getElementById('library-search');
+
+    let allItems = [];
+    let allCats = [];
+    let activeCat = null; // null = Kategori kartları ekranı
+    let searchQuery = '';
+
+    function renderView() {
+        const q = searchQuery.trim().toLowerCase();
+
+        // Arama yapılıyorsa veya bir kategori seçiliyse modelleri göster
+        if (q || activeCat !== null) {
+            catGridEl.style.display = 'none';
+            gridEl.style.display = 'grid';
+
+            const filtered = allItems.filter(item => {
+                if (activeCat !== null && activeCat !== 'all' && item.category !== activeCat) return false;
+                if (q && !(item.title_tr || '').toLowerCase().includes(q) && !(item.format || '').toLowerCase().includes(q)) return false;
+                return true;
+            });
+
+            if (activeCat !== null && !q) {
+                const catObj = allCats.find(c => c.id === activeCat);
+                activeTitleEl.textContent = catObj ? `${catObj.icon || ''} ${catObj.label_tr}` : 'Tüm Modeller';
+                backBarEl.style.display = 'flex';
+            } else {
+                backBarEl.style.display = 'none';
+            }
+
+            countEl.textContent = `${filtered.length} model gösteriliyor`;
+            gridEl.innerHTML = '';
+
+            if (filtered.length === 0) {
+                emptyEl.style.display = 'block';
+                return;
+            }
+            emptyEl.style.display = 'none';
+
+            filtered.forEach(item => {
+                const card = document.createElement('article');
+                card.className = 'library-card';
+                card.innerHTML = `
+                    <div class="library-thumb-wrap">
+                        <span class="library-format-badge">.${item.format}</span>
+                        <span class="library-tier-badge tier-free">Ücretsiz</span>
+                        <img src="${item.thumb}" alt="${item.title_tr}" loading="lazy"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="library-thumb-fallback" style="display:none;">3D • .${item.format.toUpperCase()}</span>
+                    </div>
+                    <div class="library-card-body">
+                        <h3>${item.title_tr}</h3>
+                        <div class="library-meta-row">
+                            <span>🔺 ${item.tris.toLocaleString('tr-TR')} üçgen</span>
+                            <span>💾 ${item.sizeKb} KB</span>
+                        </div>
+                        <div class="library-card-actions">
+                            <a href="${item.file}" download class="btn-primary">İndir (.${item.format.toUpperCase()})</a>
+                        </div>
+                    </div>
+                `;
+                gridEl.appendChild(card);
+            });
+        } else {
+            // Ana görünüm: Kategori klasör kartları
+            backBarEl.style.display = 'none';
+            gridEl.style.display = 'none';
+            emptyEl.style.display = 'none';
+            catGridEl.style.display = 'grid';
+            countEl.textContent = `${allCats.length} kategori • ${allItems.length} 3D model`;
+
+            catGridEl.innerHTML = '';
+            allCats.forEach(cat => {
+                const cnt = allItems.filter(i => i.category === cat.id).length;
+                const card = document.createElement('div');
+                card.className = 'library-cat-card';
+                card.innerHTML = `
+                    <div class="library-cat-icon">${cat.icon || '📦'}</div>
+                    <h3>${cat.label_tr}</h3>
+                    <span class="library-cat-count">${cnt > 0 ? cnt + ' Model' : 'Yakında'}</span>
+                `;
+                card.addEventListener('click', () => selectCategory(cat.id));
+                catGridEl.appendChild(card);
+            });
+        }
+    }
+
+    function selectCategory(catId) {
+        activeCat = catId;
+        catTabsEl.querySelectorAll('.cat-tab-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.cat === (catId || 'all'));
+        });
+        renderView();
+    }
+
+    backBtnEl.addEventListener('click', () => selectCategory(null));
+
+    fetch(CATALOG_URL)
+        .then(r => r.json())
+        .then(data => {
+            allItems = data.items || [];
+            allCats = data.categories || [];
+            allCats.forEach(cat => {
+                const btn = document.createElement('button');
+                btn.className = 'cat-tab-btn';
+                btn.dataset.cat = cat.id;
+                btn.textContent = cat.label_tr;
+                catTabsEl.appendChild(btn);
+            });
+            renderView();
+        })
+        .catch(() => {
+            countEl.textContent = 'Katalog yüklenemedi.';
+            emptyEl.style.display = 'block';
+        });
+
+    catTabsEl.addEventListener('click', e => {
+        const btn = e.target.closest('.cat-tab-btn');
+        if (!btn) return;
+        selectCategory(btn.dataset.cat === 'all' ? null : btn.dataset.cat);
+    });
+
+    searchEl.addEventListener('input', e => {
+        searchQuery = e.target.value;
+        renderView();
+    });
+
+    const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+    window.addEventListener('scroll', () => {
+        scrollToTopBtn.classList.toggle('show', window.scrollY > 300);
+    });
+    scrollToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+})();
+</script>
+</body>
+</html>
