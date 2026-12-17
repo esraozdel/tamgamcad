@@ -12,8 +12,8 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online 2D Blok &amp; 3D Model Kütüphanesi | TamgamCAD</title>
-    <meta name="description" content="TamgamCAD için ücretsiz ve optimize edilmiş 2D CAD blokları (.DXF, .TLIB) ve mobil uyumlu düşük poligonlu 3D modeller (.GLB) kütüphanesi.">
+      <title>Ücretsiz 3D Model Kütüphanesi (.OBJ) | TamgamCAD</title>
+    <meta name="description" content="TamgamCAD 3D Stüdyo ve tüm 3D yazılımlar için ücretsiz, düşük poligonlu .OBJ 3D modeller. Mimari, mobilya, ofis, inşaat, makine, elektrik ve peyzaj modelleri.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://tamgamcad.com/kutuphane.html">
     <link rel="alternate" hreflang="tr" href="https://tamgamcad.com/kutuphane.html">
@@ -94,6 +94,36 @@
            <div class="library-empty-box" id="library-empty" style="display: none;">
                 <p><strong>Sonuç bulunamadı.</strong> Farklı bir arama kelimesi veya kategori seçmeyi deneyin.</p>
             </div>
+
+                        <!-- 3 ADIMDA KULLANIM REHBERİ -->
+            <div class="cta-highlight-box" style="margin-top: 44px; padding: 30px;">
+                <h3 style="margin-bottom: 18px;">3 Adımda TamgamCAD'e Aktarın</h3>
+                <div class="features-grid-layout" style="gap: 18px;">
+                    <div class="feature-list-item">
+                        <div class="mini-icon-wrapper">1</div>
+                        <div class="feature-list-content">
+                            <h4>.OBJ Dosyasını İndirin</h4>
+                            <p>İhtiyacınız olan kategoriyi seçip düşük poligonlu .OBJ modelini cihazınıza indirin.</p>
+                        </div>
+                    </div>
+                    <div class="feature-list-item">
+                        <div class="mini-icon-wrapper">2</div>
+                        <div class="feature-list-content">
+                            <h4>3D Stüdyo'da İçe Aktarın</h4>
+                            <p>TamgamCAD'de 3D İçe Aktar seçeneğini kullanarak .OBJ dosyasını sahneye alın.</p>
+                        </div>
+                    </div>
+                    <div class="feature-list-item">
+                        <div class="mini-icon-wrapper">3</div>
+                        <div class="feature-list-content">
+                            <h4>Konumlandırın ve Sunun</h4>
+                            <p>Modeli taşıyıp döndürerek projenizi tamamlayın, PNG, STL veya 3D HTML olarak paylaşın.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        
 
            
             <div class="cta-highlight-box" style="margin-top: 50px;">
@@ -252,6 +282,7 @@
         catTabsEl.querySelectorAll('.cat-tab-btn').forEach(b => {
             b.classList.toggle('active', b.dataset.cat === (catId || 'all'));
         });
+        
         renderView();
     }
 
